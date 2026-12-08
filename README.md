@@ -1,1 +1,1 @@
-# Smart-Finanacial-Dashboard
+# Smart-Financial-Dashboard
