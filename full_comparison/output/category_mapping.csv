@@ -1,0 +1,58 @@
+dataset,source_category,target_category,raw_rows,included_rows,excluded_rows,reason
+MoneyData,Savings,,1249,0,1249.0,Internal savings movements/round-ups; different inclusion policy from personal data.
+MoneyData,Amazon,Shopping & Supplies,1195,1183,12.0,Mapped using workbook definitions; incompatible directions excluded.
+MoneyData,Groceries,Food & Dining,492,492,0.0,Mapped using workbook definitions; incompatible directions excluded.
+MoneyData,Bills,Housing & Bills,474,474,0.0,Mapped using workbook definitions; incompatible directions excluded.
+MoneyData,Cash,,453,0,453.0,ATM withdrawal does not identify the eventual spending category.
+MoneyData,Dine Out,Food & Dining,448,447,1.0,Mapped using workbook definitions; incompatible directions excluded.
+MoneyData,Others,,351,0,351.0,Residual bucket; no sufficiently specific common definition.
+MoneyData,Supplementary Income,Income,305,290,15.0,Mapped using workbook definitions; incompatible directions excluded.
+MoneyData,Travel,Travel & Lodging,246,246,0.0,Mapped using workbook definitions; incompatible directions excluded.
+MoneyData,Other Shopping,Shopping & Supplies,221,221,0.0,Mapped using workbook definitions; incompatible directions excluded.
+MoneyData,Services,,171,0,171.0,Payments to individuals; purpose is unspecified.
+MoneyData,Entertainment,Entertainment,166,166,0.0,Mapped using workbook definitions; incompatible directions excluded.
+MoneyData,Investment,Savings & Investments,151,151,0.0,Mapped using workbook definitions; incompatible directions excluded.
+MoneyData,Insurance,,143,0,143.0,"Mixes health, vehicle and other insurance assigned differently in target taxonomy."
+MoneyData,Home Improvement,Shopping & Supplies,90,89,1.0,Mapped using workbook definitions; incompatible directions excluded.
+MoneyData,Paycheck,Income,77,77,0.0,Mapped using workbook definitions; incompatible directions excluded.
+MoneyData,Hotels,Travel & Lodging,64,64,0.0,Mapped using workbook definitions; incompatible directions excluded.
+MoneyData,Interest,,61,0,61.0,Target distinguishes investment distributions; no agreed mapping for bank interest.
+MoneyData,Clothes,Shopping & Supplies,60,60,0.0,Mapped using workbook definitions; incompatible directions excluded.
+MoneyData,Mortgage,Housing & Bills,58,58,0.0,Mapped using workbook definitions; incompatible directions excluded.
+MoneyData,Services/Home Improvement,,34,0,34.0,Mixed services and home improvement category.
+MoneyData,Fitness,Health & Wellness,26,26,0.0,Mapped using workbook definitions; incompatible directions excluded.
+MoneyData,<MISSING>,,24,0,24.0,No original category label.
+MoneyData,Safety Deposit Return,,2,0,2.0,Deposit-return meaning/direction unclear.
+MoneyData,Food Shopping,Food & Dining,1,1,0.0,Mapped using workbook definitions; incompatible directions excluded.
+MoneyData,Travel Reimbursement,,1,0,1.0,Reimbursement versus income/spending treatment not agreed.
+MoneyData,Account transfer,,1,0,1.0,Internal transfer; different inclusion policy.
+MoneyData,Rent,,1,0,1.0,"Workbook defines this as a deposit, rather than recurring rent."
+MoneyData,Purchase of uk.eg.org,,1,0,1.0,Unspecified merchant-specific label.
+MoneyData,Health,Health & Wellness,1,1,0.0,Mapped using workbook definitions; incompatible directions excluded.
+Mitul Shah,Utilities & Services,Housing & Bills,451842,5000,,"USA only; deduplicated; fixed cap 5,000 per original category; no direction provided."
+Mitul Shah,Government & Legal,,451108,0,,"Mixes taxes, benefits, licensing, medical/emergency services and legal activity."
+Mitul Shah,Financial Services,,450959,0,,"Mixes banking, insurance, investments and mortgage/tax transactions."
+Mitul Shah,Income,,450545,0,,"Mixes pay, dividends/capital gains, deposits and other inflows; target has separate investment labels."
+Mitul Shah,Charity & Donations,Gifts & Donations,450133,5000,,"USA only; deduplicated; fixed cap 5,000 per original category; no direction provided."
+Mitul Shah,Shopping & Retail,Shopping & Supplies,449941,5000,,"USA only; deduplicated; fixed cap 5,000 per original category; no direction provided."
+Mitul Shah,Healthcare & Medical,Health & Wellness,449857,5000,,"USA only; deduplicated; fixed cap 5,000 per original category; no direction provided."
+Mitul Shah,Entertainment & Recreation,Entertainment,449495,5000,,"USA only; deduplicated; fixed cap 5,000 per original category; no direction provided."
+Mitul Shah,Transportation,,449235,0,,Mixes airfare with ground transportation; target puts airfare under Travel & Lodging.
+Mitul Shah,Food & Dining,Food & Dining,447928,5000,,"USA only; deduplicated; fixed cap 5,000 per original category; no direction provided."
+DoDataThings v2,Insurance,,4000,0,4000.0,Ambiguous insurance coverage; preserved V3 exclusion.
+DoDataThings v2,Mortgage,Housing & Bills,4000,4000,0.0,Preserved V3 mapping.
+DoDataThings v2,Entertainment,Entertainment,4000,4000,0.0,Preserved V3 mapping.
+DoDataThings v2,Utilities,Housing & Bills,4000,4000,0.0,Preserved V3 mapping.
+DoDataThings v2,Groceries,Food & Dining,4000,4000,0.0,Preserved V3 mapping.
+DoDataThings v2,Personal Care,Health & Wellness,4000,4000,0.0,Preserved V3 mapping.
+DoDataThings v2,Shopping,Shopping & Supplies,4000,4000,0.0,Preserved V3 mapping.
+DoDataThings v2,Subscription,Entertainment,4000,4000,0.0,Preserved V3 mapping.
+DoDataThings v2,Healthcare,Health & Wellness,4000,4000,0.0,Preserved V3 mapping.
+DoDataThings v2,Rent,Housing & Bills,4000,4000,0.0,Preserved V3 mapping.
+DoDataThings v2,Fees,Miscellaneous,4000,4000,0.0,Preserved V3 mapping.
+DoDataThings v2,Income,Income,4000,4000,0.0,Preserved V3 mapping.
+DoDataThings v2,Transportation,Transportation,4000,4000,0.0,Preserved V3 mapping.
+DoDataThings v2,Education,Education,4000,4000,0.0,Preserved V3 mapping.
+DoDataThings v2,Restaurants,Food & Dining,4000,4000,0.0,Preserved V3 mapping.
+DoDataThings v2,Transfer,Transfer,4000,4000,0.0,Preserved V3 mapping.
+DoDataThings v2,Travel,Travel & Lodging,4000,4000,0.0,Preserved V3 mapping.

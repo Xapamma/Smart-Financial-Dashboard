@@ -1,0 +1,501 @@
+evaluation,method,component,category,precision,recall,f1-score,support
+chronological,embedding_knn,ml,Entertainment,0.6666666666666666,0.9230769230769231,0.7741935483870968,13.0
+chronological,embedding_knn,ml,Food & Dining,0.8787878787878788,0.7837837837837838,0.8285714285714286,74.0
+chronological,embedding_knn,ml,Gifts & Donations,1.0,1.0,1.0,3.0
+chronological,embedding_knn,ml,Health & Wellness,0.6666666666666666,0.5,0.5714285714285714,8.0
+chronological,embedding_knn,ml,Housing & Bills,0.5625,1.0,0.72,9.0
+chronological,embedding_knn,ml,Income,1.0,0.8947368421052632,0.9444444444444444,19.0
+chronological,embedding_knn,ml,Miscellaneous,0.8,0.36363636363636365,0.5,11.0
+chronological,embedding_knn,ml,Savings & Investments,1.0,1.0,1.0,12.0
+chronological,embedding_knn,ml,Shopping & Supplies,0.3333333333333333,0.2222222222222222,0.26666666666666666,18.0
+chronological,embedding_knn,ml,Transfer,0.75,1.0,0.8571428571428571,3.0
+chronological,embedding_knn,ml,Transportation,0.56,0.9333333333333333,0.7,15.0
+chronological,embedding_knn,ml,Travel & Lodging,0.7333333333333333,0.6470588235294118,0.6875,17.0
+chronological,embedding_knn,hybrid,Entertainment,0.6666666666666666,0.9230769230769231,0.7741935483870968,13.0
+chronological,embedding_knn,hybrid,Food & Dining,0.8805970149253731,0.7972972972972973,0.8368794326241135,74.0
+chronological,embedding_knn,hybrid,Gifts & Donations,1.0,1.0,1.0,3.0
+chronological,embedding_knn,hybrid,Health & Wellness,0.6666666666666666,0.5,0.5714285714285714,8.0
+chronological,embedding_knn,hybrid,Housing & Bills,0.6,1.0,0.75,9.0
+chronological,embedding_knn,hybrid,Income,1.0,0.8947368421052632,0.9444444444444444,19.0
+chronological,embedding_knn,hybrid,Miscellaneous,0.8,0.36363636363636365,0.5,11.0
+chronological,embedding_knn,hybrid,Savings & Investments,1.0,1.0,1.0,12.0
+chronological,embedding_knn,hybrid,Shopping & Supplies,0.3333333333333333,0.2222222222222222,0.26666666666666666,18.0
+chronological,embedding_knn,hybrid,Transfer,0.75,1.0,0.8571428571428571,3.0
+chronological,embedding_knn,hybrid,Transportation,0.56,0.9333333333333333,0.7,15.0
+chronological,embedding_knn,hybrid,Travel & Lodging,0.7333333333333333,0.6470588235294118,0.6875,17.0
+chronological,neural_network,ml,Entertainment,0.4230769230769231,0.8461538461538461,0.5641025641025641,13.0
+chronological,neural_network,ml,Food & Dining,0.8133333333333334,0.8243243243243243,0.8187919463087249,74.0
+chronological,neural_network,ml,Gifts & Donations,1.0,1.0,1.0,3.0
+chronological,neural_network,ml,Health & Wellness,0.4,0.5,0.4444444444444444,8.0
+chronological,neural_network,ml,Housing & Bills,1.0,1.0,1.0,9.0
+chronological,neural_network,ml,Income,1.0,0.8421052631578947,0.9142857142857143,19.0
+chronological,neural_network,ml,Miscellaneous,1.0,0.36363636363636365,0.5333333333333333,11.0
+chronological,neural_network,ml,Savings & Investments,1.0,1.0,1.0,12.0
+chronological,neural_network,ml,Shopping & Supplies,0.6363636363636364,0.3888888888888889,0.4827586206896552,18.0
+chronological,neural_network,ml,Transfer,1.0,1.0,1.0,3.0
+chronological,neural_network,ml,Transportation,0.56,0.9333333333333333,0.7,15.0
+chronological,neural_network,ml,Travel & Lodging,0.8571428571428571,0.35294117647058826,0.5,17.0
+chronological,neural_network,hybrid,Entertainment,0.44,0.8461538461538461,0.5789473684210527,13.0
+chronological,neural_network,hybrid,Food & Dining,0.8181818181818182,0.8513513513513513,0.8344370860927153,74.0
+chronological,neural_network,hybrid,Gifts & Donations,1.0,1.0,1.0,3.0
+chronological,neural_network,hybrid,Health & Wellness,0.4,0.5,0.4444444444444444,8.0
+chronological,neural_network,hybrid,Housing & Bills,1.0,1.0,1.0,9.0
+chronological,neural_network,hybrid,Income,1.0,0.8421052631578947,0.9142857142857143,19.0
+chronological,neural_network,hybrid,Miscellaneous,1.0,0.36363636363636365,0.5333333333333333,11.0
+chronological,neural_network,hybrid,Savings & Investments,1.0,1.0,1.0,12.0
+chronological,neural_network,hybrid,Shopping & Supplies,0.6363636363636364,0.3888888888888889,0.4827586206896552,18.0
+chronological,neural_network,hybrid,Transfer,1.0,1.0,1.0,3.0
+chronological,neural_network,hybrid,Transportation,0.5833333333333334,0.9333333333333333,0.717948717948718,15.0
+chronological,neural_network,hybrid,Travel & Lodging,0.8571428571428571,0.35294117647058826,0.5,17.0
+chronological,random_forest,ml,Entertainment,0.6875,0.8461538461538461,0.7586206896551724,13.0
+chronological,random_forest,ml,Food & Dining,0.6330275229357798,0.9324324324324325,0.7540983606557377,74.0
+chronological,random_forest,ml,Gifts & Donations,1.0,1.0,1.0,3.0
+chronological,random_forest,ml,Health & Wellness,1.0,0.5,0.6666666666666666,8.0
+chronological,random_forest,ml,Housing & Bills,0.391304347826087,1.0,0.5625,9.0
+chronological,random_forest,ml,Income,1.0,0.7894736842105263,0.8823529411764706,19.0
+chronological,random_forest,ml,Miscellaneous,1.0,0.18181818181818182,0.3076923076923077,11.0
+chronological,random_forest,ml,Savings & Investments,1.0,1.0,1.0,12.0
+chronological,random_forest,ml,Shopping & Supplies,1.0,0.1111111111111111,0.2,18.0
+chronological,random_forest,ml,Transfer,1.0,0.6666666666666666,0.8,3.0
+chronological,random_forest,ml,Transportation,0.9285714285714286,0.8666666666666667,0.896551724137931,15.0
+chronological,random_forest,ml,Travel & Lodging,0.0,0.0,0.0,17.0
+chronological,random_forest,hybrid,Entertainment,0.6875,0.8461538461538461,0.7586206896551724,13.0
+chronological,random_forest,hybrid,Food & Dining,0.6388888888888888,0.9324324324324325,0.7582417582417582,74.0
+chronological,random_forest,hybrid,Gifts & Donations,1.0,1.0,1.0,3.0
+chronological,random_forest,hybrid,Health & Wellness,1.0,0.5,0.6666666666666666,8.0
+chronological,random_forest,hybrid,Housing & Bills,0.391304347826087,1.0,0.5625,9.0
+chronological,random_forest,hybrid,Income,1.0,0.7894736842105263,0.8823529411764706,19.0
+chronological,random_forest,hybrid,Miscellaneous,1.0,0.18181818181818182,0.3076923076923077,11.0
+chronological,random_forest,hybrid,Savings & Investments,1.0,1.0,1.0,12.0
+chronological,random_forest,hybrid,Shopping & Supplies,1.0,0.16666666666666666,0.2857142857142857,18.0
+chronological,random_forest,hybrid,Transfer,1.0,0.6666666666666666,0.8,3.0
+chronological,random_forest,hybrid,Transportation,0.9285714285714286,0.8666666666666667,0.896551724137931,15.0
+chronological,random_forest,hybrid,Travel & Lodging,0.0,0.0,0.0,17.0
+chronological,sgd_logistic,ml,Entertainment,0.8461538461538461,0.8461538461538461,0.8461538461538461,13.0
+chronological,sgd_logistic,ml,Food & Dining,0.7142857142857143,0.8783783783783784,0.7878787878787878,74.0
+chronological,sgd_logistic,ml,Gifts & Donations,0.75,1.0,0.8571428571428571,3.0
+chronological,sgd_logistic,ml,Health & Wellness,1.0,0.375,0.5454545454545454,8.0
+chronological,sgd_logistic,ml,Housing & Bills,0.9,1.0,0.9473684210526315,9.0
+chronological,sgd_logistic,ml,Income,1.0,0.9473684210526315,0.972972972972973,19.0
+chronological,sgd_logistic,ml,Miscellaneous,0.8333333333333334,0.45454545454545453,0.5882352941176471,11.0
+chronological,sgd_logistic,ml,Savings & Investments,1.0,1.0,1.0,12.0
+chronological,sgd_logistic,ml,Shopping & Supplies,0.36,0.5,0.4186046511627907,18.0
+chronological,sgd_logistic,ml,Transfer,1.0,1.0,1.0,3.0
+chronological,sgd_logistic,ml,Transportation,0.9333333333333333,0.9333333333333333,0.9333333333333333,15.0
+chronological,sgd_logistic,ml,Travel & Lodging,0.5,0.058823529411764705,0.10526315789473684,17.0
+chronological,sgd_logistic,hybrid,Entertainment,0.8461538461538461,0.8461538461538461,0.8461538461538461,13.0
+chronological,sgd_logistic,hybrid,Food & Dining,0.7142857142857143,0.8783783783783784,0.7878787878787878,74.0
+chronological,sgd_logistic,hybrid,Gifts & Donations,0.75,1.0,0.8571428571428571,3.0
+chronological,sgd_logistic,hybrid,Health & Wellness,1.0,0.375,0.5454545454545454,8.0
+chronological,sgd_logistic,hybrid,Housing & Bills,0.9,1.0,0.9473684210526315,9.0
+chronological,sgd_logistic,hybrid,Income,1.0,0.9473684210526315,0.972972972972973,19.0
+chronological,sgd_logistic,hybrid,Miscellaneous,0.8333333333333334,0.45454545454545453,0.5882352941176471,11.0
+chronological,sgd_logistic,hybrid,Savings & Investments,1.0,1.0,1.0,12.0
+chronological,sgd_logistic,hybrid,Shopping & Supplies,0.36,0.5,0.4186046511627907,18.0
+chronological,sgd_logistic,hybrid,Transfer,1.0,1.0,1.0,3.0
+chronological,sgd_logistic,hybrid,Transportation,0.9333333333333333,0.9333333333333333,0.9333333333333333,15.0
+chronological,sgd_logistic,hybrid,Travel & Lodging,0.5,0.058823529411764705,0.10526315789473684,17.0
+chronological,tfidf_knn,ml,Entertainment,0.9166666666666666,0.8461538461538461,0.88,13.0
+chronological,tfidf_knn,ml,Food & Dining,0.8055555555555556,0.7837837837837838,0.7945205479452054,74.0
+chronological,tfidf_knn,ml,Gifts & Donations,1.0,1.0,1.0,3.0
+chronological,tfidf_knn,ml,Health & Wellness,1.0,0.375,0.5454545454545454,8.0
+chronological,tfidf_knn,ml,Housing & Bills,0.5625,1.0,0.72,9.0
+chronological,tfidf_knn,ml,Income,0.9411764705882353,0.8421052631578947,0.8888888888888888,19.0
+chronological,tfidf_knn,ml,Miscellaneous,0.7142857142857143,0.45454545454545453,0.5555555555555556,11.0
+chronological,tfidf_knn,ml,Savings & Investments,1.0,1.0,1.0,12.0
+chronological,tfidf_knn,ml,Shopping & Supplies,0.3142857142857143,0.6111111111111112,0.41509433962264153,18.0
+chronological,tfidf_knn,ml,Transfer,0.75,1.0,0.8571428571428571,3.0
+chronological,tfidf_knn,ml,Transportation,0.7777777777777778,0.9333333333333333,0.8484848484848485,15.0
+chronological,tfidf_knn,ml,Travel & Lodging,0.3333333333333333,0.058823529411764705,0.1,17.0
+chronological,tfidf_knn,hybrid,Entertainment,0.9166666666666666,0.8461538461538461,0.88,13.0
+chronological,tfidf_knn,hybrid,Food & Dining,0.8055555555555556,0.7837837837837838,0.7945205479452054,74.0
+chronological,tfidf_knn,hybrid,Gifts & Donations,1.0,1.0,1.0,3.0
+chronological,tfidf_knn,hybrid,Health & Wellness,1.0,0.375,0.5454545454545454,8.0
+chronological,tfidf_knn,hybrid,Housing & Bills,0.5625,1.0,0.72,9.0
+chronological,tfidf_knn,hybrid,Income,0.9411764705882353,0.8421052631578947,0.8888888888888888,19.0
+chronological,tfidf_knn,hybrid,Miscellaneous,0.7142857142857143,0.45454545454545453,0.5555555555555556,11.0
+chronological,tfidf_knn,hybrid,Savings & Investments,1.0,1.0,1.0,12.0
+chronological,tfidf_knn,hybrid,Shopping & Supplies,0.3142857142857143,0.6111111111111112,0.41509433962264153,18.0
+chronological,tfidf_knn,hybrid,Transfer,0.75,1.0,0.8571428571428571,3.0
+chronological,tfidf_knn,hybrid,Transportation,0.7777777777777778,0.9333333333333333,0.8484848484848485,15.0
+chronological,tfidf_knn,hybrid,Travel & Lodging,0.3333333333333333,0.058823529411764705,0.1,17.0
+description_grouped,embedding_knn,ml,Education,0.39285714285714285,0.7857142857142857,0.5238095238095238,14.0
+description_grouped,embedding_knn,ml,Entertainment,0.6162790697674418,0.8412698412698413,0.7114093959731543,63.0
+description_grouped,embedding_knn,ml,Food & Dining,0.8721311475409836,0.7665706051873199,0.8159509202453987,347.0
+description_grouped,embedding_knn,ml,Gifts & Donations,0.0,0.0,0.0,14.0
+description_grouped,embedding_knn,ml,Health & Wellness,0.22807017543859648,0.3333333333333333,0.2708333333333333,39.0
+description_grouped,embedding_knn,ml,Housing & Bills,0.423728813559322,0.5102040816326531,0.46296296296296297,49.0
+description_grouped,embedding_knn,ml,Income,0.8372093023255814,0.8674698795180723,0.8520710059171598,83.0
+description_grouped,embedding_knn,ml,Miscellaneous,0.20833333333333334,0.2564102564102564,0.22988505747126436,39.0
+description_grouped,embedding_knn,ml,Savings & Investments,1.0,0.6335877862595419,0.7757009345794392,131.0
+description_grouped,embedding_knn,ml,Shopping & Supplies,0.37168141592920356,0.5526315789473685,0.4444444444444444,76.0
+description_grouped,embedding_knn,ml,Transfer,0.0,0.0,0.0,18.0
+description_grouped,embedding_knn,ml,Transportation,0.5679012345679012,0.4742268041237113,0.5168539325842697,97.0
+description_grouped,embedding_knn,ml,Travel & Lodging,0.6956521739130435,0.5714285714285714,0.6274509803921569,28.0
+description_grouped,embedding_knn,hybrid,Education,0.39285714285714285,0.7857142857142857,0.5238095238095238,14.0
+description_grouped,embedding_knn,hybrid,Entertainment,0.6235294117647059,0.8412698412698413,0.7162162162162162,63.0
+description_grouped,embedding_knn,hybrid,Food & Dining,0.8774193548387097,0.7838616714697406,0.8280060882800608,347.0
+description_grouped,embedding_knn,hybrid,Gifts & Donations,0.0,0.0,0.0,14.0
+description_grouped,embedding_knn,hybrid,Health & Wellness,0.22807017543859648,0.3333333333333333,0.2708333333333333,39.0
+description_grouped,embedding_knn,hybrid,Housing & Bills,0.43103448275862066,0.5102040816326531,0.4672897196261682,49.0
+description_grouped,embedding_knn,hybrid,Income,0.8372093023255814,0.8674698795180723,0.8520710059171598,83.0
+description_grouped,embedding_knn,hybrid,Miscellaneous,0.20833333333333334,0.2564102564102564,0.22988505747126436,39.0
+description_grouped,embedding_knn,hybrid,Savings & Investments,1.0,0.6335877862595419,0.7757009345794392,131.0
+description_grouped,embedding_knn,hybrid,Shopping & Supplies,0.4387755102040816,0.5657894736842105,0.4942528735632184,76.0
+description_grouped,embedding_knn,hybrid,Transfer,0.0,0.0,0.0,18.0
+description_grouped,embedding_knn,hybrid,Transportation,0.6236559139784946,0.5979381443298969,0.6105263157894737,97.0
+description_grouped,embedding_knn,hybrid,Travel & Lodging,0.6956521739130435,0.5714285714285714,0.6274509803921569,28.0
+description_grouped,neural_network,ml,Education,0.4444444444444444,0.5714285714285714,0.5,14.0
+description_grouped,neural_network,ml,Entertainment,0.45871559633027525,0.7936507936507936,0.5813953488372093,63.0
+description_grouped,neural_network,ml,Food & Dining,0.7992957746478874,0.654178674351585,0.7194928684627575,347.0
+description_grouped,neural_network,ml,Gifts & Donations,0.0,0.0,0.0,14.0
+description_grouped,neural_network,ml,Health & Wellness,0.3488372093023256,0.38461538461538464,0.36585365853658536,39.0
+description_grouped,neural_network,ml,Housing & Bills,0.49230769230769234,0.6530612244897959,0.5614035087719298,49.0
+description_grouped,neural_network,ml,Income,0.9538461538461539,0.7469879518072289,0.8378378378378378,83.0
+description_grouped,neural_network,ml,Miscellaneous,0.52,0.3333333333333333,0.40625,39.0
+description_grouped,neural_network,ml,Savings & Investments,1.0,0.7251908396946565,0.8407079646017699,131.0
+description_grouped,neural_network,ml,Shopping & Supplies,0.30434782608695654,0.5526315789473685,0.3925233644859813,76.0
+description_grouped,neural_network,ml,Transfer,0.0,0.0,0.0,18.0
+description_grouped,neural_network,ml,Transportation,0.6790123456790124,0.5670103092783505,0.6179775280898876,97.0
+description_grouped,neural_network,ml,Travel & Lodging,0.15254237288135594,0.32142857142857145,0.20689655172413793,28.0
+description_grouped,neural_network,hybrid,Education,0.5,0.5714285714285714,0.5333333333333333,14.0
+description_grouped,neural_network,hybrid,Entertainment,0.4672897196261682,0.7936507936507936,0.5882352941176471,63.0
+description_grouped,neural_network,hybrid,Food & Dining,0.821875,0.7579250720461095,0.7886056971514243,347.0
+description_grouped,neural_network,hybrid,Gifts & Donations,0.0,0.0,0.0,14.0
+description_grouped,neural_network,hybrid,Health & Wellness,0.3488372093023256,0.38461538461538464,0.36585365853658536,39.0
+description_grouped,neural_network,hybrid,Housing & Bills,0.5285714285714286,0.7551020408163265,0.6218487394957983,49.0
+description_grouped,neural_network,hybrid,Income,0.9538461538461539,0.7469879518072289,0.8378378378378378,83.0
+description_grouped,neural_network,hybrid,Miscellaneous,0.5652173913043478,0.3333333333333333,0.41935483870967744,39.0
+description_grouped,neural_network,hybrid,Savings & Investments,1.0,0.7251908396946565,0.8407079646017699,131.0
+description_grouped,neural_network,hybrid,Shopping & Supplies,0.4117647058823529,0.5526315789473685,0.47191011235955055,76.0
+description_grouped,neural_network,hybrid,Transfer,0.0,0.0,0.0,18.0
+description_grouped,neural_network,hybrid,Transportation,0.6875,0.5670103092783505,0.6214689265536724,97.0
+description_grouped,neural_network,hybrid,Travel & Lodging,0.18032786885245902,0.39285714285714285,0.24719101123595505,28.0
+description_grouped,random_forest,ml,Education,0.6,0.21428571428571427,0.3157894736842105,14.0
+description_grouped,random_forest,ml,Entertainment,0.5104166666666666,0.7777777777777778,0.6163522012578616,63.0
+description_grouped,random_forest,ml,Food & Dining,0.5816876122082585,0.9337175792507204,0.7168141592920354,347.0
+description_grouped,random_forest,ml,Gifts & Donations,0.0,0.0,0.0,14.0
+description_grouped,random_forest,ml,Health & Wellness,0.25396825396825395,0.41025641025641024,0.3137254901960784,39.0
+description_grouped,random_forest,ml,Housing & Bills,0.3141025641025641,1.0,0.47804878048780486,49.0
+description_grouped,random_forest,ml,Income,0.7272727272727273,0.4819277108433735,0.5797101449275363,83.0
+description_grouped,random_forest,ml,Miscellaneous,1.0,0.05128205128205128,0.0975609756097561,39.0
+description_grouped,random_forest,ml,Savings & Investments,0.0,0.0,0.0,131.0
+description_grouped,random_forest,ml,Shopping & Supplies,0.3508771929824561,0.2631578947368421,0.3007518796992481,76.0
+description_grouped,random_forest,ml,Transfer,0.0,0.0,0.0,18.0
+description_grouped,random_forest,ml,Transportation,1.0,0.041237113402061855,0.07920792079207921,97.0
+description_grouped,random_forest,ml,Travel & Lodging,0.5,0.03571428571428571,0.06666666666666667,28.0
+description_grouped,random_forest,hybrid,Education,0.6,0.21428571428571427,0.3157894736842105,14.0
+description_grouped,random_forest,hybrid,Entertainment,0.5760869565217391,0.8412698412698413,0.6838709677419355,63.0
+description_grouped,random_forest,hybrid,Food & Dining,0.7233560090702947,0.9193083573487032,0.8096446700507615,347.0
+description_grouped,random_forest,hybrid,Gifts & Donations,0.0,0.0,0.0,14.0
+description_grouped,random_forest,hybrid,Health & Wellness,0.26229508196721313,0.41025641025641024,0.32,39.0
+description_grouped,random_forest,hybrid,Housing & Bills,0.3181818181818182,1.0,0.4827586206896552,49.0
+description_grouped,random_forest,hybrid,Income,0.7272727272727273,0.4819277108433735,0.5797101449275363,83.0
+description_grouped,random_forest,hybrid,Miscellaneous,1.0,0.05128205128205128,0.0975609756097561,39.0
+description_grouped,random_forest,hybrid,Savings & Investments,1.0,0.6335877862595419,0.7757009345794392,131.0
+description_grouped,random_forest,hybrid,Shopping & Supplies,0.44642857142857145,0.32894736842105265,0.3787878787878788,76.0
+description_grouped,random_forest,hybrid,Transfer,0.0,0.0,0.0,18.0
+description_grouped,random_forest,hybrid,Transportation,0.7954545454545454,0.36082474226804123,0.49645390070921985,97.0
+description_grouped,random_forest,hybrid,Travel & Lodging,0.75,0.10714285714285714,0.1875,28.0
+description_grouped,sgd_logistic,ml,Education,0.3,0.21428571428571427,0.25,14.0
+description_grouped,sgd_logistic,ml,Entertainment,0.5882352941176471,0.7936507936507936,0.6756756756756757,63.0
+description_grouped,sgd_logistic,ml,Food & Dining,0.7658959537572254,0.7636887608069164,0.7647907647907648,347.0
+description_grouped,sgd_logistic,ml,Gifts & Donations,0.65,0.9285714285714286,0.7647058823529411,14.0
+description_grouped,sgd_logistic,ml,Health & Wellness,0.32727272727272727,0.46153846153846156,0.3829787234042553,39.0
+description_grouped,sgd_logistic,ml,Housing & Bills,0.3939393939393939,0.2653061224489796,0.3170731707317073,49.0
+description_grouped,sgd_logistic,ml,Income,0.8478260869565217,0.9397590361445783,0.8914285714285715,83.0
+description_grouped,sgd_logistic,ml,Miscellaneous,0.8571428571428571,0.3076923076923077,0.4528301886792453,39.0
+description_grouped,sgd_logistic,ml,Savings & Investments,1.0,0.6335877862595419,0.7757009345794392,131.0
+description_grouped,sgd_logistic,ml,Shopping & Supplies,0.40384615384615385,0.5526315789473685,0.4666666666666667,76.0
+description_grouped,sgd_logistic,ml,Transfer,0.30357142857142855,0.9444444444444444,0.4594594594594595,18.0
+description_grouped,sgd_logistic,ml,Transportation,0.6233766233766234,0.4948453608247423,0.5517241379310345,97.0
+description_grouped,sgd_logistic,ml,Travel & Lodging,0.43478260869565216,0.35714285714285715,0.39215686274509803,28.0
+description_grouped,sgd_logistic,hybrid,Education,0.3,0.21428571428571427,0.25,14.0
+description_grouped,sgd_logistic,hybrid,Entertainment,0.5882352941176471,0.7936507936507936,0.6756756756756757,63.0
+description_grouped,sgd_logistic,hybrid,Food & Dining,0.7899159663865546,0.8126801152737753,0.8011363636363636,347.0
+description_grouped,sgd_logistic,hybrid,Gifts & Donations,0.65,0.9285714285714286,0.7647058823529411,14.0
+description_grouped,sgd_logistic,hybrid,Health & Wellness,0.32727272727272727,0.46153846153846156,0.3829787234042553,39.0
+description_grouped,sgd_logistic,hybrid,Housing & Bills,0.5555555555555556,0.5102040816326531,0.5319148936170213,49.0
+description_grouped,sgd_logistic,hybrid,Income,0.8478260869565217,0.9397590361445783,0.8914285714285715,83.0
+description_grouped,sgd_logistic,hybrid,Miscellaneous,0.8571428571428571,0.3076923076923077,0.4528301886792453,39.0
+description_grouped,sgd_logistic,hybrid,Savings & Investments,1.0,0.6335877862595419,0.7757009345794392,131.0
+description_grouped,sgd_logistic,hybrid,Shopping & Supplies,0.4772727272727273,0.5526315789473685,0.5121951219512195,76.0
+description_grouped,sgd_logistic,hybrid,Transfer,0.3469387755102041,0.9444444444444444,0.5074626865671642,18.0
+description_grouped,sgd_logistic,hybrid,Transportation,0.6363636363636364,0.5051546391752577,0.5632183908045977,97.0
+description_grouped,sgd_logistic,hybrid,Travel & Lodging,0.43478260869565216,0.35714285714285715,0.39215686274509803,28.0
+description_grouped,tfidf_knn,ml,Education,0.15789473684210525,0.21428571428571427,0.18181818181818182,14.0
+description_grouped,tfidf_knn,ml,Entertainment,0.6351351351351351,0.746031746031746,0.6861313868613139,63.0
+description_grouped,tfidf_knn,ml,Food & Dining,0.7549668874172185,0.6570605187319885,0.7026194144838213,347.0
+description_grouped,tfidf_knn,ml,Gifts & Donations,0.18181818181818182,0.14285714285714285,0.16,14.0
+description_grouped,tfidf_knn,ml,Health & Wellness,0.34285714285714286,0.3076923076923077,0.32432432432432434,39.0
+description_grouped,tfidf_knn,ml,Housing & Bills,0.29545454545454547,0.2653061224489796,0.27956989247311825,49.0
+description_grouped,tfidf_knn,ml,Income,0.7956989247311828,0.891566265060241,0.8409090909090909,83.0
+description_grouped,tfidf_knn,ml,Miscellaneous,0.25925925925925924,0.358974358974359,0.3010752688172043,39.0
+description_grouped,tfidf_knn,ml,Savings & Investments,1.0,0.6335877862595419,0.7757009345794392,131.0
+description_grouped,tfidf_knn,ml,Shopping & Supplies,0.28484848484848485,0.618421052631579,0.3900414937759336,76.0
+description_grouped,tfidf_knn,ml,Transfer,0.06896551724137931,0.1111111111111111,0.0851063829787234,18.0
+description_grouped,tfidf_knn,ml,Transportation,0.7121212121212122,0.4845360824742268,0.5766871165644172,97.0
+description_grouped,tfidf_knn,ml,Travel & Lodging,0.6086956521739131,0.5,0.5490196078431373,28.0
+description_grouped,tfidf_knn,hybrid,Education,0.15789473684210525,0.21428571428571427,0.18181818181818182,14.0
+description_grouped,tfidf_knn,hybrid,Entertainment,0.6575342465753424,0.7619047619047619,0.7058823529411765,63.0
+description_grouped,tfidf_knn,hybrid,Food & Dining,0.7924528301886793,0.7262247838616714,0.7578947368421053,347.0
+description_grouped,tfidf_knn,hybrid,Gifts & Donations,0.18181818181818182,0.14285714285714285,0.16,14.0
+description_grouped,tfidf_knn,hybrid,Health & Wellness,0.34285714285714286,0.3076923076923077,0.32432432432432434,39.0
+description_grouped,tfidf_knn,hybrid,Housing & Bills,0.44642857142857145,0.5102040816326531,0.47619047619047616,49.0
+description_grouped,tfidf_knn,hybrid,Income,0.7956989247311828,0.891566265060241,0.8409090909090909,83.0
+description_grouped,tfidf_knn,hybrid,Miscellaneous,0.25925925925925924,0.358974358974359,0.3010752688172043,39.0
+description_grouped,tfidf_knn,hybrid,Savings & Investments,1.0,0.6335877862595419,0.7757009345794392,131.0
+description_grouped,tfidf_knn,hybrid,Shopping & Supplies,0.33098591549295775,0.618421052631579,0.43119266055045874,76.0
+description_grouped,tfidf_knn,hybrid,Transfer,0.06896551724137931,0.1111111111111111,0.0851063829787234,18.0
+description_grouped,tfidf_knn,hybrid,Transportation,0.7272727272727273,0.4948453608247423,0.588957055214724,97.0
+description_grouped,tfidf_knn,hybrid,Travel & Lodging,0.7894736842105263,0.5357142857142857,0.6382978723404256,28.0
+merchant_grouped,embedding_knn,ml,Education,0.36666666666666664,0.7857142857142857,0.5,14.0
+merchant_grouped,embedding_knn,ml,Entertainment,0.5647058823529412,0.7619047619047619,0.6486486486486487,63.0
+merchant_grouped,embedding_knn,ml,Food & Dining,0.7815699658703071,0.659942363112392,0.715625,347.0
+merchant_grouped,embedding_knn,ml,Gifts & Donations,0.0,0.0,0.0,14.0
+merchant_grouped,embedding_knn,ml,Health & Wellness,0.19298245614035087,0.28205128205128205,0.22916666666666666,39.0
+merchant_grouped,embedding_knn,ml,Housing & Bills,0.4943820224719101,0.8979591836734694,0.6376811594202898,49.0
+merchant_grouped,embedding_knn,ml,Income,0.7358490566037735,0.46987951807228917,0.5735294117647058,83.0
+merchant_grouped,embedding_knn,ml,Miscellaneous,0.18518518518518517,0.2564102564102564,0.21505376344086022,39.0
+merchant_grouped,embedding_knn,ml,Savings & Investments,0.0,0.0,0.0,131.0
+merchant_grouped,embedding_knn,ml,Shopping & Supplies,0.34,0.4473684210526316,0.38636363636363635,76.0
+merchant_grouped,embedding_knn,ml,Transfer,0.0,0.0,0.0,18.0
+merchant_grouped,embedding_knn,ml,Transportation,0.29213483146067415,0.26804123711340205,0.27956989247311825,97.0
+merchant_grouped,embedding_knn,ml,Travel & Lodging,0.10309278350515463,0.35714285714285715,0.16,28.0
+merchant_grouped,embedding_knn,hybrid,Education,0.36666666666666664,0.7857142857142857,0.5,14.0
+merchant_grouped,embedding_knn,hybrid,Entertainment,0.5647058823529412,0.7619047619047619,0.6486486486486487,63.0
+merchant_grouped,embedding_knn,hybrid,Food & Dining,0.7815699658703071,0.659942363112392,0.715625,347.0
+merchant_grouped,embedding_knn,hybrid,Gifts & Donations,0.0,0.0,0.0,14.0
+merchant_grouped,embedding_knn,hybrid,Health & Wellness,0.19298245614035087,0.28205128205128205,0.22916666666666666,39.0
+merchant_grouped,embedding_knn,hybrid,Housing & Bills,0.4943820224719101,0.8979591836734694,0.6376811594202898,49.0
+merchant_grouped,embedding_knn,hybrid,Income,0.7358490566037735,0.46987951807228917,0.5735294117647058,83.0
+merchant_grouped,embedding_knn,hybrid,Miscellaneous,0.18518518518518517,0.2564102564102564,0.21505376344086022,39.0
+merchant_grouped,embedding_knn,hybrid,Savings & Investments,0.0,0.0,0.0,131.0
+merchant_grouped,embedding_knn,hybrid,Shopping & Supplies,0.34,0.4473684210526316,0.38636363636363635,76.0
+merchant_grouped,embedding_knn,hybrid,Transfer,0.0,0.0,0.0,18.0
+merchant_grouped,embedding_knn,hybrid,Transportation,0.29213483146067415,0.26804123711340205,0.27956989247311825,97.0
+merchant_grouped,embedding_knn,hybrid,Travel & Lodging,0.10309278350515463,0.35714285714285715,0.16,28.0
+merchant_grouped,neural_network,ml,Education,0.20833333333333334,0.35714285714285715,0.2631578947368421,14.0
+merchant_grouped,neural_network,ml,Entertainment,0.3511450381679389,0.7301587301587301,0.4742268041237113,63.0
+merchant_grouped,neural_network,ml,Food & Dining,0.8255451713395638,0.7636887608069164,0.7934131736526946,347.0
+merchant_grouped,neural_network,ml,Gifts & Donations,0.0,0.0,0.0,14.0
+merchant_grouped,neural_network,ml,Health & Wellness,0.34782608695652173,0.41025641025641024,0.3764705882352941,39.0
+merchant_grouped,neural_network,ml,Housing & Bills,0.7272727272727273,0.6530612244897959,0.6881720430107527,49.0
+merchant_grouped,neural_network,ml,Income,0.6842105263157895,0.9397590361445783,0.7918781725888325,83.0
+merchant_grouped,neural_network,ml,Miscellaneous,0.4482758620689655,0.3333333333333333,0.38235294117647056,39.0
+merchant_grouped,neural_network,ml,Savings & Investments,1.0,0.0916030534351145,0.16783216783216784,131.0
+merchant_grouped,neural_network,ml,Shopping & Supplies,0.16756756756756758,0.40789473684210525,0.23754789272030652,76.0
+merchant_grouped,neural_network,ml,Transfer,0.3170731707317073,0.7222222222222222,0.4406779661016949,18.0
+merchant_grouped,neural_network,ml,Transportation,0.7222222222222222,0.26804123711340205,0.39097744360902253,97.0
+merchant_grouped,neural_network,ml,Travel & Lodging,0.6,0.32142857142857145,0.4186046511627907,28.0
+merchant_grouped,neural_network,hybrid,Education,0.20833333333333334,0.35714285714285715,0.2631578947368421,14.0
+merchant_grouped,neural_network,hybrid,Entertainment,0.3511450381679389,0.7301587301587301,0.4742268041237113,63.0
+merchant_grouped,neural_network,hybrid,Food & Dining,0.8255451713395638,0.7636887608069164,0.7934131736526946,347.0
+merchant_grouped,neural_network,hybrid,Gifts & Donations,0.0,0.0,0.0,14.0
+merchant_grouped,neural_network,hybrid,Health & Wellness,0.34782608695652173,0.41025641025641024,0.3764705882352941,39.0
+merchant_grouped,neural_network,hybrid,Housing & Bills,0.7272727272727273,0.6530612244897959,0.6881720430107527,49.0
+merchant_grouped,neural_network,hybrid,Income,0.6842105263157895,0.9397590361445783,0.7918781725888325,83.0
+merchant_grouped,neural_network,hybrid,Miscellaneous,0.4482758620689655,0.3333333333333333,0.38235294117647056,39.0
+merchant_grouped,neural_network,hybrid,Savings & Investments,1.0,0.0916030534351145,0.16783216783216784,131.0
+merchant_grouped,neural_network,hybrid,Shopping & Supplies,0.16756756756756758,0.40789473684210525,0.23754789272030652,76.0
+merchant_grouped,neural_network,hybrid,Transfer,0.3170731707317073,0.7222222222222222,0.4406779661016949,18.0
+merchant_grouped,neural_network,hybrid,Transportation,0.7222222222222222,0.26804123711340205,0.39097744360902253,97.0
+merchant_grouped,neural_network,hybrid,Travel & Lodging,0.6,0.32142857142857145,0.4186046511627907,28.0
+merchant_grouped,random_forest,ml,Education,0.0,0.0,0.0,14.0
+merchant_grouped,random_forest,ml,Entertainment,0.35294117647058826,0.7619047619047619,0.4824120603015075,63.0
+merchant_grouped,random_forest,ml,Food & Dining,0.5184,0.9337175792507204,0.6666666666666666,347.0
+merchant_grouped,random_forest,ml,Gifts & Donations,0.0,0.0,0.0,14.0
+merchant_grouped,random_forest,ml,Health & Wellness,0.27586206896551724,0.41025641025641024,0.32989690721649484,39.0
+merchant_grouped,random_forest,ml,Housing & Bills,0.3308270676691729,0.8979591836734694,0.4835164835164835,49.0
+merchant_grouped,random_forest,ml,Income,0.48148148148148145,0.1566265060240964,0.23636363636363636,83.0
+merchant_grouped,random_forest,ml,Miscellaneous,1.0,0.05128205128205128,0.0975609756097561,39.0
+merchant_grouped,random_forest,ml,Savings & Investments,0.0,0.0,0.0,131.0
+merchant_grouped,random_forest,ml,Shopping & Supplies,0.5833333333333334,0.09210526315789473,0.1590909090909091,76.0
+merchant_grouped,random_forest,ml,Transfer,0.0,0.0,0.0,18.0
+merchant_grouped,random_forest,ml,Transportation,1.0,0.010309278350515464,0.02040816326530612,97.0
+merchant_grouped,random_forest,ml,Travel & Lodging,0.5,0.03571428571428571,0.06666666666666667,28.0
+merchant_grouped,random_forest,hybrid,Education,0.0,0.0,0.0,14.0
+merchant_grouped,random_forest,hybrid,Entertainment,0.35294117647058826,0.7619047619047619,0.4824120603015075,63.0
+merchant_grouped,random_forest,hybrid,Food & Dining,0.5184,0.9337175792507204,0.6666666666666666,347.0
+merchant_grouped,random_forest,hybrid,Gifts & Donations,0.0,0.0,0.0,14.0
+merchant_grouped,random_forest,hybrid,Health & Wellness,0.27586206896551724,0.41025641025641024,0.32989690721649484,39.0
+merchant_grouped,random_forest,hybrid,Housing & Bills,0.3308270676691729,0.8979591836734694,0.4835164835164835,49.0
+merchant_grouped,random_forest,hybrid,Income,0.48148148148148145,0.1566265060240964,0.23636363636363636,83.0
+merchant_grouped,random_forest,hybrid,Miscellaneous,1.0,0.05128205128205128,0.0975609756097561,39.0
+merchant_grouped,random_forest,hybrid,Savings & Investments,0.0,0.0,0.0,131.0
+merchant_grouped,random_forest,hybrid,Shopping & Supplies,0.5833333333333334,0.09210526315789473,0.1590909090909091,76.0
+merchant_grouped,random_forest,hybrid,Transfer,0.0,0.0,0.0,18.0
+merchant_grouped,random_forest,hybrid,Transportation,1.0,0.010309278350515464,0.02040816326530612,97.0
+merchant_grouped,random_forest,hybrid,Travel & Lodging,0.5,0.03571428571428571,0.06666666666666667,28.0
+merchant_grouped,sgd_logistic,ml,Education,0.2,0.07142857142857142,0.10526315789473684,14.0
+merchant_grouped,sgd_logistic,ml,Entertainment,0.6,0.7142857142857143,0.6521739130434783,63.0
+merchant_grouped,sgd_logistic,ml,Food & Dining,0.5691489361702128,0.9250720461095101,0.7047200878155873,347.0
+merchant_grouped,sgd_logistic,ml,Gifts & Donations,0.4482758620689655,0.9285714285714286,0.6046511627906976,14.0
+merchant_grouped,sgd_logistic,ml,Health & Wellness,0.6190476190476191,0.3333333333333333,0.43333333333333335,39.0
+merchant_grouped,sgd_logistic,ml,Housing & Bills,0.6271186440677966,0.7551020408163265,0.6851851851851852,49.0
+merchant_grouped,sgd_logistic,ml,Income,0.963855421686747,0.963855421686747,0.963855421686747,83.0
+merchant_grouped,sgd_logistic,ml,Miscellaneous,0.5625,0.23076923076923078,0.32727272727272727,39.0
+merchant_grouped,sgd_logistic,ml,Savings & Investments,1.0,0.0916030534351145,0.16783216783216784,131.0
+merchant_grouped,sgd_logistic,ml,Shopping & Supplies,0.4186046511627907,0.23684210526315788,0.3025210084033613,76.0
+merchant_grouped,sgd_logistic,ml,Transfer,0.234375,0.8333333333333334,0.36585365853658536,18.0
+merchant_grouped,sgd_logistic,ml,Transportation,0.5769230769230769,0.15463917525773196,0.24390243902439024,97.0
+merchant_grouped,sgd_logistic,ml,Travel & Lodging,1.0,0.03571428571428571,0.06896551724137931,28.0
+merchant_grouped,sgd_logistic,hybrid,Education,0.2,0.07142857142857142,0.10526315789473684,14.0
+merchant_grouped,sgd_logistic,hybrid,Entertainment,0.6,0.7142857142857143,0.6521739130434783,63.0
+merchant_grouped,sgd_logistic,hybrid,Food & Dining,0.5691489361702128,0.9250720461095101,0.7047200878155873,347.0
+merchant_grouped,sgd_logistic,hybrid,Gifts & Donations,0.4482758620689655,0.9285714285714286,0.6046511627906976,14.0
+merchant_grouped,sgd_logistic,hybrid,Health & Wellness,0.6190476190476191,0.3333333333333333,0.43333333333333335,39.0
+merchant_grouped,sgd_logistic,hybrid,Housing & Bills,0.6271186440677966,0.7551020408163265,0.6851851851851852,49.0
+merchant_grouped,sgd_logistic,hybrid,Income,0.963855421686747,0.963855421686747,0.963855421686747,83.0
+merchant_grouped,sgd_logistic,hybrid,Miscellaneous,0.5625,0.23076923076923078,0.32727272727272727,39.0
+merchant_grouped,sgd_logistic,hybrid,Savings & Investments,1.0,0.0916030534351145,0.16783216783216784,131.0
+merchant_grouped,sgd_logistic,hybrid,Shopping & Supplies,0.4186046511627907,0.23684210526315788,0.3025210084033613,76.0
+merchant_grouped,sgd_logistic,hybrid,Transfer,0.234375,0.8333333333333334,0.36585365853658536,18.0
+merchant_grouped,sgd_logistic,hybrid,Transportation,0.5769230769230769,0.15463917525773196,0.24390243902439024,97.0
+merchant_grouped,sgd_logistic,hybrid,Travel & Lodging,1.0,0.03571428571428571,0.06896551724137931,28.0
+merchant_grouped,tfidf_knn,ml,Education,0.2222222222222222,0.14285714285714285,0.17391304347826086,14.0
+merchant_grouped,tfidf_knn,ml,Entertainment,0.6133333333333333,0.7301587301587301,0.6666666666666666,63.0
+merchant_grouped,tfidf_knn,ml,Food & Dining,0.6984126984126984,0.760806916426513,0.7282758620689656,347.0
+merchant_grouped,tfidf_knn,ml,Gifts & Donations,0.1,0.14285714285714285,0.11764705882352941,14.0
+merchant_grouped,tfidf_knn,ml,Health & Wellness,0.2727272727272727,0.38461538461538464,0.3191489361702128,39.0
+merchant_grouped,tfidf_knn,ml,Housing & Bills,0.36363636363636365,0.4897959183673469,0.41739130434782606,49.0
+merchant_grouped,tfidf_knn,ml,Income,0.7752808988764045,0.8313253012048193,0.8023255813953488,83.0
+merchant_grouped,tfidf_knn,ml,Miscellaneous,0.14814814814814814,0.20512820512820512,0.17204301075268819,39.0
+merchant_grouped,tfidf_knn,ml,Savings & Investments,0.0,0.0,0.0,131.0
+merchant_grouped,tfidf_knn,ml,Shopping & Supplies,0.24324324324324326,0.35526315789473684,0.2887700534759358,76.0
+merchant_grouped,tfidf_knn,ml,Transfer,0.631578947368421,0.6666666666666666,0.6486486486486487,18.0
+merchant_grouped,tfidf_knn,ml,Transportation,0.13333333333333333,0.041237113402061855,0.06299212598425197,97.0
+merchant_grouped,tfidf_knn,ml,Travel & Lodging,0.06818181818181818,0.21428571428571427,0.10344827586206896,28.0
+merchant_grouped,tfidf_knn,hybrid,Education,0.2222222222222222,0.14285714285714285,0.17391304347826086,14.0
+merchant_grouped,tfidf_knn,hybrid,Entertainment,0.6133333333333333,0.7301587301587301,0.6666666666666666,63.0
+merchant_grouped,tfidf_knn,hybrid,Food & Dining,0.6984126984126984,0.760806916426513,0.7282758620689656,347.0
+merchant_grouped,tfidf_knn,hybrid,Gifts & Donations,0.1,0.14285714285714285,0.11764705882352941,14.0
+merchant_grouped,tfidf_knn,hybrid,Health & Wellness,0.2727272727272727,0.38461538461538464,0.3191489361702128,39.0
+merchant_grouped,tfidf_knn,hybrid,Housing & Bills,0.36363636363636365,0.4897959183673469,0.41739130434782606,49.0
+merchant_grouped,tfidf_knn,hybrid,Income,0.7752808988764045,0.8313253012048193,0.8023255813953488,83.0
+merchant_grouped,tfidf_knn,hybrid,Miscellaneous,0.14814814814814814,0.20512820512820512,0.17204301075268819,39.0
+merchant_grouped,tfidf_knn,hybrid,Savings & Investments,0.0,0.0,0.0,131.0
+merchant_grouped,tfidf_knn,hybrid,Shopping & Supplies,0.24324324324324326,0.35526315789473684,0.2887700534759358,76.0
+merchant_grouped,tfidf_knn,hybrid,Transfer,0.631578947368421,0.6666666666666666,0.6486486486486487,18.0
+merchant_grouped,tfidf_knn,hybrid,Transportation,0.13333333333333333,0.041237113402061855,0.06299212598425197,97.0
+merchant_grouped,tfidf_knn,hybrid,Travel & Lodging,0.06818181818181818,0.21428571428571427,0.10344827586206896,28.0
+moneydata,embedding_knn,ml,Entertainment,0.10556003223207092,0.7891566265060241,0.18621179815209665,166.0
+moneydata,embedding_knn,ml,Food & Dining,0.7777777777777778,0.5585106382978723,0.6501547987616099,940.0
+moneydata,embedding_knn,ml,Health & Wellness,0.11258278145695365,0.6296296296296297,0.19101123595505617,27.0
+moneydata,embedding_knn,ml,Housing & Bills,0.6768060836501901,0.33458646616541354,0.4477987421383648,532.0
+moneydata,embedding_knn,ml,Income,1.0,0.24795640326975477,0.39737991266375544,367.0
+moneydata,embedding_knn,ml,Savings & Investments,0.0,0.0,0.0,151.0
+moneydata,embedding_knn,ml,Shopping & Supplies,0.7913322632423756,0.3174500965872505,0.453125,1553.0
+moneydata,embedding_knn,ml,Travel & Lodging,0.6818181818181818,0.43548387096774194,0.531496062992126,310.0
+moneydata_novel_description_vs_v3,embedding_knn,ml,Entertainment,0.1050080775444265,0.7878787878787878,0.18531717747683535,165.0
+moneydata_novel_description_vs_v3,embedding_knn,ml,Food & Dining,0.7732919254658385,0.5454545454545454,0.6396917148362236,913.0
+moneydata_novel_description_vs_v3,embedding_knn,ml,Health & Wellness,0.11258278145695365,0.6296296296296297,0.19101123595505617,27.0
+moneydata_novel_description_vs_v3,embedding_knn,ml,Housing & Bills,0.6768060836501901,0.33458646616541354,0.4477987421383648,532.0
+moneydata_novel_description_vs_v3,embedding_knn,ml,Income,1.0,0.24795640326975477,0.39737991266375544,367.0
+moneydata_novel_description_vs_v3,embedding_knn,ml,Savings & Investments,0.0,0.0,0.0,151.0
+moneydata_novel_description_vs_v3,embedding_knn,ml,Shopping & Supplies,0.7903225806451613,0.3173575129533679,0.45286506469500926,1544.0
+moneydata_novel_description_vs_v3,embedding_knn,ml,Travel & Lodging,0.6631016042780749,0.41471571906354515,0.5102880658436214,299.0
+moneydata_novel_family_vs_v3,embedding_knn,ml,Entertainment,0.15931372549019607,0.8125,0.26639344262295084,160.0
+moneydata_novel_family_vs_v3,embedding_knn,ml,Food & Dining,0.75,0.5117647058823529,0.6083916083916084,850.0
+moneydata_novel_family_vs_v3,embedding_knn,ml,Health & Wellness,0.11258278145695365,0.6296296296296297,0.19101123595505617,27.0
+moneydata_novel_family_vs_v3,embedding_knn,ml,Housing & Bills,0.6768060836501901,0.33458646616541354,0.4477987421383648,532.0
+moneydata_novel_family_vs_v3,embedding_knn,ml,Income,1.0,0.25280898876404495,0.40358744394618834,356.0
+moneydata_novel_family_vs_v3,embedding_knn,ml,Savings & Investments,0.0,0.0,0.0,151.0
+moneydata_novel_family_vs_v3,embedding_knn,ml,Shopping & Supplies,0.3407821229050279,0.08802308802308802,0.13990825688073394,693.0
+moneydata_novel_family_vs_v3,embedding_knn,ml,Travel & Lodging,0.496,0.2616033755274262,0.3425414364640884,237.0
+moneydata,neural_network,ml,Entertainment,0.12102689486552567,0.5963855421686747,0.20121951219512196,166.0
+moneydata,neural_network,ml,Food & Dining,0.7824175824175824,0.7574468085106383,0.7697297297297298,940.0
+moneydata,neural_network,ml,Health & Wellness,0.08854166666666667,0.6296296296296297,0.1552511415525114,27.0
+moneydata,neural_network,ml,Housing & Bills,0.31616341030195383,0.33458646616541354,0.32511415525114157,532.0
+moneydata,neural_network,ml,Income,0.9807692307692307,0.13896457765667575,0.24343675417661098,367.0
+moneydata,neural_network,ml,Savings & Investments,0.0,0.0,0.0,151.0
+moneydata,neural_network,ml,Shopping & Supplies,0.4782608695652174,0.26915647134578236,0.34445817882159047,1553.0
+moneydata,neural_network,ml,Travel & Lodging,0.28044280442804426,0.24516129032258063,0.26161790017211706,310.0
+moneydata_novel_description_vs_v3,neural_network,ml,Entertainment,0.12024539877300613,0.593939393939394,0.2,165.0
+moneydata_novel_description_vs_v3,neural_network,ml,Food & Dining,0.7784090909090909,0.7502738225629791,0.7640825432236475,913.0
+moneydata_novel_description_vs_v3,neural_network,ml,Health & Wellness,0.08854166666666667,0.6296296296296297,0.1552511415525114,27.0
+moneydata_novel_description_vs_v3,neural_network,ml,Housing & Bills,0.31616341030195383,0.33458646616541354,0.32511415525114157,532.0
+moneydata_novel_description_vs_v3,neural_network,ml,Income,0.9807692307692307,0.13896457765667575,0.24343675417661098,367.0
+moneydata_novel_description_vs_v3,neural_network,ml,Savings & Investments,0.0,0.0,0.0,151.0
+moneydata_novel_description_vs_v3,neural_network,ml,Shopping & Supplies,0.47586206896551725,0.26813471502590674,0.34299917149958575,1544.0
+moneydata_novel_description_vs_v3,neural_network,ml,Travel & Lodging,0.25,0.21739130434782608,0.23255813953488372,299.0
+moneydata_novel_family_vs_v3,neural_network,ml,Entertainment,0.40082644628099173,0.60625,0.48258706467661694,160.0
+moneydata_novel_family_vs_v3,neural_network,ml,Food & Dining,0.7669543773119606,0.731764705882353,0.74894641782059,850.0
+moneydata_novel_family_vs_v3,neural_network,ml,Health & Wellness,0.08900523560209424,0.6296296296296297,0.1559633027522936,27.0
+moneydata_novel_family_vs_v3,neural_network,ml,Housing & Bills,0.3167259786476868,0.33458646616541354,0.32541133455210236,532.0
+moneydata_novel_family_vs_v3,neural_network,ml,Income,0.9807692307692307,0.14325842696629212,0.25,356.0
+moneydata_novel_family_vs_v3,neural_network,ml,Savings & Investments,0.0,0.0,0.0,151.0
+moneydata_novel_family_vs_v3,neural_network,ml,Shopping & Supplies,0.22945205479452055,0.19336219336219337,0.20986687548942834,693.0
+moneydata_novel_family_vs_v3,neural_network,ml,Travel & Lodging,0.22709163346613545,0.24050632911392406,0.2336065573770492,237.0
+moneydata,random_forest,ml,Entertainment,0.0804416403785489,0.6144578313253012,0.14225941422594143,166.0
+moneydata,random_forest,ml,Food & Dining,0.5568942436412316,0.8851063829787233,0.6836483155299918,940.0
+moneydata,random_forest,ml,Health & Wellness,0.06722689075630252,0.5925925925925926,0.12075471698113208,27.0
+moneydata,random_forest,ml,Housing & Bills,0.5195729537366548,0.2744360902255639,0.3591635916359164,532.0
+moneydata,random_forest,ml,Income,1.0,0.2016348773841962,0.3356009070294785,367.0
+moneydata,random_forest,ml,Savings & Investments,0.0,0.0,0.0,151.0
+moneydata,random_forest,ml,Shopping & Supplies,0.9578059071729957,0.29233741146168707,0.4479526393685249,1553.0
+moneydata,random_forest,ml,Travel & Lodging,1.0,0.07096774193548387,0.13253012048192772,310.0
+moneydata_novel_description_vs_v3,random_forest,ml,Entertainment,0.07984189723320158,0.6121212121212121,0.14125874125874127,165.0
+moneydata_novel_description_vs_v3,random_forest,ml,Food & Dining,0.5517477724468814,0.8817086527929902,0.678752107925801,913.0
+moneydata_novel_description_vs_v3,random_forest,ml,Health & Wellness,0.06779661016949153,0.5925925925925926,0.12167300380228137,27.0
+moneydata_novel_description_vs_v3,random_forest,ml,Housing & Bills,0.5195729537366548,0.2744360902255639,0.3591635916359164,532.0
+moneydata_novel_description_vs_v3,random_forest,ml,Income,1.0,0.2016348773841962,0.3356009070294785,367.0
+moneydata_novel_description_vs_v3,random_forest,ml,Savings & Investments,0.0,0.0,0.0,151.0
+moneydata_novel_description_vs_v3,random_forest,ml,Shopping & Supplies,0.9578059071729957,0.29404145077720206,0.4499504459861249,1544.0
+moneydata_novel_description_vs_v3,random_forest,ml,Travel & Lodging,1.0,0.046822742474916385,0.08945686900958466,299.0
+moneydata_novel_family_vs_v3,random_forest,ml,Entertainment,0.12052505966587113,0.63125,0.20240480961923848,160.0
+moneydata_novel_family_vs_v3,random_forest,ml,Food & Dining,0.5353535353535354,0.8729411764705882,0.6636851520572451,850.0
+moneydata_novel_family_vs_v3,random_forest,ml,Health & Wellness,0.06779661016949153,0.5925925925925926,0.12167300380228137,27.0
+moneydata_novel_family_vs_v3,random_forest,ml,Housing & Bills,0.5251798561151079,0.2744360902255639,0.36049382716049383,532.0
+moneydata_novel_family_vs_v3,random_forest,ml,Income,1.0,0.20786516853932585,0.34418604651162793,356.0
+moneydata_novel_family_vs_v3,random_forest,ml,Savings & Investments,0.0,0.0,0.0,151.0
+moneydata_novel_family_vs_v3,random_forest,ml,Shopping & Supplies,0.6666666666666666,0.04040404040404041,0.0761904761904762,693.0
+moneydata_novel_family_vs_v3,random_forest,ml,Travel & Lodging,1.0,0.05063291139240506,0.0963855421686747,237.0
+moneydata,sgd_logistic,ml,Entertainment,0.4406779661016949,0.46987951807228917,0.45481049562682213,166.0
+moneydata,sgd_logistic,ml,Food & Dining,0.5236024844720497,0.8968085106382979,0.6611764705882353,940.0
+moneydata,sgd_logistic,ml,Health & Wellness,0.0,0.0,0.0,27.0
+moneydata,sgd_logistic,ml,Housing & Bills,0.975,0.36654135338345867,0.5327868852459017,532.0
+moneydata,sgd_logistic,ml,Income,1.0,0.9700272479564033,0.9847856154910097,367.0
+moneydata,sgd_logistic,ml,Savings & Investments,0.0,0.0,0.0,151.0
+moneydata,sgd_logistic,ml,Shopping & Supplies,0.9433817903596021,0.793947198969736,0.8622377622377623,1553.0
+moneydata,sgd_logistic,ml,Travel & Lodging,0.7058823529411765,0.15483870967741936,0.25396825396825395,310.0
+moneydata_novel_description_vs_v3,sgd_logistic,ml,Entertainment,0.4476744186046512,0.4666666666666667,0.456973293768546,165.0
+moneydata_novel_description_vs_v3,sgd_logistic,ml,Food & Dining,0.5174160861304623,0.8948521358159912,0.6556982343499197,913.0
+moneydata_novel_description_vs_v3,sgd_logistic,ml,Health & Wellness,0.0,0.0,0.0,27.0
+moneydata_novel_description_vs_v3,sgd_logistic,ml,Housing & Bills,0.975,0.36654135338345867,0.5327868852459017,532.0
+moneydata_novel_description_vs_v3,sgd_logistic,ml,Income,1.0,0.9700272479564033,0.9847856154910097,367.0
+moneydata_novel_description_vs_v3,sgd_logistic,ml,Savings & Investments,0.0,0.0,0.0,151.0
+moneydata_novel_description_vs_v3,sgd_logistic,ml,Shopping & Supplies,0.9433817903596021,0.7985751295336787,0.8649596632760435,1544.0
+moneydata_novel_description_vs_v3,sgd_logistic,ml,Travel & Lodging,0.6491228070175439,0.12374581939799331,0.20786516853932585,299.0
+moneydata_novel_family_vs_v3,sgd_logistic,ml,Entertainment,0.46107784431137727,0.48125,0.4709480122324159,160.0
+moneydata_novel_family_vs_v3,sgd_logistic,ml,Food & Dining,0.49933774834437084,0.8870588235294118,0.6389830508474577,850.0
+moneydata_novel_family_vs_v3,sgd_logistic,ml,Health & Wellness,0.0,0.0,0.0,27.0
+moneydata_novel_family_vs_v3,sgd_logistic,ml,Housing & Bills,0.975,0.36654135338345867,0.5327868852459017,532.0
+moneydata_novel_family_vs_v3,sgd_logistic,ml,Income,1.0,0.9915730337078652,0.995768688293371,356.0
+moneydata_novel_family_vs_v3,sgd_logistic,ml,Savings & Investments,0.0,0.0,0.0,151.0
+moneydata_novel_family_vs_v3,sgd_logistic,ml,Shopping & Supplies,0.8543046357615894,0.5584415584415584,0.675392670157068,693.0
+moneydata_novel_family_vs_v3,sgd_logistic,ml,Travel & Lodging,0.5833333333333334,0.11814345991561181,0.19649122807017544,237.0
+moneydata,tfidf_knn,ml,Entertainment,0.47019867549668876,0.42771084337349397,0.4479495268138801,166.0
+moneydata,tfidf_knn,ml,Food & Dining,0.2743445692883895,0.31170212765957445,0.2918326693227092,940.0
+moneydata,tfidf_knn,ml,Health & Wellness,0.050397877984084884,0.7037037037037037,0.09405940594059406,27.0
+moneydata,tfidf_knn,ml,Housing & Bills,0.8,0.2706766917293233,0.4044943820224719,532.0
+moneydata,tfidf_knn,ml,Income,1.0,0.17438692098092642,0.29698375870069604,367.0
+moneydata,tfidf_knn,ml,Savings & Investments,0.0,0.0,0.0,151.0
+moneydata,tfidf_knn,ml,Shopping & Supplies,0.7521912350597609,0.6078557630392788,0.6723646723646723,1553.0
+moneydata,tfidf_knn,ml,Travel & Lodging,0.7012987012987013,0.17419354838709677,0.27906976744186046,310.0
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Entertainment,0.47297297297297297,0.42424242424242425,0.4472843450479233,165.0
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Food & Dining,0.25601539942252166,0.2913472070098576,0.2725409836065574,913.0
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Health & Wellness,0.05053191489361702,0.7037037037037037,0.09429280397022333,27.0
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Housing & Bills,0.8,0.2706766917293233,0.4044943820224719,532.0
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Income,1.0,0.17438692098092642,0.29698375870069604,367.0
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Savings & Investments,0.0,0.0,0.0,151.0
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Shopping & Supplies,0.7513988808952837,0.6088082901554405,0.6726296958855098,1544.0
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Travel & Lodging,0.6515151515151515,0.14381270903010032,0.2356164383561644,299.0
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Entertainment,0.48951048951048953,0.4375,0.46204620462046203,160.0
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Food & Dining,0.20927835051546392,0.2388235294117647,0.2230769230769231,850.0
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Health & Wellness,0.05053191489361702,0.7037037037037037,0.09429280397022333,27.0
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Housing & Bills,0.8,0.2706766917293233,0.4044943820224719,532.0
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Income,1.0,0.16573033707865167,0.28433734939759037,356.0
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Savings & Investments,0.0,0.0,0.0,151.0
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Shopping & Supplies,0.2344139650872818,0.13564213564213565,0.17184643510054845,693.0
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Travel & Lodging,0.5964912280701754,0.14345991561181434,0.23129251700680273,237.0

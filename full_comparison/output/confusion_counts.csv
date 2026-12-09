@@ -1,0 +1,2580 @@
+evaluation,method,component,actual,predicted,rows
+chronological,embedding_knn,ml,Entertainment,Entertainment,12
+chronological,embedding_knn,ml,Entertainment,Housing & Bills,1
+chronological,embedding_knn,ml,Food & Dining,Education,1
+chronological,embedding_knn,ml,Food & Dining,Entertainment,1
+chronological,embedding_knn,ml,Food & Dining,Food & Dining,58
+chronological,embedding_knn,ml,Food & Dining,Health & Wellness,1
+chronological,embedding_knn,ml,Food & Dining,Housing & Bills,2
+chronological,embedding_knn,ml,Food & Dining,Shopping & Supplies,1
+chronological,embedding_knn,ml,Food & Dining,Transportation,7
+chronological,embedding_knn,ml,Food & Dining,Travel & Lodging,3
+chronological,embedding_knn,ml,Gifts & Donations,Gifts & Donations,3
+chronological,embedding_knn,ml,Health & Wellness,Health & Wellness,4
+chronological,embedding_knn,ml,Health & Wellness,Housing & Bills,1
+chronological,embedding_knn,ml,Health & Wellness,Shopping & Supplies,3
+chronological,embedding_knn,ml,Housing & Bills,Housing & Bills,9
+chronological,embedding_knn,ml,Income,Food & Dining,1
+chronological,embedding_knn,ml,Income,Income,17
+chronological,embedding_knn,ml,Income,Miscellaneous,1
+chronological,embedding_knn,ml,Miscellaneous,Education,1
+chronological,embedding_knn,ml,Miscellaneous,Entertainment,3
+chronological,embedding_knn,ml,Miscellaneous,Housing & Bills,1
+chronological,embedding_knn,ml,Miscellaneous,Miscellaneous,4
+chronological,embedding_knn,ml,Miscellaneous,Transfer,1
+chronological,embedding_knn,ml,Miscellaneous,Transportation,1
+chronological,embedding_knn,ml,Savings & Investments,Savings & Investments,12
+chronological,embedding_knn,ml,Shopping & Supplies,Education,1
+chronological,embedding_knn,ml,Shopping & Supplies,Entertainment,1
+chronological,embedding_knn,ml,Shopping & Supplies,Food & Dining,6
+chronological,embedding_knn,ml,Shopping & Supplies,Health & Wellness,1
+chronological,embedding_knn,ml,Shopping & Supplies,Housing & Bills,2
+chronological,embedding_knn,ml,Shopping & Supplies,Shopping & Supplies,4
+chronological,embedding_knn,ml,Shopping & Supplies,Transportation,2
+chronological,embedding_knn,ml,Shopping & Supplies,Travel & Lodging,1
+chronological,embedding_knn,ml,Transfer,Transfer,3
+chronological,embedding_knn,ml,Transportation,Entertainment,1
+chronological,embedding_knn,ml,Transportation,Transportation,14
+chronological,embedding_knn,ml,Travel & Lodging,Food & Dining,1
+chronological,embedding_knn,ml,Travel & Lodging,Shopping & Supplies,4
+chronological,embedding_knn,ml,Travel & Lodging,Transportation,1
+chronological,embedding_knn,ml,Travel & Lodging,Travel & Lodging,11
+chronological,embedding_knn,hybrid,Entertainment,Entertainment,12
+chronological,embedding_knn,hybrid,Entertainment,Housing & Bills,1
+chronological,embedding_knn,hybrid,Food & Dining,Education,1
+chronological,embedding_knn,hybrid,Food & Dining,Entertainment,1
+chronological,embedding_knn,hybrid,Food & Dining,Food & Dining,59
+chronological,embedding_knn,hybrid,Food & Dining,Health & Wellness,1
+chronological,embedding_knn,hybrid,Food & Dining,Housing & Bills,1
+chronological,embedding_knn,hybrid,Food & Dining,Shopping & Supplies,1
+chronological,embedding_knn,hybrid,Food & Dining,Transportation,7
+chronological,embedding_knn,hybrid,Food & Dining,Travel & Lodging,3
+chronological,embedding_knn,hybrid,Gifts & Donations,Gifts & Donations,3
+chronological,embedding_knn,hybrid,Health & Wellness,Health & Wellness,4
+chronological,embedding_knn,hybrid,Health & Wellness,Housing & Bills,1
+chronological,embedding_knn,hybrid,Health & Wellness,Shopping & Supplies,3
+chronological,embedding_knn,hybrid,Housing & Bills,Housing & Bills,9
+chronological,embedding_knn,hybrid,Income,Food & Dining,1
+chronological,embedding_knn,hybrid,Income,Income,17
+chronological,embedding_knn,hybrid,Income,Miscellaneous,1
+chronological,embedding_knn,hybrid,Miscellaneous,Education,1
+chronological,embedding_knn,hybrid,Miscellaneous,Entertainment,3
+chronological,embedding_knn,hybrid,Miscellaneous,Housing & Bills,1
+chronological,embedding_knn,hybrid,Miscellaneous,Miscellaneous,4
+chronological,embedding_knn,hybrid,Miscellaneous,Transfer,1
+chronological,embedding_knn,hybrid,Miscellaneous,Transportation,1
+chronological,embedding_knn,hybrid,Savings & Investments,Savings & Investments,12
+chronological,embedding_knn,hybrid,Shopping & Supplies,Education,1
+chronological,embedding_knn,hybrid,Shopping & Supplies,Entertainment,1
+chronological,embedding_knn,hybrid,Shopping & Supplies,Food & Dining,6
+chronological,embedding_knn,hybrid,Shopping & Supplies,Health & Wellness,1
+chronological,embedding_knn,hybrid,Shopping & Supplies,Housing & Bills,2
+chronological,embedding_knn,hybrid,Shopping & Supplies,Shopping & Supplies,4
+chronological,embedding_knn,hybrid,Shopping & Supplies,Transportation,2
+chronological,embedding_knn,hybrid,Shopping & Supplies,Travel & Lodging,1
+chronological,embedding_knn,hybrid,Transfer,Transfer,3
+chronological,embedding_knn,hybrid,Transportation,Entertainment,1
+chronological,embedding_knn,hybrid,Transportation,Transportation,14
+chronological,embedding_knn,hybrid,Travel & Lodging,Food & Dining,1
+chronological,embedding_knn,hybrid,Travel & Lodging,Shopping & Supplies,4
+chronological,embedding_knn,hybrid,Travel & Lodging,Transportation,1
+chronological,embedding_knn,hybrid,Travel & Lodging,Travel & Lodging,11
+chronological,neural_network,ml,Entertainment,Entertainment,11
+chronological,neural_network,ml,Entertainment,Food & Dining,1
+chronological,neural_network,ml,Entertainment,Transportation,1
+chronological,neural_network,ml,Food & Dining,Entertainment,5
+chronological,neural_network,ml,Food & Dining,Food & Dining,61
+chronological,neural_network,ml,Food & Dining,Shopping & Supplies,2
+chronological,neural_network,ml,Food & Dining,Transportation,5
+chronological,neural_network,ml,Food & Dining,Travel & Lodging,1
+chronological,neural_network,ml,Gifts & Donations,Gifts & Donations,3
+chronological,neural_network,ml,Health & Wellness,Food & Dining,4
+chronological,neural_network,ml,Health & Wellness,Health & Wellness,4
+chronological,neural_network,ml,Housing & Bills,Housing & Bills,9
+chronological,neural_network,ml,Income,Entertainment,1
+chronological,neural_network,ml,Income,Food & Dining,1
+chronological,neural_network,ml,Income,Income,16
+chronological,neural_network,ml,Income,Transportation,1
+chronological,neural_network,ml,Miscellaneous,Entertainment,1
+chronological,neural_network,ml,Miscellaneous,Food & Dining,2
+chronological,neural_network,ml,Miscellaneous,Health & Wellness,2
+chronological,neural_network,ml,Miscellaneous,Miscellaneous,4
+chronological,neural_network,ml,Miscellaneous,Shopping & Supplies,2
+chronological,neural_network,ml,Savings & Investments,Savings & Investments,12
+chronological,neural_network,ml,Shopping & Supplies,Education,1
+chronological,neural_network,ml,Shopping & Supplies,Entertainment,1
+chronological,neural_network,ml,Shopping & Supplies,Food & Dining,5
+chronological,neural_network,ml,Shopping & Supplies,Health & Wellness,4
+chronological,neural_network,ml,Shopping & Supplies,Shopping & Supplies,7
+chronological,neural_network,ml,Transfer,Transfer,3
+chronological,neural_network,ml,Transportation,Entertainment,1
+chronological,neural_network,ml,Transportation,Transportation,14
+chronological,neural_network,ml,Travel & Lodging,Entertainment,6
+chronological,neural_network,ml,Travel & Lodging,Food & Dining,1
+chronological,neural_network,ml,Travel & Lodging,Transportation,4
+chronological,neural_network,ml,Travel & Lodging,Travel & Lodging,6
+chronological,neural_network,hybrid,Entertainment,Entertainment,11
+chronological,neural_network,hybrid,Entertainment,Food & Dining,1
+chronological,neural_network,hybrid,Entertainment,Transportation,1
+chronological,neural_network,hybrid,Food & Dining,Entertainment,4
+chronological,neural_network,hybrid,Food & Dining,Food & Dining,63
+chronological,neural_network,hybrid,Food & Dining,Shopping & Supplies,2
+chronological,neural_network,hybrid,Food & Dining,Transportation,4
+chronological,neural_network,hybrid,Food & Dining,Travel & Lodging,1
+chronological,neural_network,hybrid,Gifts & Donations,Gifts & Donations,3
+chronological,neural_network,hybrid,Health & Wellness,Food & Dining,4
+chronological,neural_network,hybrid,Health & Wellness,Health & Wellness,4
+chronological,neural_network,hybrid,Housing & Bills,Housing & Bills,9
+chronological,neural_network,hybrid,Income,Entertainment,1
+chronological,neural_network,hybrid,Income,Food & Dining,1
+chronological,neural_network,hybrid,Income,Income,16
+chronological,neural_network,hybrid,Income,Transportation,1
+chronological,neural_network,hybrid,Miscellaneous,Entertainment,1
+chronological,neural_network,hybrid,Miscellaneous,Food & Dining,2
+chronological,neural_network,hybrid,Miscellaneous,Health & Wellness,2
+chronological,neural_network,hybrid,Miscellaneous,Miscellaneous,4
+chronological,neural_network,hybrid,Miscellaneous,Shopping & Supplies,2
+chronological,neural_network,hybrid,Savings & Investments,Savings & Investments,12
+chronological,neural_network,hybrid,Shopping & Supplies,Education,1
+chronological,neural_network,hybrid,Shopping & Supplies,Entertainment,1
+chronological,neural_network,hybrid,Shopping & Supplies,Food & Dining,5
+chronological,neural_network,hybrid,Shopping & Supplies,Health & Wellness,4
+chronological,neural_network,hybrid,Shopping & Supplies,Shopping & Supplies,7
+chronological,neural_network,hybrid,Transfer,Transfer,3
+chronological,neural_network,hybrid,Transportation,Entertainment,1
+chronological,neural_network,hybrid,Transportation,Transportation,14
+chronological,neural_network,hybrid,Travel & Lodging,Entertainment,6
+chronological,neural_network,hybrid,Travel & Lodging,Food & Dining,1
+chronological,neural_network,hybrid,Travel & Lodging,Transportation,4
+chronological,neural_network,hybrid,Travel & Lodging,Travel & Lodging,6
+chronological,random_forest,ml,Entertainment,Entertainment,11
+chronological,random_forest,ml,Entertainment,Food & Dining,2
+chronological,random_forest,ml,Food & Dining,Food & Dining,69
+chronological,random_forest,ml,Food & Dining,Housing & Bills,4
+chronological,random_forest,ml,Food & Dining,Transportation,1
+chronological,random_forest,ml,Gifts & Donations,Gifts & Donations,3
+chronological,random_forest,ml,Health & Wellness,Food & Dining,4
+chronological,random_forest,ml,Health & Wellness,Health & Wellness,4
+chronological,random_forest,ml,Housing & Bills,Housing & Bills,9
+chronological,random_forest,ml,Income,Entertainment,2
+chronological,random_forest,ml,Income,Housing & Bills,2
+chronological,random_forest,ml,Income,Income,15
+chronological,random_forest,ml,Miscellaneous,Food & Dining,7
+chronological,random_forest,ml,Miscellaneous,Housing & Bills,2
+chronological,random_forest,ml,Miscellaneous,Miscellaneous,2
+chronological,random_forest,ml,Savings & Investments,Savings & Investments,12
+chronological,random_forest,ml,Shopping & Supplies,Entertainment,3
+chronological,random_forest,ml,Shopping & Supplies,Food & Dining,13
+chronological,random_forest,ml,Shopping & Supplies,Shopping & Supplies,2
+chronological,random_forest,ml,Transfer,Housing & Bills,1
+chronological,random_forest,ml,Transfer,Transfer,2
+chronological,random_forest,ml,Transportation,Food & Dining,1
+chronological,random_forest,ml,Transportation,Housing & Bills,1
+chronological,random_forest,ml,Transportation,Transportation,13
+chronological,random_forest,ml,Travel & Lodging,Food & Dining,13
+chronological,random_forest,ml,Travel & Lodging,Housing & Bills,4
+chronological,random_forest,hybrid,Entertainment,Entertainment,11
+chronological,random_forest,hybrid,Entertainment,Food & Dining,2
+chronological,random_forest,hybrid,Food & Dining,Food & Dining,69
+chronological,random_forest,hybrid,Food & Dining,Housing & Bills,4
+chronological,random_forest,hybrid,Food & Dining,Transportation,1
+chronological,random_forest,hybrid,Gifts & Donations,Gifts & Donations,3
+chronological,random_forest,hybrid,Health & Wellness,Food & Dining,4
+chronological,random_forest,hybrid,Health & Wellness,Health & Wellness,4
+chronological,random_forest,hybrid,Housing & Bills,Housing & Bills,9
+chronological,random_forest,hybrid,Income,Entertainment,2
+chronological,random_forest,hybrid,Income,Housing & Bills,2
+chronological,random_forest,hybrid,Income,Income,15
+chronological,random_forest,hybrid,Miscellaneous,Food & Dining,7
+chronological,random_forest,hybrid,Miscellaneous,Housing & Bills,2
+chronological,random_forest,hybrid,Miscellaneous,Miscellaneous,2
+chronological,random_forest,hybrid,Savings & Investments,Savings & Investments,12
+chronological,random_forest,hybrid,Shopping & Supplies,Entertainment,3
+chronological,random_forest,hybrid,Shopping & Supplies,Food & Dining,12
+chronological,random_forest,hybrid,Shopping & Supplies,Shopping & Supplies,3
+chronological,random_forest,hybrid,Transfer,Housing & Bills,1
+chronological,random_forest,hybrid,Transfer,Transfer,2
+chronological,random_forest,hybrid,Transportation,Food & Dining,1
+chronological,random_forest,hybrid,Transportation,Housing & Bills,1
+chronological,random_forest,hybrid,Transportation,Transportation,13
+chronological,random_forest,hybrid,Travel & Lodging,Food & Dining,13
+chronological,random_forest,hybrid,Travel & Lodging,Housing & Bills,4
+chronological,sgd_logistic,ml,Entertainment,Entertainment,11
+chronological,sgd_logistic,ml,Entertainment,Food & Dining,1
+chronological,sgd_logistic,ml,Entertainment,Shopping & Supplies,1
+chronological,sgd_logistic,ml,Food & Dining,Food & Dining,65
+chronological,sgd_logistic,ml,Food & Dining,Shopping & Supplies,7
+chronological,sgd_logistic,ml,Food & Dining,Transportation,1
+chronological,sgd_logistic,ml,Food & Dining,Travel & Lodging,1
+chronological,sgd_logistic,ml,Gifts & Donations,Gifts & Donations,3
+chronological,sgd_logistic,ml,Health & Wellness,Food & Dining,4
+chronological,sgd_logistic,ml,Health & Wellness,Health & Wellness,3
+chronological,sgd_logistic,ml,Health & Wellness,Shopping & Supplies,1
+chronological,sgd_logistic,ml,Housing & Bills,Housing & Bills,9
+chronological,sgd_logistic,ml,Income,Income,18
+chronological,sgd_logistic,ml,Income,Miscellaneous,1
+chronological,sgd_logistic,ml,Miscellaneous,Food & Dining,3
+chronological,sgd_logistic,ml,Miscellaneous,Gifts & Donations,1
+chronological,sgd_logistic,ml,Miscellaneous,Housing & Bills,1
+chronological,sgd_logistic,ml,Miscellaneous,Miscellaneous,5
+chronological,sgd_logistic,ml,Miscellaneous,Shopping & Supplies,1
+chronological,sgd_logistic,ml,Savings & Investments,Savings & Investments,12
+chronological,sgd_logistic,ml,Shopping & Supplies,Entertainment,2
+chronological,sgd_logistic,ml,Shopping & Supplies,Food & Dining,7
+chronological,sgd_logistic,ml,Shopping & Supplies,Shopping & Supplies,9
+chronological,sgd_logistic,ml,Transfer,Transfer,3
+chronological,sgd_logistic,ml,Transportation,Shopping & Supplies,1
+chronological,sgd_logistic,ml,Transportation,Transportation,14
+chronological,sgd_logistic,ml,Travel & Lodging,Food & Dining,11
+chronological,sgd_logistic,ml,Travel & Lodging,Shopping & Supplies,5
+chronological,sgd_logistic,ml,Travel & Lodging,Travel & Lodging,1
+chronological,sgd_logistic,hybrid,Entertainment,Entertainment,11
+chronological,sgd_logistic,hybrid,Entertainment,Food & Dining,1
+chronological,sgd_logistic,hybrid,Entertainment,Shopping & Supplies,1
+chronological,sgd_logistic,hybrid,Food & Dining,Food & Dining,65
+chronological,sgd_logistic,hybrid,Food & Dining,Shopping & Supplies,7
+chronological,sgd_logistic,hybrid,Food & Dining,Transportation,1
+chronological,sgd_logistic,hybrid,Food & Dining,Travel & Lodging,1
+chronological,sgd_logistic,hybrid,Gifts & Donations,Gifts & Donations,3
+chronological,sgd_logistic,hybrid,Health & Wellness,Food & Dining,4
+chronological,sgd_logistic,hybrid,Health & Wellness,Health & Wellness,3
+chronological,sgd_logistic,hybrid,Health & Wellness,Shopping & Supplies,1
+chronological,sgd_logistic,hybrid,Housing & Bills,Housing & Bills,9
+chronological,sgd_logistic,hybrid,Income,Income,18
+chronological,sgd_logistic,hybrid,Income,Miscellaneous,1
+chronological,sgd_logistic,hybrid,Miscellaneous,Food & Dining,3
+chronological,sgd_logistic,hybrid,Miscellaneous,Gifts & Donations,1
+chronological,sgd_logistic,hybrid,Miscellaneous,Housing & Bills,1
+chronological,sgd_logistic,hybrid,Miscellaneous,Miscellaneous,5
+chronological,sgd_logistic,hybrid,Miscellaneous,Shopping & Supplies,1
+chronological,sgd_logistic,hybrid,Savings & Investments,Savings & Investments,12
+chronological,sgd_logistic,hybrid,Shopping & Supplies,Entertainment,2
+chronological,sgd_logistic,hybrid,Shopping & Supplies,Food & Dining,7
+chronological,sgd_logistic,hybrid,Shopping & Supplies,Shopping & Supplies,9
+chronological,sgd_logistic,hybrid,Transfer,Transfer,3
+chronological,sgd_logistic,hybrid,Transportation,Shopping & Supplies,1
+chronological,sgd_logistic,hybrid,Transportation,Transportation,14
+chronological,sgd_logistic,hybrid,Travel & Lodging,Food & Dining,11
+chronological,sgd_logistic,hybrid,Travel & Lodging,Shopping & Supplies,5
+chronological,sgd_logistic,hybrid,Travel & Lodging,Travel & Lodging,1
+chronological,tfidf_knn,ml,Entertainment,Entertainment,11
+chronological,tfidf_knn,ml,Entertainment,Food & Dining,1
+chronological,tfidf_knn,ml,Entertainment,Miscellaneous,1
+chronological,tfidf_knn,ml,Food & Dining,Food & Dining,58
+chronological,tfidf_knn,ml,Food & Dining,Housing & Bills,3
+chronological,tfidf_knn,ml,Food & Dining,Shopping & Supplies,11
+chronological,tfidf_knn,ml,Food & Dining,Transportation,2
+chronological,tfidf_knn,ml,Gifts & Donations,Gifts & Donations,3
+chronological,tfidf_knn,ml,Health & Wellness,Food & Dining,3
+chronological,tfidf_knn,ml,Health & Wellness,Health & Wellness,3
+chronological,tfidf_knn,ml,Health & Wellness,Housing & Bills,1
+chronological,tfidf_knn,ml,Health & Wellness,Shopping & Supplies,1
+chronological,tfidf_knn,ml,Housing & Bills,Housing & Bills,9
+chronological,tfidf_knn,ml,Income,Housing & Bills,1
+chronological,tfidf_knn,ml,Income,Income,16
+chronological,tfidf_knn,ml,Income,Miscellaneous,1
+chronological,tfidf_knn,ml,Income,Transportation,1
+chronological,tfidf_knn,ml,Miscellaneous,Food & Dining,1
+chronological,tfidf_knn,ml,Miscellaneous,Income,1
+chronological,tfidf_knn,ml,Miscellaneous,Miscellaneous,5
+chronological,tfidf_knn,ml,Miscellaneous,Shopping & Supplies,2
+chronological,tfidf_knn,ml,Miscellaneous,Transfer,1
+chronological,tfidf_knn,ml,Miscellaneous,Travel & Lodging,1
+chronological,tfidf_knn,ml,Savings & Investments,Savings & Investments,12
+chronological,tfidf_knn,ml,Shopping & Supplies,Entertainment,1
+chronological,tfidf_knn,ml,Shopping & Supplies,Food & Dining,3
+chronological,tfidf_knn,ml,Shopping & Supplies,Housing & Bills,1
+chronological,tfidf_knn,ml,Shopping & Supplies,Shopping & Supplies,11
+chronological,tfidf_knn,ml,Shopping & Supplies,Transportation,1
+chronological,tfidf_knn,ml,Shopping & Supplies,Travel & Lodging,1
+chronological,tfidf_knn,ml,Transfer,Transfer,3
+chronological,tfidf_knn,ml,Transportation,Shopping & Supplies,1
+chronological,tfidf_knn,ml,Transportation,Transportation,14
+chronological,tfidf_knn,ml,Travel & Lodging,Food & Dining,6
+chronological,tfidf_knn,ml,Travel & Lodging,Housing & Bills,1
+chronological,tfidf_knn,ml,Travel & Lodging,Shopping & Supplies,9
+chronological,tfidf_knn,ml,Travel & Lodging,Travel & Lodging,1
+chronological,tfidf_knn,hybrid,Entertainment,Entertainment,11
+chronological,tfidf_knn,hybrid,Entertainment,Food & Dining,1
+chronological,tfidf_knn,hybrid,Entertainment,Miscellaneous,1
+chronological,tfidf_knn,hybrid,Food & Dining,Food & Dining,58
+chronological,tfidf_knn,hybrid,Food & Dining,Housing & Bills,3
+chronological,tfidf_knn,hybrid,Food & Dining,Shopping & Supplies,11
+chronological,tfidf_knn,hybrid,Food & Dining,Transportation,2
+chronological,tfidf_knn,hybrid,Gifts & Donations,Gifts & Donations,3
+chronological,tfidf_knn,hybrid,Health & Wellness,Food & Dining,3
+chronological,tfidf_knn,hybrid,Health & Wellness,Health & Wellness,3
+chronological,tfidf_knn,hybrid,Health & Wellness,Housing & Bills,1
+chronological,tfidf_knn,hybrid,Health & Wellness,Shopping & Supplies,1
+chronological,tfidf_knn,hybrid,Housing & Bills,Housing & Bills,9
+chronological,tfidf_knn,hybrid,Income,Housing & Bills,1
+chronological,tfidf_knn,hybrid,Income,Income,16
+chronological,tfidf_knn,hybrid,Income,Miscellaneous,1
+chronological,tfidf_knn,hybrid,Income,Transportation,1
+chronological,tfidf_knn,hybrid,Miscellaneous,Food & Dining,1
+chronological,tfidf_knn,hybrid,Miscellaneous,Income,1
+chronological,tfidf_knn,hybrid,Miscellaneous,Miscellaneous,5
+chronological,tfidf_knn,hybrid,Miscellaneous,Shopping & Supplies,2
+chronological,tfidf_knn,hybrid,Miscellaneous,Transfer,1
+chronological,tfidf_knn,hybrid,Miscellaneous,Travel & Lodging,1
+chronological,tfidf_knn,hybrid,Savings & Investments,Savings & Investments,12
+chronological,tfidf_knn,hybrid,Shopping & Supplies,Entertainment,1
+chronological,tfidf_knn,hybrid,Shopping & Supplies,Food & Dining,3
+chronological,tfidf_knn,hybrid,Shopping & Supplies,Housing & Bills,1
+chronological,tfidf_knn,hybrid,Shopping & Supplies,Shopping & Supplies,11
+chronological,tfidf_knn,hybrid,Shopping & Supplies,Transportation,1
+chronological,tfidf_knn,hybrid,Shopping & Supplies,Travel & Lodging,1
+chronological,tfidf_knn,hybrid,Transfer,Transfer,3
+chronological,tfidf_knn,hybrid,Transportation,Shopping & Supplies,1
+chronological,tfidf_knn,hybrid,Transportation,Transportation,14
+chronological,tfidf_knn,hybrid,Travel & Lodging,Food & Dining,6
+chronological,tfidf_knn,hybrid,Travel & Lodging,Housing & Bills,1
+chronological,tfidf_knn,hybrid,Travel & Lodging,Shopping & Supplies,9
+chronological,tfidf_knn,hybrid,Travel & Lodging,Travel & Lodging,1
+description_grouped,embedding_knn,ml,Education,Education,11
+description_grouped,embedding_knn,ml,Education,Entertainment,1
+description_grouped,embedding_knn,ml,Education,Health & Wellness,1
+description_grouped,embedding_knn,ml,Education,Transfer,1
+description_grouped,embedding_knn,ml,Entertainment,Entertainment,53
+description_grouped,embedding_knn,ml,Entertainment,Food & Dining,1
+description_grouped,embedding_knn,ml,Entertainment,Health & Wellness,1
+description_grouped,embedding_knn,ml,Entertainment,Shopping & Supplies,7
+description_grouped,embedding_knn,ml,Entertainment,Travel & Lodging,1
+description_grouped,embedding_knn,ml,Food & Dining,Education,6
+description_grouped,embedding_knn,ml,Food & Dining,Entertainment,12
+description_grouped,embedding_knn,ml,Food & Dining,Food & Dining,266
+description_grouped,embedding_knn,ml,Food & Dining,Health & Wellness,8
+description_grouped,embedding_knn,ml,Food & Dining,Housing & Bills,4
+description_grouped,embedding_knn,ml,Food & Dining,Miscellaneous,1
+description_grouped,embedding_knn,ml,Food & Dining,Shopping & Supplies,31
+description_grouped,embedding_knn,ml,Food & Dining,Transportation,16
+description_grouped,embedding_knn,ml,Food & Dining,Travel & Lodging,3
+description_grouped,embedding_knn,ml,Gifts & Donations,Education,3
+description_grouped,embedding_knn,ml,Gifts & Donations,Health & Wellness,11
+description_grouped,embedding_knn,ml,Health & Wellness,Education,1
+description_grouped,embedding_knn,ml,Health & Wellness,Entertainment,1
+description_grouped,embedding_knn,ml,Health & Wellness,Food & Dining,6
+description_grouped,embedding_knn,ml,Health & Wellness,Gifts & Donations,8
+description_grouped,embedding_knn,ml,Health & Wellness,Health & Wellness,13
+description_grouped,embedding_knn,ml,Health & Wellness,Housing & Bills,1
+description_grouped,embedding_knn,ml,Health & Wellness,Shopping & Supplies,9
+description_grouped,embedding_knn,ml,Housing & Bills,Housing & Bills,25
+description_grouped,embedding_knn,ml,Housing & Bills,Transfer,12
+description_grouped,embedding_knn,ml,Housing & Bills,Transportation,12
+description_grouped,embedding_knn,ml,Income,Education,1
+description_grouped,embedding_knn,ml,Income,Health & Wellness,2
+description_grouped,embedding_knn,ml,Income,Income,72
+description_grouped,embedding_knn,ml,Income,Miscellaneous,1
+description_grouped,embedding_knn,ml,Income,Transfer,6
+description_grouped,embedding_knn,ml,Income,Transportation,1
+description_grouped,embedding_knn,ml,Miscellaneous,Education,1
+description_grouped,embedding_knn,ml,Miscellaneous,Entertainment,2
+description_grouped,embedding_knn,ml,Miscellaneous,Food & Dining,6
+description_grouped,embedding_knn,ml,Miscellaneous,Health & Wellness,8
+description_grouped,embedding_knn,ml,Miscellaneous,Housing & Bills,1
+description_grouped,embedding_knn,ml,Miscellaneous,Miscellaneous,10
+description_grouped,embedding_knn,ml,Miscellaneous,Shopping & Supplies,7
+description_grouped,embedding_knn,ml,Miscellaneous,Transfer,2
+description_grouped,embedding_knn,ml,Miscellaneous,Transportation,2
+description_grouped,embedding_knn,ml,Savings & Investments,Income,13
+description_grouped,embedding_knn,ml,Savings & Investments,Miscellaneous,35
+description_grouped,embedding_knn,ml,Savings & Investments,Savings & Investments,83
+description_grouped,embedding_knn,ml,Shopping & Supplies,Education,3
+description_grouped,embedding_knn,ml,Shopping & Supplies,Entertainment,4
+description_grouped,embedding_knn,ml,Shopping & Supplies,Food & Dining,13
+description_grouped,embedding_knn,ml,Shopping & Supplies,Health & Wellness,7
+description_grouped,embedding_knn,ml,Shopping & Supplies,Housing & Bills,2
+description_grouped,embedding_knn,ml,Shopping & Supplies,Shopping & Supplies,42
+description_grouped,embedding_knn,ml,Shopping & Supplies,Transportation,4
+description_grouped,embedding_knn,ml,Shopping & Supplies,Travel & Lodging,1
+description_grouped,embedding_knn,ml,Transfer,Health & Wellness,3
+description_grouped,embedding_knn,ml,Transfer,Housing & Bills,14
+description_grouped,embedding_knn,ml,Transfer,Income,1
+description_grouped,embedding_knn,ml,Transportation,Education,2
+description_grouped,embedding_knn,ml,Transportation,Entertainment,13
+description_grouped,embedding_knn,ml,Transportation,Food & Dining,10
+description_grouped,embedding_knn,ml,Transportation,Health & Wellness,1
+description_grouped,embedding_knn,ml,Transportation,Housing & Bills,12
+description_grouped,embedding_knn,ml,Transportation,Shopping & Supplies,11
+description_grouped,embedding_knn,ml,Transportation,Transportation,46
+description_grouped,embedding_knn,ml,Transportation,Travel & Lodging,2
+description_grouped,embedding_knn,ml,Travel & Lodging,Food & Dining,3
+description_grouped,embedding_knn,ml,Travel & Lodging,Health & Wellness,2
+description_grouped,embedding_knn,ml,Travel & Lodging,Miscellaneous,1
+description_grouped,embedding_knn,ml,Travel & Lodging,Shopping & Supplies,6
+description_grouped,embedding_knn,ml,Travel & Lodging,Travel & Lodging,16
+description_grouped,embedding_knn,hybrid,Education,Education,11
+description_grouped,embedding_knn,hybrid,Education,Entertainment,1
+description_grouped,embedding_knn,hybrid,Education,Health & Wellness,1
+description_grouped,embedding_knn,hybrid,Education,Transfer,1
+description_grouped,embedding_knn,hybrid,Entertainment,Entertainment,53
+description_grouped,embedding_knn,hybrid,Entertainment,Food & Dining,1
+description_grouped,embedding_knn,hybrid,Entertainment,Health & Wellness,1
+description_grouped,embedding_knn,hybrid,Entertainment,Shopping & Supplies,7
+description_grouped,embedding_knn,hybrid,Entertainment,Travel & Lodging,1
+description_grouped,embedding_knn,hybrid,Food & Dining,Education,6
+description_grouped,embedding_knn,hybrid,Food & Dining,Entertainment,12
+description_grouped,embedding_knn,hybrid,Food & Dining,Food & Dining,272
+description_grouped,embedding_knn,hybrid,Food & Dining,Health & Wellness,8
+description_grouped,embedding_knn,hybrid,Food & Dining,Housing & Bills,3
+description_grouped,embedding_knn,hybrid,Food & Dining,Miscellaneous,1
+description_grouped,embedding_knn,hybrid,Food & Dining,Shopping & Supplies,26
+description_grouped,embedding_knn,hybrid,Food & Dining,Transportation,16
+description_grouped,embedding_knn,hybrid,Food & Dining,Travel & Lodging,3
+description_grouped,embedding_knn,hybrid,Gifts & Donations,Education,3
+description_grouped,embedding_knn,hybrid,Gifts & Donations,Health & Wellness,11
+description_grouped,embedding_knn,hybrid,Health & Wellness,Education,1
+description_grouped,embedding_knn,hybrid,Health & Wellness,Entertainment,1
+description_grouped,embedding_knn,hybrid,Health & Wellness,Food & Dining,6
+description_grouped,embedding_knn,hybrid,Health & Wellness,Gifts & Donations,8
+description_grouped,embedding_knn,hybrid,Health & Wellness,Health & Wellness,13
+description_grouped,embedding_knn,hybrid,Health & Wellness,Housing & Bills,1
+description_grouped,embedding_knn,hybrid,Health & Wellness,Shopping & Supplies,9
+description_grouped,embedding_knn,hybrid,Housing & Bills,Housing & Bills,25
+description_grouped,embedding_knn,hybrid,Housing & Bills,Transfer,12
+description_grouped,embedding_knn,hybrid,Housing & Bills,Transportation,12
+description_grouped,embedding_knn,hybrid,Income,Education,1
+description_grouped,embedding_knn,hybrid,Income,Health & Wellness,2
+description_grouped,embedding_knn,hybrid,Income,Income,72
+description_grouped,embedding_knn,hybrid,Income,Miscellaneous,1
+description_grouped,embedding_knn,hybrid,Income,Transfer,6
+description_grouped,embedding_knn,hybrid,Income,Transportation,1
+description_grouped,embedding_knn,hybrid,Miscellaneous,Education,1
+description_grouped,embedding_knn,hybrid,Miscellaneous,Entertainment,2
+description_grouped,embedding_knn,hybrid,Miscellaneous,Food & Dining,6
+description_grouped,embedding_knn,hybrid,Miscellaneous,Health & Wellness,8
+description_grouped,embedding_knn,hybrid,Miscellaneous,Housing & Bills,1
+description_grouped,embedding_knn,hybrid,Miscellaneous,Miscellaneous,10
+description_grouped,embedding_knn,hybrid,Miscellaneous,Shopping & Supplies,7
+description_grouped,embedding_knn,hybrid,Miscellaneous,Transfer,2
+description_grouped,embedding_knn,hybrid,Miscellaneous,Transportation,2
+description_grouped,embedding_knn,hybrid,Savings & Investments,Income,13
+description_grouped,embedding_knn,hybrid,Savings & Investments,Miscellaneous,35
+description_grouped,embedding_knn,hybrid,Savings & Investments,Savings & Investments,83
+description_grouped,embedding_knn,hybrid,Shopping & Supplies,Education,3
+description_grouped,embedding_knn,hybrid,Shopping & Supplies,Entertainment,3
+description_grouped,embedding_knn,hybrid,Shopping & Supplies,Food & Dining,13
+description_grouped,embedding_knn,hybrid,Shopping & Supplies,Health & Wellness,7
+description_grouped,embedding_knn,hybrid,Shopping & Supplies,Housing & Bills,2
+description_grouped,embedding_knn,hybrid,Shopping & Supplies,Shopping & Supplies,43
+description_grouped,embedding_knn,hybrid,Shopping & Supplies,Transportation,4
+description_grouped,embedding_knn,hybrid,Shopping & Supplies,Travel & Lodging,1
+description_grouped,embedding_knn,hybrid,Transfer,Health & Wellness,3
+description_grouped,embedding_knn,hybrid,Transfer,Housing & Bills,14
+description_grouped,embedding_knn,hybrid,Transfer,Income,1
+description_grouped,embedding_knn,hybrid,Transportation,Education,2
+description_grouped,embedding_knn,hybrid,Transportation,Entertainment,13
+description_grouped,embedding_knn,hybrid,Transportation,Food & Dining,9
+description_grouped,embedding_knn,hybrid,Transportation,Health & Wellness,1
+description_grouped,embedding_knn,hybrid,Transportation,Housing & Bills,12
+description_grouped,embedding_knn,hybrid,Transportation,Transportation,58
+description_grouped,embedding_knn,hybrid,Transportation,Travel & Lodging,2
+description_grouped,embedding_knn,hybrid,Travel & Lodging,Food & Dining,3
+description_grouped,embedding_knn,hybrid,Travel & Lodging,Health & Wellness,2
+description_grouped,embedding_knn,hybrid,Travel & Lodging,Miscellaneous,1
+description_grouped,embedding_knn,hybrid,Travel & Lodging,Shopping & Supplies,6
+description_grouped,embedding_knn,hybrid,Travel & Lodging,Travel & Lodging,16
+description_grouped,neural_network,ml,Education,Education,8
+description_grouped,neural_network,ml,Education,Entertainment,2
+description_grouped,neural_network,ml,Education,Health & Wellness,2
+description_grouped,neural_network,ml,Education,Housing & Bills,1
+description_grouped,neural_network,ml,Education,Transportation,1
+description_grouped,neural_network,ml,Entertainment,Education,1
+description_grouped,neural_network,ml,Entertainment,Entertainment,50
+description_grouped,neural_network,ml,Entertainment,Food & Dining,4
+description_grouped,neural_network,ml,Entertainment,Health & Wellness,2
+description_grouped,neural_network,ml,Entertainment,Miscellaneous,1
+description_grouped,neural_network,ml,Entertainment,Shopping & Supplies,2
+description_grouped,neural_network,ml,Entertainment,Travel & Lodging,3
+description_grouped,neural_network,ml,Food & Dining,Education,3
+description_grouped,neural_network,ml,Food & Dining,Entertainment,5
+description_grouped,neural_network,ml,Food & Dining,Food & Dining,227
+description_grouped,neural_network,ml,Food & Dining,Health & Wellness,4
+description_grouped,neural_network,ml,Food & Dining,Housing & Bills,3
+description_grouped,neural_network,ml,Food & Dining,Miscellaneous,3
+description_grouped,neural_network,ml,Food & Dining,Shopping & Supplies,81
+description_grouped,neural_network,ml,Food & Dining,Transfer,9
+description_grouped,neural_network,ml,Food & Dining,Transportation,9
+description_grouped,neural_network,ml,Food & Dining,Travel & Lodging,3
+description_grouped,neural_network,ml,Gifts & Donations,Education,1
+description_grouped,neural_network,ml,Gifts & Donations,Health & Wellness,11
+description_grouped,neural_network,ml,Gifts & Donations,Transportation,2
+description_grouped,neural_network,ml,Health & Wellness,Education,1
+description_grouped,neural_network,ml,Health & Wellness,Food & Dining,18
+description_grouped,neural_network,ml,Health & Wellness,Health & Wellness,15
+description_grouped,neural_network,ml,Health & Wellness,Miscellaneous,1
+description_grouped,neural_network,ml,Health & Wellness,Shopping & Supplies,3
+description_grouped,neural_network,ml,Health & Wellness,Transportation,1
+description_grouped,neural_network,ml,Housing & Bills,Entertainment,12
+description_grouped,neural_network,ml,Housing & Bills,Housing & Bills,32
+description_grouped,neural_network,ml,Housing & Bills,Shopping & Supplies,5
+description_grouped,neural_network,ml,Income,Health & Wellness,2
+description_grouped,neural_network,ml,Income,Housing & Bills,1
+description_grouped,neural_network,ml,Income,Income,62
+description_grouped,neural_network,ml,Income,Miscellaneous,3
+description_grouped,neural_network,ml,Income,Transfer,6
+description_grouped,neural_network,ml,Income,Transportation,1
+description_grouped,neural_network,ml,Income,Travel & Lodging,8
+description_grouped,neural_network,ml,Miscellaneous,Entertainment,12
+description_grouped,neural_network,ml,Miscellaneous,Food & Dining,4
+description_grouped,neural_network,ml,Miscellaneous,Health & Wellness,3
+description_grouped,neural_network,ml,Miscellaneous,Housing & Bills,1
+description_grouped,neural_network,ml,Miscellaneous,Income,1
+description_grouped,neural_network,ml,Miscellaneous,Miscellaneous,13
+description_grouped,neural_network,ml,Miscellaneous,Shopping & Supplies,2
+description_grouped,neural_network,ml,Miscellaneous,Transfer,1
+description_grouped,neural_network,ml,Miscellaneous,Transportation,2
+description_grouped,neural_network,ml,Savings & Investments,Education,1
+description_grouped,neural_network,ml,Savings & Investments,Income,1
+description_grouped,neural_network,ml,Savings & Investments,Savings & Investments,95
+description_grouped,neural_network,ml,Savings & Investments,Travel & Lodging,34
+description_grouped,neural_network,ml,Shopping & Supplies,Education,1
+description_grouped,neural_network,ml,Shopping & Supplies,Entertainment,8
+description_grouped,neural_network,ml,Shopping & Supplies,Food & Dining,18
+description_grouped,neural_network,ml,Shopping & Supplies,Health & Wellness,4
+description_grouped,neural_network,ml,Shopping & Supplies,Housing & Bills,1
+description_grouped,neural_network,ml,Shopping & Supplies,Miscellaneous,2
+description_grouped,neural_network,ml,Shopping & Supplies,Shopping & Supplies,42
+description_grouped,neural_network,ml,Transfer,Housing & Bills,14
+description_grouped,neural_network,ml,Transfer,Income,1
+description_grouped,neural_network,ml,Transfer,Shopping & Supplies,3
+description_grouped,neural_network,ml,Transportation,Education,2
+description_grouped,neural_network,ml,Transportation,Entertainment,15
+description_grouped,neural_network,ml,Transportation,Food & Dining,9
+description_grouped,neural_network,ml,Transportation,Housing & Bills,12
+description_grouped,neural_network,ml,Transportation,Miscellaneous,2
+description_grouped,neural_network,ml,Transportation,Transportation,55
+description_grouped,neural_network,ml,Transportation,Travel & Lodging,2
+description_grouped,neural_network,ml,Travel & Lodging,Entertainment,5
+description_grouped,neural_network,ml,Travel & Lodging,Food & Dining,4
+description_grouped,neural_network,ml,Travel & Lodging,Transportation,10
+description_grouped,neural_network,ml,Travel & Lodging,Travel & Lodging,9
+description_grouped,neural_network,hybrid,Education,Education,8
+description_grouped,neural_network,hybrid,Education,Entertainment,2
+description_grouped,neural_network,hybrid,Education,Health & Wellness,2
+description_grouped,neural_network,hybrid,Education,Housing & Bills,1
+description_grouped,neural_network,hybrid,Education,Transportation,1
+description_grouped,neural_network,hybrid,Entertainment,Education,1
+description_grouped,neural_network,hybrid,Entertainment,Entertainment,50
+description_grouped,neural_network,hybrid,Entertainment,Food & Dining,4
+description_grouped,neural_network,hybrid,Entertainment,Health & Wellness,2
+description_grouped,neural_network,hybrid,Entertainment,Miscellaneous,1
+description_grouped,neural_network,hybrid,Entertainment,Shopping & Supplies,2
+description_grouped,neural_network,hybrid,Entertainment,Travel & Lodging,3
+description_grouped,neural_network,hybrid,Food & Dining,Education,1
+description_grouped,neural_network,hybrid,Food & Dining,Entertainment,4
+description_grouped,neural_network,hybrid,Food & Dining,Food & Dining,263
+description_grouped,neural_network,hybrid,Food & Dining,Health & Wellness,4
+description_grouped,neural_network,hybrid,Food & Dining,Housing & Bills,3
+description_grouped,neural_network,hybrid,Food & Dining,Miscellaneous,1
+description_grouped,neural_network,hybrid,Food & Dining,Shopping & Supplies,50
+description_grouped,neural_network,hybrid,Food & Dining,Transfer,9
+description_grouped,neural_network,hybrid,Food & Dining,Transportation,9
+description_grouped,neural_network,hybrid,Food & Dining,Travel & Lodging,3
+description_grouped,neural_network,hybrid,Gifts & Donations,Education,1
+description_grouped,neural_network,hybrid,Gifts & Donations,Health & Wellness,11
+description_grouped,neural_network,hybrid,Gifts & Donations,Transportation,2
+description_grouped,neural_network,hybrid,Health & Wellness,Education,1
+description_grouped,neural_network,hybrid,Health & Wellness,Food & Dining,18
+description_grouped,neural_network,hybrid,Health & Wellness,Health & Wellness,15
+description_grouped,neural_network,hybrid,Health & Wellness,Miscellaneous,1
+description_grouped,neural_network,hybrid,Health & Wellness,Shopping & Supplies,3
+description_grouped,neural_network,hybrid,Health & Wellness,Transportation,1
+description_grouped,neural_network,hybrid,Housing & Bills,Entertainment,12
+description_grouped,neural_network,hybrid,Housing & Bills,Housing & Bills,37
+description_grouped,neural_network,hybrid,Income,Health & Wellness,2
+description_grouped,neural_network,hybrid,Income,Housing & Bills,1
+description_grouped,neural_network,hybrid,Income,Income,62
+description_grouped,neural_network,hybrid,Income,Miscellaneous,3
+description_grouped,neural_network,hybrid,Income,Transfer,6
+description_grouped,neural_network,hybrid,Income,Transportation,1
+description_grouped,neural_network,hybrid,Income,Travel & Lodging,8
+description_grouped,neural_network,hybrid,Miscellaneous,Entertainment,12
+description_grouped,neural_network,hybrid,Miscellaneous,Food & Dining,4
+description_grouped,neural_network,hybrid,Miscellaneous,Health & Wellness,3
+description_grouped,neural_network,hybrid,Miscellaneous,Housing & Bills,1
+description_grouped,neural_network,hybrid,Miscellaneous,Income,1
+description_grouped,neural_network,hybrid,Miscellaneous,Miscellaneous,13
+description_grouped,neural_network,hybrid,Miscellaneous,Shopping & Supplies,2
+description_grouped,neural_network,hybrid,Miscellaneous,Transfer,1
+description_grouped,neural_network,hybrid,Miscellaneous,Transportation,2
+description_grouped,neural_network,hybrid,Savings & Investments,Education,1
+description_grouped,neural_network,hybrid,Savings & Investments,Income,1
+description_grouped,neural_network,hybrid,Savings & Investments,Savings & Investments,95
+description_grouped,neural_network,hybrid,Savings & Investments,Travel & Lodging,34
+description_grouped,neural_network,hybrid,Shopping & Supplies,Education,1
+description_grouped,neural_network,hybrid,Shopping & Supplies,Entertainment,8
+description_grouped,neural_network,hybrid,Shopping & Supplies,Food & Dining,18
+description_grouped,neural_network,hybrid,Shopping & Supplies,Health & Wellness,4
+description_grouped,neural_network,hybrid,Shopping & Supplies,Housing & Bills,1
+description_grouped,neural_network,hybrid,Shopping & Supplies,Miscellaneous,2
+description_grouped,neural_network,hybrid,Shopping & Supplies,Shopping & Supplies,42
+description_grouped,neural_network,hybrid,Transfer,Housing & Bills,14
+description_grouped,neural_network,hybrid,Transfer,Income,1
+description_grouped,neural_network,hybrid,Transfer,Shopping & Supplies,3
+description_grouped,neural_network,hybrid,Transportation,Education,2
+description_grouped,neural_network,hybrid,Transportation,Entertainment,15
+description_grouped,neural_network,hybrid,Transportation,Food & Dining,9
+description_grouped,neural_network,hybrid,Transportation,Housing & Bills,12
+description_grouped,neural_network,hybrid,Transportation,Miscellaneous,2
+description_grouped,neural_network,hybrid,Transportation,Transportation,55
+description_grouped,neural_network,hybrid,Transportation,Travel & Lodging,2
+description_grouped,neural_network,hybrid,Travel & Lodging,Entertainment,4
+description_grouped,neural_network,hybrid,Travel & Lodging,Food & Dining,4
+description_grouped,neural_network,hybrid,Travel & Lodging,Transportation,9
+description_grouped,neural_network,hybrid,Travel & Lodging,Travel & Lodging,11
+description_grouped,random_forest,ml,Education,Education,3
+description_grouped,random_forest,ml,Education,Entertainment,2
+description_grouped,random_forest,ml,Education,Food & Dining,3
+description_grouped,random_forest,ml,Education,Health & Wellness,4
+description_grouped,random_forest,ml,Education,Housing & Bills,2
+description_grouped,random_forest,ml,Entertainment,Entertainment,49
+description_grouped,random_forest,ml,Entertainment,Food & Dining,7
+description_grouped,random_forest,ml,Entertainment,Health & Wellness,1
+description_grouped,random_forest,ml,Entertainment,Housing & Bills,2
+description_grouped,random_forest,ml,Entertainment,Shopping & Supplies,4
+description_grouped,random_forest,ml,Food & Dining,Education,1
+description_grouped,random_forest,ml,Food & Dining,Food & Dining,324
+description_grouped,random_forest,ml,Food & Dining,Health & Wellness,13
+description_grouped,random_forest,ml,Food & Dining,Housing & Bills,6
+description_grouped,random_forest,ml,Food & Dining,Shopping & Supplies,3
+description_grouped,random_forest,ml,Gifts & Donations,Food & Dining,2
+description_grouped,random_forest,ml,Gifts & Donations,Health & Wellness,12
+description_grouped,random_forest,ml,Health & Wellness,Food & Dining,22
+description_grouped,random_forest,ml,Health & Wellness,Health & Wellness,16
+description_grouped,random_forest,ml,Health & Wellness,Housing & Bills,1
+description_grouped,random_forest,ml,Housing & Bills,Housing & Bills,49
+description_grouped,random_forest,ml,Income,Entertainment,4
+description_grouped,random_forest,ml,Income,Gifts & Donations,1
+description_grouped,random_forest,ml,Income,Housing & Bills,9
+description_grouped,random_forest,ml,Income,Income,40
+description_grouped,random_forest,ml,Income,Shopping & Supplies,29
+description_grouped,random_forest,ml,Miscellaneous,Entertainment,5
+description_grouped,random_forest,ml,Miscellaneous,Food & Dining,11
+description_grouped,random_forest,ml,Miscellaneous,Health & Wellness,6
+description_grouped,random_forest,ml,Miscellaneous,Housing & Bills,13
+description_grouped,random_forest,ml,Miscellaneous,Income,1
+description_grouped,random_forest,ml,Miscellaneous,Miscellaneous,2
+description_grouped,random_forest,ml,Miscellaneous,Shopping & Supplies,1
+description_grouped,random_forest,ml,Savings & Investments,Entertainment,8
+description_grouped,random_forest,ml,Savings & Investments,Food & Dining,76
+description_grouped,random_forest,ml,Savings & Investments,Housing & Bills,34
+description_grouped,random_forest,ml,Savings & Investments,Income,13
+description_grouped,random_forest,ml,Shopping & Supplies,Education,1
+description_grouped,random_forest,ml,Shopping & Supplies,Entertainment,10
+description_grouped,random_forest,ml,Shopping & Supplies,Food & Dining,33
+description_grouped,random_forest,ml,Shopping & Supplies,Health & Wellness,9
+description_grouped,random_forest,ml,Shopping & Supplies,Housing & Bills,3
+description_grouped,random_forest,ml,Shopping & Supplies,Shopping & Supplies,20
+description_grouped,random_forest,ml,Transfer,Entertainment,3
+description_grouped,random_forest,ml,Transfer,Housing & Bills,14
+description_grouped,random_forest,ml,Transfer,Income,1
+description_grouped,random_forest,ml,Transportation,Entertainment,3
+description_grouped,random_forest,ml,Transportation,Food & Dining,65
+description_grouped,random_forest,ml,Transportation,Health & Wellness,1
+description_grouped,random_forest,ml,Transportation,Housing & Bills,23
+description_grouped,random_forest,ml,Transportation,Transportation,4
+description_grouped,random_forest,ml,Transportation,Travel & Lodging,1
+description_grouped,random_forest,ml,Travel & Lodging,Entertainment,12
+description_grouped,random_forest,ml,Travel & Lodging,Food & Dining,14
+description_grouped,random_forest,ml,Travel & Lodging,Health & Wellness,1
+description_grouped,random_forest,ml,Travel & Lodging,Travel & Lodging,1
+description_grouped,random_forest,hybrid,Education,Education,3
+description_grouped,random_forest,hybrid,Education,Entertainment,2
+description_grouped,random_forest,hybrid,Education,Food & Dining,3
+description_grouped,random_forest,hybrid,Education,Health & Wellness,4
+description_grouped,random_forest,hybrid,Education,Housing & Bills,2
+description_grouped,random_forest,hybrid,Entertainment,Entertainment,53
+description_grouped,random_forest,hybrid,Entertainment,Food & Dining,7
+description_grouped,random_forest,hybrid,Entertainment,Health & Wellness,1
+description_grouped,random_forest,hybrid,Entertainment,Housing & Bills,2
+description_grouped,random_forest,hybrid,Food & Dining,Education,1
+description_grouped,random_forest,hybrid,Food & Dining,Food & Dining,319
+description_grouped,random_forest,hybrid,Food & Dining,Health & Wellness,11
+description_grouped,random_forest,hybrid,Food & Dining,Housing & Bills,6
+description_grouped,random_forest,hybrid,Food & Dining,Shopping & Supplies,1
+description_grouped,random_forest,hybrid,Food & Dining,Transportation,9
+description_grouped,random_forest,hybrid,Gifts & Donations,Food & Dining,2
+description_grouped,random_forest,hybrid,Gifts & Donations,Health & Wellness,12
+description_grouped,random_forest,hybrid,Health & Wellness,Food & Dining,22
+description_grouped,random_forest,hybrid,Health & Wellness,Health & Wellness,16
+description_grouped,random_forest,hybrid,Health & Wellness,Housing & Bills,1
+description_grouped,random_forest,hybrid,Housing & Bills,Housing & Bills,49
+description_grouped,random_forest,hybrid,Income,Entertainment,4
+description_grouped,random_forest,hybrid,Income,Gifts & Donations,1
+description_grouped,random_forest,hybrid,Income,Housing & Bills,9
+description_grouped,random_forest,hybrid,Income,Income,40
+description_grouped,random_forest,hybrid,Income,Shopping & Supplies,29
+description_grouped,random_forest,hybrid,Miscellaneous,Entertainment,5
+description_grouped,random_forest,hybrid,Miscellaneous,Food & Dining,11
+description_grouped,random_forest,hybrid,Miscellaneous,Health & Wellness,6
+description_grouped,random_forest,hybrid,Miscellaneous,Housing & Bills,13
+description_grouped,random_forest,hybrid,Miscellaneous,Income,1
+description_grouped,random_forest,hybrid,Miscellaneous,Miscellaneous,2
+description_grouped,random_forest,hybrid,Miscellaneous,Shopping & Supplies,1
+description_grouped,random_forest,hybrid,Savings & Investments,Entertainment,1
+description_grouped,random_forest,hybrid,Savings & Investments,Housing & Bills,34
+description_grouped,random_forest,hybrid,Savings & Investments,Income,13
+description_grouped,random_forest,hybrid,Savings & Investments,Savings & Investments,83
+description_grouped,random_forest,hybrid,Shopping & Supplies,Education,1
+description_grouped,random_forest,hybrid,Shopping & Supplies,Entertainment,9
+description_grouped,random_forest,hybrid,Shopping & Supplies,Food & Dining,30
+description_grouped,random_forest,hybrid,Shopping & Supplies,Health & Wellness,9
+description_grouped,random_forest,hybrid,Shopping & Supplies,Housing & Bills,2
+description_grouped,random_forest,hybrid,Shopping & Supplies,Shopping & Supplies,25
+description_grouped,random_forest,hybrid,Transfer,Entertainment,3
+description_grouped,random_forest,hybrid,Transfer,Housing & Bills,14
+description_grouped,random_forest,hybrid,Transfer,Income,1
+description_grouped,random_forest,hybrid,Transportation,Entertainment,3
+description_grouped,random_forest,hybrid,Transportation,Food & Dining,35
+description_grouped,random_forest,hybrid,Transportation,Health & Wellness,1
+description_grouped,random_forest,hybrid,Transportation,Housing & Bills,22
+description_grouped,random_forest,hybrid,Transportation,Transportation,35
+description_grouped,random_forest,hybrid,Transportation,Travel & Lodging,1
+description_grouped,random_forest,hybrid,Travel & Lodging,Entertainment,12
+description_grouped,random_forest,hybrid,Travel & Lodging,Food & Dining,12
+description_grouped,random_forest,hybrid,Travel & Lodging,Health & Wellness,1
+description_grouped,random_forest,hybrid,Travel & Lodging,Travel & Lodging,3
+description_grouped,sgd_logistic,ml,Education,Education,3
+description_grouped,sgd_logistic,ml,Education,Entertainment,6
+description_grouped,sgd_logistic,ml,Education,Food & Dining,4
+description_grouped,sgd_logistic,ml,Education,Housing & Bills,1
+description_grouped,sgd_logistic,ml,Entertainment,Entertainment,50
+description_grouped,sgd_logistic,ml,Entertainment,Food & Dining,9
+description_grouped,sgd_logistic,ml,Entertainment,Shopping & Supplies,4
+description_grouped,sgd_logistic,ml,Food & Dining,Entertainment,5
+description_grouped,sgd_logistic,ml,Food & Dining,Food & Dining,265
+description_grouped,sgd_logistic,ml,Food & Dining,Gifts & Donations,6
+description_grouped,sgd_logistic,ml,Food & Dining,Health & Wellness,3
+description_grouped,sgd_logistic,ml,Food & Dining,Income,1
+description_grouped,sgd_logistic,ml,Food & Dining,Shopping & Supplies,40
+description_grouped,sgd_logistic,ml,Food & Dining,Transportation,26
+description_grouped,sgd_logistic,ml,Food & Dining,Travel & Lodging,1
+description_grouped,sgd_logistic,ml,Gifts & Donations,Food & Dining,1
+description_grouped,sgd_logistic,ml,Gifts & Donations,Gifts & Donations,13
+description_grouped,sgd_logistic,ml,Health & Wellness,Entertainment,1
+description_grouped,sgd_logistic,ml,Health & Wellness,Food & Dining,14
+description_grouped,sgd_logistic,ml,Health & Wellness,Health & Wellness,18
+description_grouped,sgd_logistic,ml,Health & Wellness,Transportation,1
+description_grouped,sgd_logistic,ml,Health & Wellness,Travel & Lodging,5
+description_grouped,sgd_logistic,ml,Housing & Bills,Food & Dining,5
+description_grouped,sgd_logistic,ml,Housing & Bills,Housing & Bills,13
+description_grouped,sgd_logistic,ml,Housing & Bills,Transfer,31
+description_grouped,sgd_logistic,ml,Income,Education,3
+description_grouped,sgd_logistic,ml,Income,Income,78
+description_grouped,sgd_logistic,ml,Income,Miscellaneous,1
+description_grouped,sgd_logistic,ml,Income,Transportation,1
+description_grouped,sgd_logistic,ml,Miscellaneous,Education,1
+description_grouped,sgd_logistic,ml,Miscellaneous,Entertainment,4
+description_grouped,sgd_logistic,ml,Miscellaneous,Food & Dining,8
+description_grouped,sgd_logistic,ml,Miscellaneous,Gifts & Donations,1
+description_grouped,sgd_logistic,ml,Miscellaneous,Miscellaneous,12
+description_grouped,sgd_logistic,ml,Miscellaneous,Shopping & Supplies,10
+description_grouped,sgd_logistic,ml,Miscellaneous,Travel & Lodging,3
+description_grouped,sgd_logistic,ml,Savings & Investments,Health & Wellness,34
+description_grouped,sgd_logistic,ml,Savings & Investments,Income,12
+description_grouped,sgd_logistic,ml,Savings & Investments,Savings & Investments,83
+description_grouped,sgd_logistic,ml,Savings & Investments,Travel & Lodging,2
+description_grouped,sgd_logistic,ml,Shopping & Supplies,Education,2
+description_grouped,sgd_logistic,ml,Shopping & Supplies,Entertainment,4
+description_grouped,sgd_logistic,ml,Shopping & Supplies,Food & Dining,26
+description_grouped,sgd_logistic,ml,Shopping & Supplies,Housing & Bills,1
+description_grouped,sgd_logistic,ml,Shopping & Supplies,Shopping & Supplies,42
+description_grouped,sgd_logistic,ml,Shopping & Supplies,Transportation,1
+description_grouped,sgd_logistic,ml,Transfer,Income,1
+description_grouped,sgd_logistic,ml,Transfer,Transfer,17
+description_grouped,sgd_logistic,ml,Transportation,Education,1
+description_grouped,sgd_logistic,ml,Transportation,Entertainment,12
+description_grouped,sgd_logistic,ml,Transportation,Food & Dining,10
+description_grouped,sgd_logistic,ml,Transportation,Housing & Bills,12
+description_grouped,sgd_logistic,ml,Transportation,Shopping & Supplies,4
+description_grouped,sgd_logistic,ml,Transportation,Transfer,8
+description_grouped,sgd_logistic,ml,Transportation,Transportation,48
+description_grouped,sgd_logistic,ml,Transportation,Travel & Lodging,2
+description_grouped,sgd_logistic,ml,Travel & Lodging,Entertainment,3
+description_grouped,sgd_logistic,ml,Travel & Lodging,Food & Dining,4
+description_grouped,sgd_logistic,ml,Travel & Lodging,Housing & Bills,6
+description_grouped,sgd_logistic,ml,Travel & Lodging,Miscellaneous,1
+description_grouped,sgd_logistic,ml,Travel & Lodging,Shopping & Supplies,4
+description_grouped,sgd_logistic,ml,Travel & Lodging,Travel & Lodging,10
+description_grouped,sgd_logistic,hybrid,Education,Education,3
+description_grouped,sgd_logistic,hybrid,Education,Entertainment,6
+description_grouped,sgd_logistic,hybrid,Education,Food & Dining,4
+description_grouped,sgd_logistic,hybrid,Education,Housing & Bills,1
+description_grouped,sgd_logistic,hybrid,Entertainment,Entertainment,50
+description_grouped,sgd_logistic,hybrid,Entertainment,Food & Dining,9
+description_grouped,sgd_logistic,hybrid,Entertainment,Shopping & Supplies,4
+description_grouped,sgd_logistic,hybrid,Food & Dining,Entertainment,5
+description_grouped,sgd_logistic,hybrid,Food & Dining,Food & Dining,282
+description_grouped,sgd_logistic,hybrid,Food & Dining,Gifts & Donations,6
+description_grouped,sgd_logistic,hybrid,Food & Dining,Health & Wellness,3
+description_grouped,sgd_logistic,hybrid,Food & Dining,Income,1
+description_grouped,sgd_logistic,hybrid,Food & Dining,Shopping & Supplies,24
+description_grouped,sgd_logistic,hybrid,Food & Dining,Transportation,25
+description_grouped,sgd_logistic,hybrid,Food & Dining,Travel & Lodging,1
+description_grouped,sgd_logistic,hybrid,Gifts & Donations,Food & Dining,1
+description_grouped,sgd_logistic,hybrid,Gifts & Donations,Gifts & Donations,13
+description_grouped,sgd_logistic,hybrid,Health & Wellness,Entertainment,1
+description_grouped,sgd_logistic,hybrid,Health & Wellness,Food & Dining,14
+description_grouped,sgd_logistic,hybrid,Health & Wellness,Health & Wellness,18
+description_grouped,sgd_logistic,hybrid,Health & Wellness,Transportation,1
+description_grouped,sgd_logistic,hybrid,Health & Wellness,Travel & Lodging,5
+description_grouped,sgd_logistic,hybrid,Housing & Bills,Housing & Bills,25
+description_grouped,sgd_logistic,hybrid,Housing & Bills,Transfer,24
+description_grouped,sgd_logistic,hybrid,Income,Education,3
+description_grouped,sgd_logistic,hybrid,Income,Income,78
+description_grouped,sgd_logistic,hybrid,Income,Miscellaneous,1
+description_grouped,sgd_logistic,hybrid,Income,Transportation,1
+description_grouped,sgd_logistic,hybrid,Miscellaneous,Education,1
+description_grouped,sgd_logistic,hybrid,Miscellaneous,Entertainment,4
+description_grouped,sgd_logistic,hybrid,Miscellaneous,Food & Dining,8
+description_grouped,sgd_logistic,hybrid,Miscellaneous,Gifts & Donations,1
+description_grouped,sgd_logistic,hybrid,Miscellaneous,Miscellaneous,12
+description_grouped,sgd_logistic,hybrid,Miscellaneous,Shopping & Supplies,10
+description_grouped,sgd_logistic,hybrid,Miscellaneous,Travel & Lodging,3
+description_grouped,sgd_logistic,hybrid,Savings & Investments,Health & Wellness,34
+description_grouped,sgd_logistic,hybrid,Savings & Investments,Income,12
+description_grouped,sgd_logistic,hybrid,Savings & Investments,Savings & Investments,83
+description_grouped,sgd_logistic,hybrid,Savings & Investments,Travel & Lodging,2
+description_grouped,sgd_logistic,hybrid,Shopping & Supplies,Education,2
+description_grouped,sgd_logistic,hybrid,Shopping & Supplies,Entertainment,4
+description_grouped,sgd_logistic,hybrid,Shopping & Supplies,Food & Dining,26
+description_grouped,sgd_logistic,hybrid,Shopping & Supplies,Housing & Bills,1
+description_grouped,sgd_logistic,hybrid,Shopping & Supplies,Shopping & Supplies,42
+description_grouped,sgd_logistic,hybrid,Shopping & Supplies,Transportation,1
+description_grouped,sgd_logistic,hybrid,Transfer,Income,1
+description_grouped,sgd_logistic,hybrid,Transfer,Transfer,17
+description_grouped,sgd_logistic,hybrid,Transportation,Education,1
+description_grouped,sgd_logistic,hybrid,Transportation,Entertainment,12
+description_grouped,sgd_logistic,hybrid,Transportation,Food & Dining,9
+description_grouped,sgd_logistic,hybrid,Transportation,Housing & Bills,12
+description_grouped,sgd_logistic,hybrid,Transportation,Shopping & Supplies,4
+description_grouped,sgd_logistic,hybrid,Transportation,Transfer,8
+description_grouped,sgd_logistic,hybrid,Transportation,Transportation,49
+description_grouped,sgd_logistic,hybrid,Transportation,Travel & Lodging,2
+description_grouped,sgd_logistic,hybrid,Travel & Lodging,Entertainment,3
+description_grouped,sgd_logistic,hybrid,Travel & Lodging,Food & Dining,4
+description_grouped,sgd_logistic,hybrid,Travel & Lodging,Housing & Bills,6
+description_grouped,sgd_logistic,hybrid,Travel & Lodging,Miscellaneous,1
+description_grouped,sgd_logistic,hybrid,Travel & Lodging,Shopping & Supplies,4
+description_grouped,sgd_logistic,hybrid,Travel & Lodging,Travel & Lodging,10
+description_grouped,tfidf_knn,ml,Education,Education,3
+description_grouped,tfidf_knn,ml,Education,Entertainment,2
+description_grouped,tfidf_knn,ml,Education,Food & Dining,3
+description_grouped,tfidf_knn,ml,Education,Income,3
+description_grouped,tfidf_knn,ml,Education,Shopping & Supplies,2
+description_grouped,tfidf_knn,ml,Education,Transfer,1
+description_grouped,tfidf_knn,ml,Entertainment,Entertainment,47
+description_grouped,tfidf_knn,ml,Entertainment,Food & Dining,3
+description_grouped,tfidf_knn,ml,Entertainment,Housing & Bills,1
+description_grouped,tfidf_knn,ml,Entertainment,Miscellaneous,2
+description_grouped,tfidf_knn,ml,Entertainment,Shopping & Supplies,8
+description_grouped,tfidf_knn,ml,Entertainment,Transportation,2
+description_grouped,tfidf_knn,ml,Food & Dining,Education,3
+description_grouped,tfidf_knn,ml,Food & Dining,Entertainment,9
+description_grouped,tfidf_knn,ml,Food & Dining,Food & Dining,228
+description_grouped,tfidf_knn,ml,Food & Dining,Health & Wellness,6
+description_grouped,tfidf_knn,ml,Food & Dining,Housing & Bills,2
+description_grouped,tfidf_knn,ml,Food & Dining,Income,1
+description_grouped,tfidf_knn,ml,Food & Dining,Miscellaneous,2
+description_grouped,tfidf_knn,ml,Food & Dining,Shopping & Supplies,83
+description_grouped,tfidf_knn,ml,Food & Dining,Transportation,12
+description_grouped,tfidf_knn,ml,Food & Dining,Travel & Lodging,1
+description_grouped,tfidf_knn,ml,Gifts & Donations,Education,1
+description_grouped,tfidf_knn,ml,Gifts & Donations,Gifts & Donations,2
+description_grouped,tfidf_knn,ml,Gifts & Donations,Health & Wellness,11
+description_grouped,tfidf_knn,ml,Health & Wellness,Entertainment,1
+description_grouped,tfidf_knn,ml,Health & Wellness,Food & Dining,13
+description_grouped,tfidf_knn,ml,Health & Wellness,Health & Wellness,12
+description_grouped,tfidf_knn,ml,Health & Wellness,Housing & Bills,1
+description_grouped,tfidf_knn,ml,Health & Wellness,Shopping & Supplies,12
+description_grouped,tfidf_knn,ml,Housing & Bills,Food & Dining,7
+description_grouped,tfidf_knn,ml,Housing & Bills,Housing & Bills,13
+description_grouped,tfidf_knn,ml,Housing & Bills,Transfer,24
+description_grouped,tfidf_knn,ml,Housing & Bills,Travel & Lodging,5
+description_grouped,tfidf_knn,ml,Income,Education,4
+description_grouped,tfidf_knn,ml,Income,Gifts & Donations,1
+description_grouped,tfidf_knn,ml,Income,Housing & Bills,1
+description_grouped,tfidf_knn,ml,Income,Income,74
+description_grouped,tfidf_knn,ml,Income,Miscellaneous,1
+description_grouped,tfidf_knn,ml,Income,Transfer,1
+description_grouped,tfidf_knn,ml,Income,Transportation,1
+description_grouped,tfidf_knn,ml,Miscellaneous,Education,1
+description_grouped,tfidf_knn,ml,Miscellaneous,Food & Dining,8
+description_grouped,tfidf_knn,ml,Miscellaneous,Gifts & Donations,8
+description_grouped,tfidf_knn,ml,Miscellaneous,Health & Wellness,1
+description_grouped,tfidf_knn,ml,Miscellaneous,Income,1
+description_grouped,tfidf_knn,ml,Miscellaneous,Miscellaneous,14
+description_grouped,tfidf_knn,ml,Miscellaneous,Shopping & Supplies,4
+description_grouped,tfidf_knn,ml,Miscellaneous,Transfer,1
+description_grouped,tfidf_knn,ml,Miscellaneous,Transportation,1
+description_grouped,tfidf_knn,ml,Savings & Investments,Health & Wellness,1
+description_grouped,tfidf_knn,ml,Savings & Investments,Income,13
+description_grouped,tfidf_knn,ml,Savings & Investments,Miscellaneous,34
+description_grouped,tfidf_knn,ml,Savings & Investments,Savings & Investments,83
+description_grouped,tfidf_knn,ml,Shopping & Supplies,Education,2
+description_grouped,tfidf_knn,ml,Shopping & Supplies,Entertainment,3
+description_grouped,tfidf_knn,ml,Shopping & Supplies,Food & Dining,17
+description_grouped,tfidf_knn,ml,Shopping & Supplies,Health & Wellness,2
+description_grouped,tfidf_knn,ml,Shopping & Supplies,Housing & Bills,2
+description_grouped,tfidf_knn,ml,Shopping & Supplies,Shopping & Supplies,47
+description_grouped,tfidf_knn,ml,Shopping & Supplies,Transportation,2
+description_grouped,tfidf_knn,ml,Shopping & Supplies,Travel & Lodging,1
+description_grouped,tfidf_knn,ml,Transfer,Food & Dining,3
+description_grouped,tfidf_knn,ml,Transfer,Housing & Bills,12
+description_grouped,tfidf_knn,ml,Transfer,Income,1
+description_grouped,tfidf_knn,ml,Transfer,Transfer,2
+description_grouped,tfidf_knn,ml,Transportation,Education,1
+description_grouped,tfidf_knn,ml,Transportation,Entertainment,12
+description_grouped,tfidf_knn,ml,Transportation,Food & Dining,17
+description_grouped,tfidf_knn,ml,Transportation,Health & Wellness,1
+description_grouped,tfidf_knn,ml,Transportation,Housing & Bills,12
+description_grouped,tfidf_knn,ml,Transportation,Shopping & Supplies,5
+description_grouped,tfidf_knn,ml,Transportation,Transportation,47
+description_grouped,tfidf_knn,ml,Transportation,Travel & Lodging,2
+description_grouped,tfidf_knn,ml,Travel & Lodging,Education,4
+description_grouped,tfidf_knn,ml,Travel & Lodging,Food & Dining,3
+description_grouped,tfidf_knn,ml,Travel & Lodging,Health & Wellness,1
+description_grouped,tfidf_knn,ml,Travel & Lodging,Miscellaneous,1
+description_grouped,tfidf_knn,ml,Travel & Lodging,Shopping & Supplies,4
+description_grouped,tfidf_knn,ml,Travel & Lodging,Transportation,1
+description_grouped,tfidf_knn,ml,Travel & Lodging,Travel & Lodging,14
+description_grouped,tfidf_knn,hybrid,Education,Education,3
+description_grouped,tfidf_knn,hybrid,Education,Entertainment,2
+description_grouped,tfidf_knn,hybrid,Education,Food & Dining,3
+description_grouped,tfidf_knn,hybrid,Education,Income,3
+description_grouped,tfidf_knn,hybrid,Education,Shopping & Supplies,2
+description_grouped,tfidf_knn,hybrid,Education,Transfer,1
+description_grouped,tfidf_knn,hybrid,Entertainment,Entertainment,48
+description_grouped,tfidf_knn,hybrid,Entertainment,Food & Dining,3
+description_grouped,tfidf_knn,hybrid,Entertainment,Housing & Bills,1
+description_grouped,tfidf_knn,hybrid,Entertainment,Miscellaneous,2
+description_grouped,tfidf_knn,hybrid,Entertainment,Shopping & Supplies,7
+description_grouped,tfidf_knn,hybrid,Entertainment,Transportation,2
+description_grouped,tfidf_knn,hybrid,Food & Dining,Education,3
+description_grouped,tfidf_knn,hybrid,Food & Dining,Entertainment,7
+description_grouped,tfidf_knn,hybrid,Food & Dining,Food & Dining,252
+description_grouped,tfidf_knn,hybrid,Food & Dining,Health & Wellness,6
+description_grouped,tfidf_knn,hybrid,Food & Dining,Housing & Bills,2
+description_grouped,tfidf_knn,hybrid,Food & Dining,Income,1
+description_grouped,tfidf_knn,hybrid,Food & Dining,Miscellaneous,2
+description_grouped,tfidf_knn,hybrid,Food & Dining,Shopping & Supplies,61
+description_grouped,tfidf_knn,hybrid,Food & Dining,Transportation,12
+description_grouped,tfidf_knn,hybrid,Food & Dining,Travel & Lodging,1
+description_grouped,tfidf_knn,hybrid,Gifts & Donations,Education,1
+description_grouped,tfidf_knn,hybrid,Gifts & Donations,Gifts & Donations,2
+description_grouped,tfidf_knn,hybrid,Gifts & Donations,Health & Wellness,11
+description_grouped,tfidf_knn,hybrid,Health & Wellness,Entertainment,1
+description_grouped,tfidf_knn,hybrid,Health & Wellness,Food & Dining,13
+description_grouped,tfidf_knn,hybrid,Health & Wellness,Health & Wellness,12
+description_grouped,tfidf_knn,hybrid,Health & Wellness,Housing & Bills,1
+description_grouped,tfidf_knn,hybrid,Health & Wellness,Shopping & Supplies,12
+description_grouped,tfidf_knn,hybrid,Housing & Bills,Housing & Bills,25
+description_grouped,tfidf_knn,hybrid,Housing & Bills,Transfer,24
+description_grouped,tfidf_knn,hybrid,Income,Education,4
+description_grouped,tfidf_knn,hybrid,Income,Gifts & Donations,1
+description_grouped,tfidf_knn,hybrid,Income,Housing & Bills,1
+description_grouped,tfidf_knn,hybrid,Income,Income,74
+description_grouped,tfidf_knn,hybrid,Income,Miscellaneous,1
+description_grouped,tfidf_knn,hybrid,Income,Transfer,1
+description_grouped,tfidf_knn,hybrid,Income,Transportation,1
+description_grouped,tfidf_knn,hybrid,Miscellaneous,Education,1
+description_grouped,tfidf_knn,hybrid,Miscellaneous,Food & Dining,8
+description_grouped,tfidf_knn,hybrid,Miscellaneous,Gifts & Donations,8
+description_grouped,tfidf_knn,hybrid,Miscellaneous,Health & Wellness,1
+description_grouped,tfidf_knn,hybrid,Miscellaneous,Income,1
+description_grouped,tfidf_knn,hybrid,Miscellaneous,Miscellaneous,14
+description_grouped,tfidf_knn,hybrid,Miscellaneous,Shopping & Supplies,4
+description_grouped,tfidf_knn,hybrid,Miscellaneous,Transfer,1
+description_grouped,tfidf_knn,hybrid,Miscellaneous,Transportation,1
+description_grouped,tfidf_knn,hybrid,Savings & Investments,Health & Wellness,1
+description_grouped,tfidf_knn,hybrid,Savings & Investments,Income,13
+description_grouped,tfidf_knn,hybrid,Savings & Investments,Miscellaneous,34
+description_grouped,tfidf_knn,hybrid,Savings & Investments,Savings & Investments,83
+description_grouped,tfidf_knn,hybrid,Shopping & Supplies,Education,2
+description_grouped,tfidf_knn,hybrid,Shopping & Supplies,Entertainment,3
+description_grouped,tfidf_knn,hybrid,Shopping & Supplies,Food & Dining,17
+description_grouped,tfidf_knn,hybrid,Shopping & Supplies,Health & Wellness,2
+description_grouped,tfidf_knn,hybrid,Shopping & Supplies,Housing & Bills,2
+description_grouped,tfidf_knn,hybrid,Shopping & Supplies,Shopping & Supplies,47
+description_grouped,tfidf_knn,hybrid,Shopping & Supplies,Transportation,2
+description_grouped,tfidf_knn,hybrid,Shopping & Supplies,Travel & Lodging,1
+description_grouped,tfidf_knn,hybrid,Transfer,Food & Dining,3
+description_grouped,tfidf_knn,hybrid,Transfer,Housing & Bills,12
+description_grouped,tfidf_knn,hybrid,Transfer,Income,1
+description_grouped,tfidf_knn,hybrid,Transfer,Transfer,2
+description_grouped,tfidf_knn,hybrid,Transportation,Education,1
+description_grouped,tfidf_knn,hybrid,Transportation,Entertainment,12
+description_grouped,tfidf_knn,hybrid,Transportation,Food & Dining,16
+description_grouped,tfidf_knn,hybrid,Transportation,Health & Wellness,1
+description_grouped,tfidf_knn,hybrid,Transportation,Housing & Bills,12
+description_grouped,tfidf_knn,hybrid,Transportation,Shopping & Supplies,5
+description_grouped,tfidf_knn,hybrid,Transportation,Transportation,48
+description_grouped,tfidf_knn,hybrid,Transportation,Travel & Lodging,2
+description_grouped,tfidf_knn,hybrid,Travel & Lodging,Education,4
+description_grouped,tfidf_knn,hybrid,Travel & Lodging,Food & Dining,3
+description_grouped,tfidf_knn,hybrid,Travel & Lodging,Health & Wellness,1
+description_grouped,tfidf_knn,hybrid,Travel & Lodging,Miscellaneous,1
+description_grouped,tfidf_knn,hybrid,Travel & Lodging,Shopping & Supplies,4
+description_grouped,tfidf_knn,hybrid,Travel & Lodging,Travel & Lodging,15
+merchant_grouped,embedding_knn,ml,Education,Education,11
+merchant_grouped,embedding_knn,ml,Education,Entertainment,1
+merchant_grouped,embedding_knn,ml,Education,Housing & Bills,1
+merchant_grouped,embedding_knn,ml,Education,Shopping & Supplies,1
+merchant_grouped,embedding_knn,ml,Entertainment,Entertainment,48
+merchant_grouped,embedding_knn,ml,Entertainment,Food & Dining,2
+merchant_grouped,embedding_knn,ml,Entertainment,Health & Wellness,1
+merchant_grouped,embedding_knn,ml,Entertainment,Miscellaneous,1
+merchant_grouped,embedding_knn,ml,Entertainment,Shopping & Supplies,10
+merchant_grouped,embedding_knn,ml,Entertainment,Travel & Lodging,1
+merchant_grouped,embedding_knn,ml,Food & Dining,Education,8
+merchant_grouped,embedding_knn,ml,Food & Dining,Entertainment,14
+merchant_grouped,embedding_knn,ml,Food & Dining,Food & Dining,229
+merchant_grouped,embedding_knn,ml,Food & Dining,Gifts & Donations,2
+merchant_grouped,embedding_knn,ml,Food & Dining,Health & Wellness,5
+merchant_grouped,embedding_knn,ml,Food & Dining,Housing & Bills,4
+merchant_grouped,embedding_knn,ml,Food & Dining,Miscellaneous,4
+merchant_grouped,embedding_knn,ml,Food & Dining,Shopping & Supplies,28
+merchant_grouped,embedding_knn,ml,Food & Dining,Transportation,48
+merchant_grouped,embedding_knn,ml,Food & Dining,Travel & Lodging,5
+merchant_grouped,embedding_knn,ml,Gifts & Donations,Education,3
+merchant_grouped,embedding_knn,ml,Gifts & Donations,Health & Wellness,11
+merchant_grouped,embedding_knn,ml,Health & Wellness,Education,1
+merchant_grouped,embedding_knn,ml,Health & Wellness,Entertainment,1
+merchant_grouped,embedding_knn,ml,Health & Wellness,Food & Dining,6
+merchant_grouped,embedding_knn,ml,Health & Wellness,Gifts & Donations,8
+merchant_grouped,embedding_knn,ml,Health & Wellness,Health & Wellness,11
+merchant_grouped,embedding_knn,ml,Health & Wellness,Shopping & Supplies,11
+merchant_grouped,embedding_knn,ml,Health & Wellness,Transportation,1
+merchant_grouped,embedding_knn,ml,Housing & Bills,Housing & Bills,44
+merchant_grouped,embedding_knn,ml,Housing & Bills,Transportation,5
+merchant_grouped,embedding_knn,ml,Income,Food & Dining,2
+merchant_grouped,embedding_knn,ml,Income,Gifts & Donations,2
+merchant_grouped,embedding_knn,ml,Income,Income,39
+merchant_grouped,embedding_knn,ml,Income,Miscellaneous,1
+merchant_grouped,embedding_knn,ml,Income,Shopping & Supplies,2
+merchant_grouped,embedding_knn,ml,Income,Transfer,36
+merchant_grouped,embedding_knn,ml,Income,Transportation,1
+merchant_grouped,embedding_knn,ml,Miscellaneous,Education,1
+merchant_grouped,embedding_knn,ml,Miscellaneous,Entertainment,3
+merchant_grouped,embedding_knn,ml,Miscellaneous,Health & Wellness,13
+merchant_grouped,embedding_knn,ml,Miscellaneous,Miscellaneous,10
+merchant_grouped,embedding_knn,ml,Miscellaneous,Shopping & Supplies,4
+merchant_grouped,embedding_knn,ml,Miscellaneous,Transfer,2
+merchant_grouped,embedding_knn,ml,Miscellaneous,Transportation,5
+merchant_grouped,embedding_knn,ml,Miscellaneous,Travel & Lodging,1
+merchant_grouped,embedding_knn,ml,Savings & Investments,Food & Dining,7
+merchant_grouped,embedding_knn,ml,Savings & Investments,Income,13
+merchant_grouped,embedding_knn,ml,Savings & Investments,Miscellaneous,35
+merchant_grouped,embedding_knn,ml,Savings & Investments,Travel & Lodging,76
+merchant_grouped,embedding_knn,ml,Shopping & Supplies,Education,4
+merchant_grouped,embedding_knn,ml,Shopping & Supplies,Entertainment,4
+merchant_grouped,embedding_knn,ml,Shopping & Supplies,Food & Dining,15
+merchant_grouped,embedding_knn,ml,Shopping & Supplies,Health & Wellness,10
+merchant_grouped,embedding_knn,ml,Shopping & Supplies,Housing & Bills,3
+merchant_grouped,embedding_knn,ml,Shopping & Supplies,Miscellaneous,1
+merchant_grouped,embedding_knn,ml,Shopping & Supplies,Shopping & Supplies,34
+merchant_grouped,embedding_knn,ml,Shopping & Supplies,Transportation,2
+merchant_grouped,embedding_knn,ml,Shopping & Supplies,Travel & Lodging,3
+merchant_grouped,embedding_knn,ml,Transfer,Health & Wellness,3
+merchant_grouped,embedding_knn,ml,Transfer,Housing & Bills,14
+merchant_grouped,embedding_knn,ml,Transfer,Income,1
+merchant_grouped,embedding_knn,ml,Transportation,Education,2
+merchant_grouped,embedding_knn,ml,Transportation,Entertainment,13
+merchant_grouped,embedding_knn,ml,Transportation,Food & Dining,27
+merchant_grouped,embedding_knn,ml,Transportation,Gifts & Donations,1
+merchant_grouped,embedding_knn,ml,Transportation,Health & Wellness,2
+merchant_grouped,embedding_knn,ml,Transportation,Housing & Bills,23
+merchant_grouped,embedding_knn,ml,Transportation,Miscellaneous,2
+merchant_grouped,embedding_knn,ml,Transportation,Transportation,26
+merchant_grouped,embedding_knn,ml,Transportation,Travel & Lodging,1
+merchant_grouped,embedding_knn,ml,Travel & Lodging,Entertainment,1
+merchant_grouped,embedding_knn,ml,Travel & Lodging,Food & Dining,5
+merchant_grouped,embedding_knn,ml,Travel & Lodging,Health & Wellness,1
+merchant_grouped,embedding_knn,ml,Travel & Lodging,Shopping & Supplies,10
+merchant_grouped,embedding_knn,ml,Travel & Lodging,Transportation,1
+merchant_grouped,embedding_knn,ml,Travel & Lodging,Travel & Lodging,10
+merchant_grouped,embedding_knn,hybrid,Education,Education,11
+merchant_grouped,embedding_knn,hybrid,Education,Entertainment,1
+merchant_grouped,embedding_knn,hybrid,Education,Housing & Bills,1
+merchant_grouped,embedding_knn,hybrid,Education,Shopping & Supplies,1
+merchant_grouped,embedding_knn,hybrid,Entertainment,Entertainment,48
+merchant_grouped,embedding_knn,hybrid,Entertainment,Food & Dining,2
+merchant_grouped,embedding_knn,hybrid,Entertainment,Health & Wellness,1
+merchant_grouped,embedding_knn,hybrid,Entertainment,Miscellaneous,1
+merchant_grouped,embedding_knn,hybrid,Entertainment,Shopping & Supplies,10
+merchant_grouped,embedding_knn,hybrid,Entertainment,Travel & Lodging,1
+merchant_grouped,embedding_knn,hybrid,Food & Dining,Education,8
+merchant_grouped,embedding_knn,hybrid,Food & Dining,Entertainment,14
+merchant_grouped,embedding_knn,hybrid,Food & Dining,Food & Dining,229
+merchant_grouped,embedding_knn,hybrid,Food & Dining,Gifts & Donations,2
+merchant_grouped,embedding_knn,hybrid,Food & Dining,Health & Wellness,5
+merchant_grouped,embedding_knn,hybrid,Food & Dining,Housing & Bills,4
+merchant_grouped,embedding_knn,hybrid,Food & Dining,Miscellaneous,4
+merchant_grouped,embedding_knn,hybrid,Food & Dining,Shopping & Supplies,28
+merchant_grouped,embedding_knn,hybrid,Food & Dining,Transportation,48
+merchant_grouped,embedding_knn,hybrid,Food & Dining,Travel & Lodging,5
+merchant_grouped,embedding_knn,hybrid,Gifts & Donations,Education,3
+merchant_grouped,embedding_knn,hybrid,Gifts & Donations,Health & Wellness,11
+merchant_grouped,embedding_knn,hybrid,Health & Wellness,Education,1
+merchant_grouped,embedding_knn,hybrid,Health & Wellness,Entertainment,1
+merchant_grouped,embedding_knn,hybrid,Health & Wellness,Food & Dining,6
+merchant_grouped,embedding_knn,hybrid,Health & Wellness,Gifts & Donations,8
+merchant_grouped,embedding_knn,hybrid,Health & Wellness,Health & Wellness,11
+merchant_grouped,embedding_knn,hybrid,Health & Wellness,Shopping & Supplies,11
+merchant_grouped,embedding_knn,hybrid,Health & Wellness,Transportation,1
+merchant_grouped,embedding_knn,hybrid,Housing & Bills,Housing & Bills,44
+merchant_grouped,embedding_knn,hybrid,Housing & Bills,Transportation,5
+merchant_grouped,embedding_knn,hybrid,Income,Food & Dining,2
+merchant_grouped,embedding_knn,hybrid,Income,Gifts & Donations,2
+merchant_grouped,embedding_knn,hybrid,Income,Income,39
+merchant_grouped,embedding_knn,hybrid,Income,Miscellaneous,1
+merchant_grouped,embedding_knn,hybrid,Income,Shopping & Supplies,2
+merchant_grouped,embedding_knn,hybrid,Income,Transfer,36
+merchant_grouped,embedding_knn,hybrid,Income,Transportation,1
+merchant_grouped,embedding_knn,hybrid,Miscellaneous,Education,1
+merchant_grouped,embedding_knn,hybrid,Miscellaneous,Entertainment,3
+merchant_grouped,embedding_knn,hybrid,Miscellaneous,Health & Wellness,13
+merchant_grouped,embedding_knn,hybrid,Miscellaneous,Miscellaneous,10
+merchant_grouped,embedding_knn,hybrid,Miscellaneous,Shopping & Supplies,4
+merchant_grouped,embedding_knn,hybrid,Miscellaneous,Transfer,2
+merchant_grouped,embedding_knn,hybrid,Miscellaneous,Transportation,5
+merchant_grouped,embedding_knn,hybrid,Miscellaneous,Travel & Lodging,1
+merchant_grouped,embedding_knn,hybrid,Savings & Investments,Food & Dining,7
+merchant_grouped,embedding_knn,hybrid,Savings & Investments,Income,13
+merchant_grouped,embedding_knn,hybrid,Savings & Investments,Miscellaneous,35
+merchant_grouped,embedding_knn,hybrid,Savings & Investments,Travel & Lodging,76
+merchant_grouped,embedding_knn,hybrid,Shopping & Supplies,Education,4
+merchant_grouped,embedding_knn,hybrid,Shopping & Supplies,Entertainment,4
+merchant_grouped,embedding_knn,hybrid,Shopping & Supplies,Food & Dining,15
+merchant_grouped,embedding_knn,hybrid,Shopping & Supplies,Health & Wellness,10
+merchant_grouped,embedding_knn,hybrid,Shopping & Supplies,Housing & Bills,3
+merchant_grouped,embedding_knn,hybrid,Shopping & Supplies,Miscellaneous,1
+merchant_grouped,embedding_knn,hybrid,Shopping & Supplies,Shopping & Supplies,34
+merchant_grouped,embedding_knn,hybrid,Shopping & Supplies,Transportation,2
+merchant_grouped,embedding_knn,hybrid,Shopping & Supplies,Travel & Lodging,3
+merchant_grouped,embedding_knn,hybrid,Transfer,Health & Wellness,3
+merchant_grouped,embedding_knn,hybrid,Transfer,Housing & Bills,14
+merchant_grouped,embedding_knn,hybrid,Transfer,Income,1
+merchant_grouped,embedding_knn,hybrid,Transportation,Education,2
+merchant_grouped,embedding_knn,hybrid,Transportation,Entertainment,13
+merchant_grouped,embedding_knn,hybrid,Transportation,Food & Dining,27
+merchant_grouped,embedding_knn,hybrid,Transportation,Gifts & Donations,1
+merchant_grouped,embedding_knn,hybrid,Transportation,Health & Wellness,2
+merchant_grouped,embedding_knn,hybrid,Transportation,Housing & Bills,23
+merchant_grouped,embedding_knn,hybrid,Transportation,Miscellaneous,2
+merchant_grouped,embedding_knn,hybrid,Transportation,Transportation,26
+merchant_grouped,embedding_knn,hybrid,Transportation,Travel & Lodging,1
+merchant_grouped,embedding_knn,hybrid,Travel & Lodging,Entertainment,1
+merchant_grouped,embedding_knn,hybrid,Travel & Lodging,Food & Dining,5
+merchant_grouped,embedding_knn,hybrid,Travel & Lodging,Health & Wellness,1
+merchant_grouped,embedding_knn,hybrid,Travel & Lodging,Shopping & Supplies,10
+merchant_grouped,embedding_knn,hybrid,Travel & Lodging,Transportation,1
+merchant_grouped,embedding_knn,hybrid,Travel & Lodging,Travel & Lodging,10
+merchant_grouped,neural_network,ml,Education,Education,5
+merchant_grouped,neural_network,ml,Education,Entertainment,2
+merchant_grouped,neural_network,ml,Education,Food & Dining,1
+merchant_grouped,neural_network,ml,Education,Housing & Bills,1
+merchant_grouped,neural_network,ml,Education,Miscellaneous,1
+merchant_grouped,neural_network,ml,Education,Shopping & Supplies,3
+merchant_grouped,neural_network,ml,Education,Transportation,1
+merchant_grouped,neural_network,ml,Entertainment,Education,2
+merchant_grouped,neural_network,ml,Entertainment,Entertainment,46
+merchant_grouped,neural_network,ml,Entertainment,Food & Dining,9
+merchant_grouped,neural_network,ml,Entertainment,Health & Wellness,3
+merchant_grouped,neural_network,ml,Entertainment,Miscellaneous,1
+merchant_grouped,neural_network,ml,Entertainment,Shopping & Supplies,2
+merchant_grouped,neural_network,ml,Food & Dining,Education,11
+merchant_grouped,neural_network,ml,Food & Dining,Entertainment,4
+merchant_grouped,neural_network,ml,Food & Dining,Food & Dining,265
+merchant_grouped,neural_network,ml,Food & Dining,Health & Wellness,6
+merchant_grouped,neural_network,ml,Food & Dining,Housing & Bills,2
+merchant_grouped,neural_network,ml,Food & Dining,Miscellaneous,2
+merchant_grouped,neural_network,ml,Food & Dining,Shopping & Supplies,38
+merchant_grouped,neural_network,ml,Food & Dining,Transfer,15
+merchant_grouped,neural_network,ml,Food & Dining,Transportation,4
+merchant_grouped,neural_network,ml,Gifts & Donations,Education,1
+merchant_grouped,neural_network,ml,Gifts & Donations,Food & Dining,2
+merchant_grouped,neural_network,ml,Gifts & Donations,Health & Wellness,11
+merchant_grouped,neural_network,ml,Health & Wellness,Education,1
+merchant_grouped,neural_network,ml,Health & Wellness,Entertainment,1
+merchant_grouped,neural_network,ml,Health & Wellness,Food & Dining,7
+merchant_grouped,neural_network,ml,Health & Wellness,Health & Wellness,16
+merchant_grouped,neural_network,ml,Health & Wellness,Miscellaneous,8
+merchant_grouped,neural_network,ml,Health & Wellness,Shopping & Supplies,4
+merchant_grouped,neural_network,ml,Health & Wellness,Transfer,2
+merchant_grouped,neural_network,ml,Housing & Bills,Entertainment,12
+merchant_grouped,neural_network,ml,Housing & Bills,Health & Wellness,5
+merchant_grouped,neural_network,ml,Housing & Bills,Housing & Bills,32
+merchant_grouped,neural_network,ml,Income,Income,78
+merchant_grouped,neural_network,ml,Income,Miscellaneous,1
+merchant_grouped,neural_network,ml,Income,Shopping & Supplies,2
+merchant_grouped,neural_network,ml,Income,Transfer,1
+merchant_grouped,neural_network,ml,Income,Transportation,1
+merchant_grouped,neural_network,ml,Miscellaneous,Entertainment,13
+merchant_grouped,neural_network,ml,Miscellaneous,Food & Dining,4
+merchant_grouped,neural_network,ml,Miscellaneous,Health & Wellness,3
+merchant_grouped,neural_network,ml,Miscellaneous,Miscellaneous,13
+merchant_grouped,neural_network,ml,Miscellaneous,Shopping & Supplies,1
+merchant_grouped,neural_network,ml,Miscellaneous,Transportation,3
+merchant_grouped,neural_network,ml,Miscellaneous,Travel & Lodging,2
+merchant_grouped,neural_network,ml,Savings & Investments,Income,35
+merchant_grouped,neural_network,ml,Savings & Investments,Savings & Investments,12
+merchant_grouped,neural_network,ml,Savings & Investments,Shopping & Supplies,83
+merchant_grouped,neural_network,ml,Savings & Investments,Transfer,1
+merchant_grouped,neural_network,ml,Shopping & Supplies,Education,3
+merchant_grouped,neural_network,ml,Shopping & Supplies,Entertainment,9
+merchant_grouped,neural_network,ml,Shopping & Supplies,Food & Dining,20
+merchant_grouped,neural_network,ml,Shopping & Supplies,Health & Wellness,2
+merchant_grouped,neural_network,ml,Shopping & Supplies,Housing & Bills,2
+merchant_grouped,neural_network,ml,Shopping & Supplies,Income,1
+merchant_grouped,neural_network,ml,Shopping & Supplies,Miscellaneous,3
+merchant_grouped,neural_network,ml,Shopping & Supplies,Shopping & Supplies,31
+merchant_grouped,neural_network,ml,Shopping & Supplies,Transfer,1
+merchant_grouped,neural_network,ml,Shopping & Supplies,Transportation,1
+merchant_grouped,neural_network,ml,Shopping & Supplies,Travel & Lodging,3
+merchant_grouped,neural_network,ml,Transfer,Housing & Bills,2
+merchant_grouped,neural_network,ml,Transfer,Shopping & Supplies,3
+merchant_grouped,neural_network,ml,Transfer,Transfer,13
+merchant_grouped,neural_network,ml,Transportation,Education,1
+merchant_grouped,neural_network,ml,Transportation,Entertainment,34
+merchant_grouped,neural_network,ml,Transportation,Food & Dining,11
+merchant_grouped,neural_network,ml,Transportation,Housing & Bills,1
+merchant_grouped,neural_network,ml,Transportation,Shopping & Supplies,15
+merchant_grouped,neural_network,ml,Transportation,Transfer,8
+merchant_grouped,neural_network,ml,Transportation,Transportation,26
+merchant_grouped,neural_network,ml,Transportation,Travel & Lodging,1
+merchant_grouped,neural_network,ml,Travel & Lodging,Entertainment,10
+merchant_grouped,neural_network,ml,Travel & Lodging,Food & Dining,2
+merchant_grouped,neural_network,ml,Travel & Lodging,Housing & Bills,4
+merchant_grouped,neural_network,ml,Travel & Lodging,Shopping & Supplies,3
+merchant_grouped,neural_network,ml,Travel & Lodging,Travel & Lodging,9
+merchant_grouped,neural_network,hybrid,Education,Education,5
+merchant_grouped,neural_network,hybrid,Education,Entertainment,2
+merchant_grouped,neural_network,hybrid,Education,Food & Dining,1
+merchant_grouped,neural_network,hybrid,Education,Housing & Bills,1
+merchant_grouped,neural_network,hybrid,Education,Miscellaneous,1
+merchant_grouped,neural_network,hybrid,Education,Shopping & Supplies,3
+merchant_grouped,neural_network,hybrid,Education,Transportation,1
+merchant_grouped,neural_network,hybrid,Entertainment,Education,2
+merchant_grouped,neural_network,hybrid,Entertainment,Entertainment,46
+merchant_grouped,neural_network,hybrid,Entertainment,Food & Dining,9
+merchant_grouped,neural_network,hybrid,Entertainment,Health & Wellness,3
+merchant_grouped,neural_network,hybrid,Entertainment,Miscellaneous,1
+merchant_grouped,neural_network,hybrid,Entertainment,Shopping & Supplies,2
+merchant_grouped,neural_network,hybrid,Food & Dining,Education,11
+merchant_grouped,neural_network,hybrid,Food & Dining,Entertainment,4
+merchant_grouped,neural_network,hybrid,Food & Dining,Food & Dining,265
+merchant_grouped,neural_network,hybrid,Food & Dining,Health & Wellness,6
+merchant_grouped,neural_network,hybrid,Food & Dining,Housing & Bills,2
+merchant_grouped,neural_network,hybrid,Food & Dining,Miscellaneous,2
+merchant_grouped,neural_network,hybrid,Food & Dining,Shopping & Supplies,38
+merchant_grouped,neural_network,hybrid,Food & Dining,Transfer,15
+merchant_grouped,neural_network,hybrid,Food & Dining,Transportation,4
+merchant_grouped,neural_network,hybrid,Gifts & Donations,Education,1
+merchant_grouped,neural_network,hybrid,Gifts & Donations,Food & Dining,2
+merchant_grouped,neural_network,hybrid,Gifts & Donations,Health & Wellness,11
+merchant_grouped,neural_network,hybrid,Health & Wellness,Education,1
+merchant_grouped,neural_network,hybrid,Health & Wellness,Entertainment,1
+merchant_grouped,neural_network,hybrid,Health & Wellness,Food & Dining,7
+merchant_grouped,neural_network,hybrid,Health & Wellness,Health & Wellness,16
+merchant_grouped,neural_network,hybrid,Health & Wellness,Miscellaneous,8
+merchant_grouped,neural_network,hybrid,Health & Wellness,Shopping & Supplies,4
+merchant_grouped,neural_network,hybrid,Health & Wellness,Transfer,2
+merchant_grouped,neural_network,hybrid,Housing & Bills,Entertainment,12
+merchant_grouped,neural_network,hybrid,Housing & Bills,Health & Wellness,5
+merchant_grouped,neural_network,hybrid,Housing & Bills,Housing & Bills,32
+merchant_grouped,neural_network,hybrid,Income,Income,78
+merchant_grouped,neural_network,hybrid,Income,Miscellaneous,1
+merchant_grouped,neural_network,hybrid,Income,Shopping & Supplies,2
+merchant_grouped,neural_network,hybrid,Income,Transfer,1
+merchant_grouped,neural_network,hybrid,Income,Transportation,1
+merchant_grouped,neural_network,hybrid,Miscellaneous,Entertainment,13
+merchant_grouped,neural_network,hybrid,Miscellaneous,Food & Dining,4
+merchant_grouped,neural_network,hybrid,Miscellaneous,Health & Wellness,3
+merchant_grouped,neural_network,hybrid,Miscellaneous,Miscellaneous,13
+merchant_grouped,neural_network,hybrid,Miscellaneous,Shopping & Supplies,1
+merchant_grouped,neural_network,hybrid,Miscellaneous,Transportation,3
+merchant_grouped,neural_network,hybrid,Miscellaneous,Travel & Lodging,2
+merchant_grouped,neural_network,hybrid,Savings & Investments,Income,35
+merchant_grouped,neural_network,hybrid,Savings & Investments,Savings & Investments,12
+merchant_grouped,neural_network,hybrid,Savings & Investments,Shopping & Supplies,83
+merchant_grouped,neural_network,hybrid,Savings & Investments,Transfer,1
+merchant_grouped,neural_network,hybrid,Shopping & Supplies,Education,3
+merchant_grouped,neural_network,hybrid,Shopping & Supplies,Entertainment,9
+merchant_grouped,neural_network,hybrid,Shopping & Supplies,Food & Dining,20
+merchant_grouped,neural_network,hybrid,Shopping & Supplies,Health & Wellness,2
+merchant_grouped,neural_network,hybrid,Shopping & Supplies,Housing & Bills,2
+merchant_grouped,neural_network,hybrid,Shopping & Supplies,Income,1
+merchant_grouped,neural_network,hybrid,Shopping & Supplies,Miscellaneous,3
+merchant_grouped,neural_network,hybrid,Shopping & Supplies,Shopping & Supplies,31
+merchant_grouped,neural_network,hybrid,Shopping & Supplies,Transfer,1
+merchant_grouped,neural_network,hybrid,Shopping & Supplies,Transportation,1
+merchant_grouped,neural_network,hybrid,Shopping & Supplies,Travel & Lodging,3
+merchant_grouped,neural_network,hybrid,Transfer,Housing & Bills,2
+merchant_grouped,neural_network,hybrid,Transfer,Shopping & Supplies,3
+merchant_grouped,neural_network,hybrid,Transfer,Transfer,13
+merchant_grouped,neural_network,hybrid,Transportation,Education,1
+merchant_grouped,neural_network,hybrid,Transportation,Entertainment,34
+merchant_grouped,neural_network,hybrid,Transportation,Food & Dining,11
+merchant_grouped,neural_network,hybrid,Transportation,Housing & Bills,1
+merchant_grouped,neural_network,hybrid,Transportation,Shopping & Supplies,15
+merchant_grouped,neural_network,hybrid,Transportation,Transfer,8
+merchant_grouped,neural_network,hybrid,Transportation,Transportation,26
+merchant_grouped,neural_network,hybrid,Transportation,Travel & Lodging,1
+merchant_grouped,neural_network,hybrid,Travel & Lodging,Entertainment,10
+merchant_grouped,neural_network,hybrid,Travel & Lodging,Food & Dining,2
+merchant_grouped,neural_network,hybrid,Travel & Lodging,Housing & Bills,4
+merchant_grouped,neural_network,hybrid,Travel & Lodging,Shopping & Supplies,3
+merchant_grouped,neural_network,hybrid,Travel & Lodging,Travel & Lodging,9
+merchant_grouped,random_forest,ml,Education,Entertainment,6
+merchant_grouped,random_forest,ml,Education,Food & Dining,2
+merchant_grouped,random_forest,ml,Education,Health & Wellness,4
+merchant_grouped,random_forest,ml,Education,Housing & Bills,2
+merchant_grouped,random_forest,ml,Entertainment,Entertainment,48
+merchant_grouped,random_forest,ml,Entertainment,Food & Dining,12
+merchant_grouped,random_forest,ml,Entertainment,Health & Wellness,1
+merchant_grouped,random_forest,ml,Entertainment,Housing & Bills,2
+merchant_grouped,random_forest,ml,Food & Dining,Entertainment,3
+merchant_grouped,random_forest,ml,Food & Dining,Food & Dining,324
+merchant_grouped,random_forest,ml,Food & Dining,Health & Wellness,8
+merchant_grouped,random_forest,ml,Food & Dining,Housing & Bills,8
+merchant_grouped,random_forest,ml,Food & Dining,Shopping & Supplies,4
+merchant_grouped,random_forest,ml,Gifts & Donations,Food & Dining,2
+merchant_grouped,random_forest,ml,Gifts & Donations,Health & Wellness,12
+merchant_grouped,random_forest,ml,Health & Wellness,Entertainment,2
+merchant_grouped,random_forest,ml,Health & Wellness,Food & Dining,13
+merchant_grouped,random_forest,ml,Health & Wellness,Health & Wellness,16
+merchant_grouped,random_forest,ml,Health & Wellness,Housing & Bills,8
+merchant_grouped,random_forest,ml,Housing & Bills,Entertainment,5
+merchant_grouped,random_forest,ml,Housing & Bills,Housing & Bills,44
+merchant_grouped,random_forest,ml,Income,Entertainment,29
+merchant_grouped,random_forest,ml,Income,Food & Dining,30
+merchant_grouped,random_forest,ml,Income,Gifts & Donations,2
+merchant_grouped,random_forest,ml,Income,Health & Wellness,1
+merchant_grouped,random_forest,ml,Income,Housing & Bills,8
+merchant_grouped,random_forest,ml,Income,Income,13
+merchant_grouped,random_forest,ml,Miscellaneous,Entertainment,6
+merchant_grouped,random_forest,ml,Miscellaneous,Food & Dining,11
+merchant_grouped,random_forest,ml,Miscellaneous,Health & Wellness,8
+merchant_grouped,random_forest,ml,Miscellaneous,Housing & Bills,11
+merchant_grouped,random_forest,ml,Miscellaneous,Income,1
+merchant_grouped,random_forest,ml,Miscellaneous,Miscellaneous,2
+merchant_grouped,random_forest,ml,Savings & Investments,Entertainment,7
+merchant_grouped,random_forest,ml,Savings & Investments,Food & Dining,110
+merchant_grouped,random_forest,ml,Savings & Investments,Housing & Bills,1
+merchant_grouped,random_forest,ml,Savings & Investments,Income,13
+merchant_grouped,random_forest,ml,Shopping & Supplies,Entertainment,13
+merchant_grouped,random_forest,ml,Shopping & Supplies,Food & Dining,43
+merchant_grouped,random_forest,ml,Shopping & Supplies,Health & Wellness,6
+merchant_grouped,random_forest,ml,Shopping & Supplies,Housing & Bills,7
+merchant_grouped,random_forest,ml,Shopping & Supplies,Shopping & Supplies,7
+merchant_grouped,random_forest,ml,Transfer,Entertainment,3
+merchant_grouped,random_forest,ml,Transfer,Housing & Bills,15
+merchant_grouped,random_forest,ml,Transportation,Entertainment,4
+merchant_grouped,random_forest,ml,Transportation,Food & Dining,68
+merchant_grouped,random_forest,ml,Transportation,Housing & Bills,23
+merchant_grouped,random_forest,ml,Transportation,Transportation,1
+merchant_grouped,random_forest,ml,Transportation,Travel & Lodging,1
+merchant_grouped,random_forest,ml,Travel & Lodging,Entertainment,10
+merchant_grouped,random_forest,ml,Travel & Lodging,Food & Dining,10
+merchant_grouped,random_forest,ml,Travel & Lodging,Health & Wellness,2
+merchant_grouped,random_forest,ml,Travel & Lodging,Housing & Bills,4
+merchant_grouped,random_forest,ml,Travel & Lodging,Shopping & Supplies,1
+merchant_grouped,random_forest,ml,Travel & Lodging,Travel & Lodging,1
+merchant_grouped,random_forest,hybrid,Education,Entertainment,6
+merchant_grouped,random_forest,hybrid,Education,Food & Dining,2
+merchant_grouped,random_forest,hybrid,Education,Health & Wellness,4
+merchant_grouped,random_forest,hybrid,Education,Housing & Bills,2
+merchant_grouped,random_forest,hybrid,Entertainment,Entertainment,48
+merchant_grouped,random_forest,hybrid,Entertainment,Food & Dining,12
+merchant_grouped,random_forest,hybrid,Entertainment,Health & Wellness,1
+merchant_grouped,random_forest,hybrid,Entertainment,Housing & Bills,2
+merchant_grouped,random_forest,hybrid,Food & Dining,Entertainment,3
+merchant_grouped,random_forest,hybrid,Food & Dining,Food & Dining,324
+merchant_grouped,random_forest,hybrid,Food & Dining,Health & Wellness,8
+merchant_grouped,random_forest,hybrid,Food & Dining,Housing & Bills,8
+merchant_grouped,random_forest,hybrid,Food & Dining,Shopping & Supplies,4
+merchant_grouped,random_forest,hybrid,Gifts & Donations,Food & Dining,2
+merchant_grouped,random_forest,hybrid,Gifts & Donations,Health & Wellness,12
+merchant_grouped,random_forest,hybrid,Health & Wellness,Entertainment,2
+merchant_grouped,random_forest,hybrid,Health & Wellness,Food & Dining,13
+merchant_grouped,random_forest,hybrid,Health & Wellness,Health & Wellness,16
+merchant_grouped,random_forest,hybrid,Health & Wellness,Housing & Bills,8
+merchant_grouped,random_forest,hybrid,Housing & Bills,Entertainment,5
+merchant_grouped,random_forest,hybrid,Housing & Bills,Housing & Bills,44
+merchant_grouped,random_forest,hybrid,Income,Entertainment,29
+merchant_grouped,random_forest,hybrid,Income,Food & Dining,30
+merchant_grouped,random_forest,hybrid,Income,Gifts & Donations,2
+merchant_grouped,random_forest,hybrid,Income,Health & Wellness,1
+merchant_grouped,random_forest,hybrid,Income,Housing & Bills,8
+merchant_grouped,random_forest,hybrid,Income,Income,13
+merchant_grouped,random_forest,hybrid,Miscellaneous,Entertainment,6
+merchant_grouped,random_forest,hybrid,Miscellaneous,Food & Dining,11
+merchant_grouped,random_forest,hybrid,Miscellaneous,Health & Wellness,8
+merchant_grouped,random_forest,hybrid,Miscellaneous,Housing & Bills,11
+merchant_grouped,random_forest,hybrid,Miscellaneous,Income,1
+merchant_grouped,random_forest,hybrid,Miscellaneous,Miscellaneous,2
+merchant_grouped,random_forest,hybrid,Savings & Investments,Entertainment,7
+merchant_grouped,random_forest,hybrid,Savings & Investments,Food & Dining,110
+merchant_grouped,random_forest,hybrid,Savings & Investments,Housing & Bills,1
+merchant_grouped,random_forest,hybrid,Savings & Investments,Income,13
+merchant_grouped,random_forest,hybrid,Shopping & Supplies,Entertainment,13
+merchant_grouped,random_forest,hybrid,Shopping & Supplies,Food & Dining,43
+merchant_grouped,random_forest,hybrid,Shopping & Supplies,Health & Wellness,6
+merchant_grouped,random_forest,hybrid,Shopping & Supplies,Housing & Bills,7
+merchant_grouped,random_forest,hybrid,Shopping & Supplies,Shopping & Supplies,7
+merchant_grouped,random_forest,hybrid,Transfer,Entertainment,3
+merchant_grouped,random_forest,hybrid,Transfer,Housing & Bills,15
+merchant_grouped,random_forest,hybrid,Transportation,Entertainment,4
+merchant_grouped,random_forest,hybrid,Transportation,Food & Dining,68
+merchant_grouped,random_forest,hybrid,Transportation,Housing & Bills,23
+merchant_grouped,random_forest,hybrid,Transportation,Transportation,1
+merchant_grouped,random_forest,hybrid,Transportation,Travel & Lodging,1
+merchant_grouped,random_forest,hybrid,Travel & Lodging,Entertainment,10
+merchant_grouped,random_forest,hybrid,Travel & Lodging,Food & Dining,10
+merchant_grouped,random_forest,hybrid,Travel & Lodging,Health & Wellness,2
+merchant_grouped,random_forest,hybrid,Travel & Lodging,Housing & Bills,4
+merchant_grouped,random_forest,hybrid,Travel & Lodging,Shopping & Supplies,1
+merchant_grouped,random_forest,hybrid,Travel & Lodging,Travel & Lodging,1
+merchant_grouped,sgd_logistic,ml,Education,Education,1
+merchant_grouped,sgd_logistic,ml,Education,Entertainment,2
+merchant_grouped,sgd_logistic,ml,Education,Food & Dining,5
+merchant_grouped,sgd_logistic,ml,Education,Health & Wellness,4
+merchant_grouped,sgd_logistic,ml,Education,Housing & Bills,1
+merchant_grouped,sgd_logistic,ml,Education,Shopping & Supplies,1
+merchant_grouped,sgd_logistic,ml,Entertainment,Entertainment,45
+merchant_grouped,sgd_logistic,ml,Entertainment,Food & Dining,14
+merchant_grouped,sgd_logistic,ml,Entertainment,Miscellaneous,1
+merchant_grouped,sgd_logistic,ml,Entertainment,Shopping & Supplies,3
+merchant_grouped,sgd_logistic,ml,Food & Dining,Education,3
+merchant_grouped,sgd_logistic,ml,Food & Dining,Entertainment,7
+merchant_grouped,sgd_logistic,ml,Food & Dining,Food & Dining,321
+merchant_grouped,sgd_logistic,ml,Food & Dining,Health & Wellness,1
+merchant_grouped,sgd_logistic,ml,Food & Dining,Income,1
+merchant_grouped,sgd_logistic,ml,Food & Dining,Miscellaneous,2
+merchant_grouped,sgd_logistic,ml,Food & Dining,Shopping & Supplies,5
+merchant_grouped,sgd_logistic,ml,Food & Dining,Transportation,7
+merchant_grouped,sgd_logistic,ml,Gifts & Donations,Food & Dining,1
+merchant_grouped,sgd_logistic,ml,Gifts & Donations,Gifts & Donations,13
+merchant_grouped,sgd_logistic,ml,Health & Wellness,Entertainment,1
+merchant_grouped,sgd_logistic,ml,Health & Wellness,Food & Dining,10
+merchant_grouped,sgd_logistic,ml,Health & Wellness,Gifts & Donations,8
+merchant_grouped,sgd_logistic,ml,Health & Wellness,Health & Wellness,13
+merchant_grouped,sgd_logistic,ml,Health & Wellness,Shopping & Supplies,7
+merchant_grouped,sgd_logistic,ml,Housing & Bills,Food & Dining,5
+merchant_grouped,sgd_logistic,ml,Housing & Bills,Housing & Bills,37
+merchant_grouped,sgd_logistic,ml,Housing & Bills,Transfer,7
+merchant_grouped,sgd_logistic,ml,Income,Income,80
+merchant_grouped,sgd_logistic,ml,Income,Miscellaneous,1
+merchant_grouped,sgd_logistic,ml,Income,Shopping & Supplies,2
+merchant_grouped,sgd_logistic,ml,Miscellaneous,Education,1
+merchant_grouped,sgd_logistic,ml,Miscellaneous,Entertainment,1
+merchant_grouped,sgd_logistic,ml,Miscellaneous,Food & Dining,9
+merchant_grouped,sgd_logistic,ml,Miscellaneous,Gifts & Donations,8
+merchant_grouped,sgd_logistic,ml,Miscellaneous,Housing & Bills,4
+merchant_grouped,sgd_logistic,ml,Miscellaneous,Miscellaneous,9
+merchant_grouped,sgd_logistic,ml,Miscellaneous,Shopping & Supplies,3
+merchant_grouped,sgd_logistic,ml,Miscellaneous,Transportation,4
+merchant_grouped,sgd_logistic,ml,Savings & Investments,Food & Dining,83
+merchant_grouped,sgd_logistic,ml,Savings & Investments,Income,1
+merchant_grouped,sgd_logistic,ml,Savings & Investments,Miscellaneous,1
+merchant_grouped,sgd_logistic,ml,Savings & Investments,Savings & Investments,12
+merchant_grouped,sgd_logistic,ml,Savings & Investments,Transfer,34
+merchant_grouped,sgd_logistic,ml,Shopping & Supplies,Entertainment,5
+merchant_grouped,sgd_logistic,ml,Shopping & Supplies,Food & Dining,52
+merchant_grouped,sgd_logistic,ml,Shopping & Supplies,Health & Wellness,1
+merchant_grouped,sgd_logistic,ml,Shopping & Supplies,Shopping & Supplies,18
+merchant_grouped,sgd_logistic,ml,Transfer,Housing & Bills,2
+merchant_grouped,sgd_logistic,ml,Transfer,Income,1
+merchant_grouped,sgd_logistic,ml,Transfer,Transfer,15
+merchant_grouped,sgd_logistic,ml,Transportation,Entertainment,13
+merchant_grouped,sgd_logistic,ml,Transportation,Food & Dining,43
+merchant_grouped,sgd_logistic,ml,Transportation,Health & Wellness,2
+merchant_grouped,sgd_logistic,ml,Transportation,Housing & Bills,15
+merchant_grouped,sgd_logistic,ml,Transportation,Miscellaneous,1
+merchant_grouped,sgd_logistic,ml,Transportation,Transfer,8
+merchant_grouped,sgd_logistic,ml,Transportation,Transportation,15
+merchant_grouped,sgd_logistic,ml,Travel & Lodging,Entertainment,1
+merchant_grouped,sgd_logistic,ml,Travel & Lodging,Food & Dining,21
+merchant_grouped,sgd_logistic,ml,Travel & Lodging,Miscellaneous,1
+merchant_grouped,sgd_logistic,ml,Travel & Lodging,Shopping & Supplies,4
+merchant_grouped,sgd_logistic,ml,Travel & Lodging,Travel & Lodging,1
+merchant_grouped,sgd_logistic,hybrid,Education,Education,1
+merchant_grouped,sgd_logistic,hybrid,Education,Entertainment,2
+merchant_grouped,sgd_logistic,hybrid,Education,Food & Dining,5
+merchant_grouped,sgd_logistic,hybrid,Education,Health & Wellness,4
+merchant_grouped,sgd_logistic,hybrid,Education,Housing & Bills,1
+merchant_grouped,sgd_logistic,hybrid,Education,Shopping & Supplies,1
+merchant_grouped,sgd_logistic,hybrid,Entertainment,Entertainment,45
+merchant_grouped,sgd_logistic,hybrid,Entertainment,Food & Dining,14
+merchant_grouped,sgd_logistic,hybrid,Entertainment,Miscellaneous,1
+merchant_grouped,sgd_logistic,hybrid,Entertainment,Shopping & Supplies,3
+merchant_grouped,sgd_logistic,hybrid,Food & Dining,Education,3
+merchant_grouped,sgd_logistic,hybrid,Food & Dining,Entertainment,7
+merchant_grouped,sgd_logistic,hybrid,Food & Dining,Food & Dining,321
+merchant_grouped,sgd_logistic,hybrid,Food & Dining,Health & Wellness,1
+merchant_grouped,sgd_logistic,hybrid,Food & Dining,Income,1
+merchant_grouped,sgd_logistic,hybrid,Food & Dining,Miscellaneous,2
+merchant_grouped,sgd_logistic,hybrid,Food & Dining,Shopping & Supplies,5
+merchant_grouped,sgd_logistic,hybrid,Food & Dining,Transportation,7
+merchant_grouped,sgd_logistic,hybrid,Gifts & Donations,Food & Dining,1
+merchant_grouped,sgd_logistic,hybrid,Gifts & Donations,Gifts & Donations,13
+merchant_grouped,sgd_logistic,hybrid,Health & Wellness,Entertainment,1
+merchant_grouped,sgd_logistic,hybrid,Health & Wellness,Food & Dining,10
+merchant_grouped,sgd_logistic,hybrid,Health & Wellness,Gifts & Donations,8
+merchant_grouped,sgd_logistic,hybrid,Health & Wellness,Health & Wellness,13
+merchant_grouped,sgd_logistic,hybrid,Health & Wellness,Shopping & Supplies,7
+merchant_grouped,sgd_logistic,hybrid,Housing & Bills,Food & Dining,5
+merchant_grouped,sgd_logistic,hybrid,Housing & Bills,Housing & Bills,37
+merchant_grouped,sgd_logistic,hybrid,Housing & Bills,Transfer,7
+merchant_grouped,sgd_logistic,hybrid,Income,Income,80
+merchant_grouped,sgd_logistic,hybrid,Income,Miscellaneous,1
+merchant_grouped,sgd_logistic,hybrid,Income,Shopping & Supplies,2
+merchant_grouped,sgd_logistic,hybrid,Miscellaneous,Education,1
+merchant_grouped,sgd_logistic,hybrid,Miscellaneous,Entertainment,1
+merchant_grouped,sgd_logistic,hybrid,Miscellaneous,Food & Dining,9
+merchant_grouped,sgd_logistic,hybrid,Miscellaneous,Gifts & Donations,8
+merchant_grouped,sgd_logistic,hybrid,Miscellaneous,Housing & Bills,4
+merchant_grouped,sgd_logistic,hybrid,Miscellaneous,Miscellaneous,9
+merchant_grouped,sgd_logistic,hybrid,Miscellaneous,Shopping & Supplies,3
+merchant_grouped,sgd_logistic,hybrid,Miscellaneous,Transportation,4
+merchant_grouped,sgd_logistic,hybrid,Savings & Investments,Food & Dining,83
+merchant_grouped,sgd_logistic,hybrid,Savings & Investments,Income,1
+merchant_grouped,sgd_logistic,hybrid,Savings & Investments,Miscellaneous,1
+merchant_grouped,sgd_logistic,hybrid,Savings & Investments,Savings & Investments,12
+merchant_grouped,sgd_logistic,hybrid,Savings & Investments,Transfer,34
+merchant_grouped,sgd_logistic,hybrid,Shopping & Supplies,Entertainment,5
+merchant_grouped,sgd_logistic,hybrid,Shopping & Supplies,Food & Dining,52
+merchant_grouped,sgd_logistic,hybrid,Shopping & Supplies,Health & Wellness,1
+merchant_grouped,sgd_logistic,hybrid,Shopping & Supplies,Shopping & Supplies,18
+merchant_grouped,sgd_logistic,hybrid,Transfer,Housing & Bills,2
+merchant_grouped,sgd_logistic,hybrid,Transfer,Income,1
+merchant_grouped,sgd_logistic,hybrid,Transfer,Transfer,15
+merchant_grouped,sgd_logistic,hybrid,Transportation,Entertainment,13
+merchant_grouped,sgd_logistic,hybrid,Transportation,Food & Dining,43
+merchant_grouped,sgd_logistic,hybrid,Transportation,Health & Wellness,2
+merchant_grouped,sgd_logistic,hybrid,Transportation,Housing & Bills,15
+merchant_grouped,sgd_logistic,hybrid,Transportation,Miscellaneous,1
+merchant_grouped,sgd_logistic,hybrid,Transportation,Transfer,8
+merchant_grouped,sgd_logistic,hybrid,Transportation,Transportation,15
+merchant_grouped,sgd_logistic,hybrid,Travel & Lodging,Entertainment,1
+merchant_grouped,sgd_logistic,hybrid,Travel & Lodging,Food & Dining,21
+merchant_grouped,sgd_logistic,hybrid,Travel & Lodging,Miscellaneous,1
+merchant_grouped,sgd_logistic,hybrid,Travel & Lodging,Shopping & Supplies,4
+merchant_grouped,sgd_logistic,hybrid,Travel & Lodging,Travel & Lodging,1
+merchant_grouped,tfidf_knn,ml,Education,Education,2
+merchant_grouped,tfidf_knn,ml,Education,Entertainment,2
+merchant_grouped,tfidf_knn,ml,Education,Food & Dining,4
+merchant_grouped,tfidf_knn,ml,Education,Health & Wellness,4
+merchant_grouped,tfidf_knn,ml,Education,Income,1
+merchant_grouped,tfidf_knn,ml,Education,Shopping & Supplies,1
+merchant_grouped,tfidf_knn,ml,Entertainment,Entertainment,46
+merchant_grouped,tfidf_knn,ml,Entertainment,Food & Dining,9
+merchant_grouped,tfidf_knn,ml,Entertainment,Health & Wellness,1
+merchant_grouped,tfidf_knn,ml,Entertainment,Housing & Bills,1
+merchant_grouped,tfidf_knn,ml,Entertainment,Miscellaneous,1
+merchant_grouped,tfidf_knn,ml,Entertainment,Shopping & Supplies,3
+merchant_grouped,tfidf_knn,ml,Entertainment,Transportation,2
+merchant_grouped,tfidf_knn,ml,Food & Dining,Education,3
+merchant_grouped,tfidf_knn,ml,Food & Dining,Entertainment,5
+merchant_grouped,tfidf_knn,ml,Food & Dining,Food & Dining,264
+merchant_grouped,tfidf_knn,ml,Food & Dining,Gifts & Donations,2
+merchant_grouped,tfidf_knn,ml,Food & Dining,Health & Wellness,2
+merchant_grouped,tfidf_knn,ml,Food & Dining,Housing & Bills,11
+merchant_grouped,tfidf_knn,ml,Food & Dining,Income,1
+merchant_grouped,tfidf_knn,ml,Food & Dining,Miscellaneous,3
+merchant_grouped,tfidf_knn,ml,Food & Dining,Shopping & Supplies,45
+merchant_grouped,tfidf_knn,ml,Food & Dining,Transportation,11
+merchant_grouped,tfidf_knn,ml,Gifts & Donations,Education,1
+merchant_grouped,tfidf_knn,ml,Gifts & Donations,Gifts & Donations,2
+merchant_grouped,tfidf_knn,ml,Gifts & Donations,Health & Wellness,11
+merchant_grouped,tfidf_knn,ml,Health & Wellness,Entertainment,1
+merchant_grouped,tfidf_knn,ml,Health & Wellness,Food & Dining,2
+merchant_grouped,tfidf_knn,ml,Health & Wellness,Gifts & Donations,8
+merchant_grouped,tfidf_knn,ml,Health & Wellness,Health & Wellness,15
+merchant_grouped,tfidf_knn,ml,Health & Wellness,Housing & Bills,1
+merchant_grouped,tfidf_knn,ml,Health & Wellness,Miscellaneous,3
+merchant_grouped,tfidf_knn,ml,Health & Wellness,Shopping & Supplies,9
+merchant_grouped,tfidf_knn,ml,Housing & Bills,Food & Dining,7
+merchant_grouped,tfidf_knn,ml,Housing & Bills,Health & Wellness,12
+merchant_grouped,tfidf_knn,ml,Housing & Bills,Housing & Bills,24
+merchant_grouped,tfidf_knn,ml,Housing & Bills,Shopping & Supplies,5
+merchant_grouped,tfidf_knn,ml,Housing & Bills,Transportation,1
+merchant_grouped,tfidf_knn,ml,Income,Education,1
+merchant_grouped,tfidf_knn,ml,Income,Health & Wellness,1
+merchant_grouped,tfidf_knn,ml,Income,Housing & Bills,1
+merchant_grouped,tfidf_knn,ml,Income,Income,69
+merchant_grouped,tfidf_knn,ml,Income,Miscellaneous,2
+merchant_grouped,tfidf_knn,ml,Income,Shopping & Supplies,2
+merchant_grouped,tfidf_knn,ml,Income,Transfer,6
+merchant_grouped,tfidf_knn,ml,Income,Transportation,1
+merchant_grouped,tfidf_knn,ml,Miscellaneous,Entertainment,1
+merchant_grouped,tfidf_knn,ml,Miscellaneous,Food & Dining,5
+merchant_grouped,tfidf_knn,ml,Miscellaneous,Gifts & Donations,8
+merchant_grouped,tfidf_knn,ml,Miscellaneous,Health & Wellness,1
+merchant_grouped,tfidf_knn,ml,Miscellaneous,Income,2
+merchant_grouped,tfidf_knn,ml,Miscellaneous,Miscellaneous,8
+merchant_grouped,tfidf_knn,ml,Miscellaneous,Savings & Investments,3
+merchant_grouped,tfidf_knn,ml,Miscellaneous,Shopping & Supplies,5
+merchant_grouped,tfidf_knn,ml,Miscellaneous,Transfer,1
+merchant_grouped,tfidf_knn,ml,Miscellaneous,Transportation,5
+merchant_grouped,tfidf_knn,ml,Savings & Investments,Food & Dining,7
+merchant_grouped,tfidf_knn,ml,Savings & Investments,Income,13
+merchant_grouped,tfidf_knn,ml,Savings & Investments,Miscellaneous,35
+merchant_grouped,tfidf_knn,ml,Savings & Investments,Travel & Lodging,76
+merchant_grouped,tfidf_knn,ml,Shopping & Supplies,Education,2
+merchant_grouped,tfidf_knn,ml,Shopping & Supplies,Entertainment,7
+merchant_grouped,tfidf_knn,ml,Shopping & Supplies,Food & Dining,24
+merchant_grouped,tfidf_knn,ml,Shopping & Supplies,Health & Wellness,5
+merchant_grouped,tfidf_knn,ml,Shopping & Supplies,Housing & Bills,2
+merchant_grouped,tfidf_knn,ml,Shopping & Supplies,Miscellaneous,1
+merchant_grouped,tfidf_knn,ml,Shopping & Supplies,Shopping & Supplies,27
+merchant_grouped,tfidf_knn,ml,Shopping & Supplies,Transportation,6
+merchant_grouped,tfidf_knn,ml,Shopping & Supplies,Travel & Lodging,2
+merchant_grouped,tfidf_knn,ml,Transfer,Food & Dining,3
+merchant_grouped,tfidf_knn,ml,Transfer,Income,3
+merchant_grouped,tfidf_knn,ml,Transfer,Transfer,12
+merchant_grouped,tfidf_knn,ml,Transportation,Entertainment,12
+merchant_grouped,tfidf_knn,ml,Transportation,Food & Dining,43
+merchant_grouped,tfidf_knn,ml,Transportation,Health & Wellness,2
+merchant_grouped,tfidf_knn,ml,Transportation,Housing & Bills,26
+merchant_grouped,tfidf_knn,ml,Transportation,Miscellaneous,1
+merchant_grouped,tfidf_knn,ml,Transportation,Shopping & Supplies,5
+merchant_grouped,tfidf_knn,ml,Transportation,Transportation,4
+merchant_grouped,tfidf_knn,ml,Transportation,Travel & Lodging,4
+merchant_grouped,tfidf_knn,ml,Travel & Lodging,Entertainment,1
+merchant_grouped,tfidf_knn,ml,Travel & Lodging,Food & Dining,10
+merchant_grouped,tfidf_knn,ml,Travel & Lodging,Health & Wellness,1
+merchant_grouped,tfidf_knn,ml,Travel & Lodging,Savings & Investments,1
+merchant_grouped,tfidf_knn,ml,Travel & Lodging,Shopping & Supplies,9
+merchant_grouped,tfidf_knn,ml,Travel & Lodging,Travel & Lodging,6
+merchant_grouped,tfidf_knn,hybrid,Education,Education,2
+merchant_grouped,tfidf_knn,hybrid,Education,Entertainment,2
+merchant_grouped,tfidf_knn,hybrid,Education,Food & Dining,4
+merchant_grouped,tfidf_knn,hybrid,Education,Health & Wellness,4
+merchant_grouped,tfidf_knn,hybrid,Education,Income,1
+merchant_grouped,tfidf_knn,hybrid,Education,Shopping & Supplies,1
+merchant_grouped,tfidf_knn,hybrid,Entertainment,Entertainment,46
+merchant_grouped,tfidf_knn,hybrid,Entertainment,Food & Dining,9
+merchant_grouped,tfidf_knn,hybrid,Entertainment,Health & Wellness,1
+merchant_grouped,tfidf_knn,hybrid,Entertainment,Housing & Bills,1
+merchant_grouped,tfidf_knn,hybrid,Entertainment,Miscellaneous,1
+merchant_grouped,tfidf_knn,hybrid,Entertainment,Shopping & Supplies,3
+merchant_grouped,tfidf_knn,hybrid,Entertainment,Transportation,2
+merchant_grouped,tfidf_knn,hybrid,Food & Dining,Education,3
+merchant_grouped,tfidf_knn,hybrid,Food & Dining,Entertainment,5
+merchant_grouped,tfidf_knn,hybrid,Food & Dining,Food & Dining,264
+merchant_grouped,tfidf_knn,hybrid,Food & Dining,Gifts & Donations,2
+merchant_grouped,tfidf_knn,hybrid,Food & Dining,Health & Wellness,2
+merchant_grouped,tfidf_knn,hybrid,Food & Dining,Housing & Bills,11
+merchant_grouped,tfidf_knn,hybrid,Food & Dining,Income,1
+merchant_grouped,tfidf_knn,hybrid,Food & Dining,Miscellaneous,3
+merchant_grouped,tfidf_knn,hybrid,Food & Dining,Shopping & Supplies,45
+merchant_grouped,tfidf_knn,hybrid,Food & Dining,Transportation,11
+merchant_grouped,tfidf_knn,hybrid,Gifts & Donations,Education,1
+merchant_grouped,tfidf_knn,hybrid,Gifts & Donations,Gifts & Donations,2
+merchant_grouped,tfidf_knn,hybrid,Gifts & Donations,Health & Wellness,11
+merchant_grouped,tfidf_knn,hybrid,Health & Wellness,Entertainment,1
+merchant_grouped,tfidf_knn,hybrid,Health & Wellness,Food & Dining,2
+merchant_grouped,tfidf_knn,hybrid,Health & Wellness,Gifts & Donations,8
+merchant_grouped,tfidf_knn,hybrid,Health & Wellness,Health & Wellness,15
+merchant_grouped,tfidf_knn,hybrid,Health & Wellness,Housing & Bills,1
+merchant_grouped,tfidf_knn,hybrid,Health & Wellness,Miscellaneous,3
+merchant_grouped,tfidf_knn,hybrid,Health & Wellness,Shopping & Supplies,9
+merchant_grouped,tfidf_knn,hybrid,Housing & Bills,Food & Dining,7
+merchant_grouped,tfidf_knn,hybrid,Housing & Bills,Health & Wellness,12
+merchant_grouped,tfidf_knn,hybrid,Housing & Bills,Housing & Bills,24
+merchant_grouped,tfidf_knn,hybrid,Housing & Bills,Shopping & Supplies,5
+merchant_grouped,tfidf_knn,hybrid,Housing & Bills,Transportation,1
+merchant_grouped,tfidf_knn,hybrid,Income,Education,1
+merchant_grouped,tfidf_knn,hybrid,Income,Health & Wellness,1
+merchant_grouped,tfidf_knn,hybrid,Income,Housing & Bills,1
+merchant_grouped,tfidf_knn,hybrid,Income,Income,69
+merchant_grouped,tfidf_knn,hybrid,Income,Miscellaneous,2
+merchant_grouped,tfidf_knn,hybrid,Income,Shopping & Supplies,2
+merchant_grouped,tfidf_knn,hybrid,Income,Transfer,6
+merchant_grouped,tfidf_knn,hybrid,Income,Transportation,1
+merchant_grouped,tfidf_knn,hybrid,Miscellaneous,Entertainment,1
+merchant_grouped,tfidf_knn,hybrid,Miscellaneous,Food & Dining,5
+merchant_grouped,tfidf_knn,hybrid,Miscellaneous,Gifts & Donations,8
+merchant_grouped,tfidf_knn,hybrid,Miscellaneous,Health & Wellness,1
+merchant_grouped,tfidf_knn,hybrid,Miscellaneous,Income,2
+merchant_grouped,tfidf_knn,hybrid,Miscellaneous,Miscellaneous,8
+merchant_grouped,tfidf_knn,hybrid,Miscellaneous,Savings & Investments,3
+merchant_grouped,tfidf_knn,hybrid,Miscellaneous,Shopping & Supplies,5
+merchant_grouped,tfidf_knn,hybrid,Miscellaneous,Transfer,1
+merchant_grouped,tfidf_knn,hybrid,Miscellaneous,Transportation,5
+merchant_grouped,tfidf_knn,hybrid,Savings & Investments,Food & Dining,7
+merchant_grouped,tfidf_knn,hybrid,Savings & Investments,Income,13
+merchant_grouped,tfidf_knn,hybrid,Savings & Investments,Miscellaneous,35
+merchant_grouped,tfidf_knn,hybrid,Savings & Investments,Travel & Lodging,76
+merchant_grouped,tfidf_knn,hybrid,Shopping & Supplies,Education,2
+merchant_grouped,tfidf_knn,hybrid,Shopping & Supplies,Entertainment,7
+merchant_grouped,tfidf_knn,hybrid,Shopping & Supplies,Food & Dining,24
+merchant_grouped,tfidf_knn,hybrid,Shopping & Supplies,Health & Wellness,5
+merchant_grouped,tfidf_knn,hybrid,Shopping & Supplies,Housing & Bills,2
+merchant_grouped,tfidf_knn,hybrid,Shopping & Supplies,Miscellaneous,1
+merchant_grouped,tfidf_knn,hybrid,Shopping & Supplies,Shopping & Supplies,27
+merchant_grouped,tfidf_knn,hybrid,Shopping & Supplies,Transportation,6
+merchant_grouped,tfidf_knn,hybrid,Shopping & Supplies,Travel & Lodging,2
+merchant_grouped,tfidf_knn,hybrid,Transfer,Food & Dining,3
+merchant_grouped,tfidf_knn,hybrid,Transfer,Income,3
+merchant_grouped,tfidf_knn,hybrid,Transfer,Transfer,12
+merchant_grouped,tfidf_knn,hybrid,Transportation,Entertainment,12
+merchant_grouped,tfidf_knn,hybrid,Transportation,Food & Dining,43
+merchant_grouped,tfidf_knn,hybrid,Transportation,Health & Wellness,2
+merchant_grouped,tfidf_knn,hybrid,Transportation,Housing & Bills,26
+merchant_grouped,tfidf_knn,hybrid,Transportation,Miscellaneous,1
+merchant_grouped,tfidf_knn,hybrid,Transportation,Shopping & Supplies,5
+merchant_grouped,tfidf_knn,hybrid,Transportation,Transportation,4
+merchant_grouped,tfidf_knn,hybrid,Transportation,Travel & Lodging,4
+merchant_grouped,tfidf_knn,hybrid,Travel & Lodging,Entertainment,1
+merchant_grouped,tfidf_knn,hybrid,Travel & Lodging,Food & Dining,10
+merchant_grouped,tfidf_knn,hybrid,Travel & Lodging,Health & Wellness,1
+merchant_grouped,tfidf_knn,hybrid,Travel & Lodging,Savings & Investments,1
+merchant_grouped,tfidf_knn,hybrid,Travel & Lodging,Shopping & Supplies,9
+merchant_grouped,tfidf_knn,hybrid,Travel & Lodging,Travel & Lodging,6
+moneydata,embedding_knn,ml,Entertainment,Entertainment,131
+moneydata,embedding_knn,ml,Entertainment,Food & Dining,5
+moneydata,embedding_knn,ml,Entertainment,Health & Wellness,2
+moneydata,embedding_knn,ml,Entertainment,Housing & Bills,6
+moneydata,embedding_knn,ml,Entertainment,Shopping & Supplies,13
+moneydata,embedding_knn,ml,Entertainment,Transfer,1
+moneydata,embedding_knn,ml,Entertainment,Transportation,7
+moneydata,embedding_knn,ml,Entertainment,Travel & Lodging,1
+moneydata,embedding_knn,ml,Food & Dining,Education,146
+moneydata,embedding_knn,ml,Food & Dining,Entertainment,49
+moneydata,embedding_knn,ml,Food & Dining,Food & Dining,525
+moneydata,embedding_knn,ml,Food & Dining,Health & Wellness,20
+moneydata,embedding_knn,ml,Food & Dining,Housing & Bills,20
+moneydata,embedding_knn,ml,Food & Dining,Miscellaneous,4
+moneydata,embedding_knn,ml,Food & Dining,Shopping & Supplies,60
+moneydata,embedding_knn,ml,Food & Dining,Transportation,104
+moneydata,embedding_knn,ml,Food & Dining,Travel & Lodging,12
+moneydata,embedding_knn,ml,Health & Wellness,Education,1
+moneydata,embedding_knn,ml,Health & Wellness,Health & Wellness,17
+moneydata,embedding_knn,ml,Health & Wellness,Shopping & Supplies,9
+moneydata,embedding_knn,ml,Housing & Bills,Education,70
+moneydata,embedding_knn,ml,Housing & Bills,Entertainment,80
+moneydata,embedding_knn,ml,Housing & Bills,Food & Dining,46
+moneydata,embedding_knn,ml,Housing & Bills,Health & Wellness,29
+moneydata,embedding_knn,ml,Housing & Bills,Housing & Bills,178
+moneydata,embedding_knn,ml,Housing & Bills,Miscellaneous,83
+moneydata,embedding_knn,ml,Housing & Bills,Transportation,45
+moneydata,embedding_knn,ml,Housing & Bills,Travel & Lodging,1
+moneydata,embedding_knn,ml,Income,Education,58
+moneydata,embedding_knn,ml,Income,Entertainment,95
+moneydata,embedding_knn,ml,Income,Food & Dining,21
+moneydata,embedding_knn,ml,Income,Gifts & Donations,1
+moneydata,embedding_knn,ml,Income,Health & Wellness,29
+moneydata,embedding_knn,ml,Income,Housing & Bills,22
+moneydata,embedding_knn,ml,Income,Income,91
+moneydata,embedding_knn,ml,Income,Savings & Investments,1
+moneydata,embedding_knn,ml,Income,Shopping & Supplies,20
+moneydata,embedding_knn,ml,Income,Transfer,6
+moneydata,embedding_knn,ml,Income,Transportation,15
+moneydata,embedding_knn,ml,Income,Travel & Lodging,8
+moneydata,embedding_knn,ml,Savings & Investments,Education,2
+moneydata,embedding_knn,ml,Savings & Investments,Food & Dining,1
+moneydata,embedding_knn,ml,Savings & Investments,Shopping & Supplies,27
+moneydata,embedding_knn,ml,Savings & Investments,Transportation,121
+moneydata,embedding_knn,ml,Shopping & Supplies,Education,3
+moneydata,embedding_knn,ml,Shopping & Supplies,Entertainment,815
+moneydata,embedding_knn,ml,Shopping & Supplies,Food & Dining,42
+moneydata,embedding_knn,ml,Shopping & Supplies,Health & Wellness,52
+moneydata,embedding_knn,ml,Shopping & Supplies,Housing & Bills,13
+moneydata,embedding_knn,ml,Shopping & Supplies,Shopping & Supplies,493
+moneydata,embedding_knn,ml,Shopping & Supplies,Transportation,94
+moneydata,embedding_knn,ml,Shopping & Supplies,Travel & Lodging,41
+moneydata,embedding_knn,ml,Travel & Lodging,Education,5
+moneydata,embedding_knn,ml,Travel & Lodging,Entertainment,71
+moneydata,embedding_knn,ml,Travel & Lodging,Food & Dining,35
+moneydata,embedding_knn,ml,Travel & Lodging,Health & Wellness,2
+moneydata,embedding_knn,ml,Travel & Lodging,Housing & Bills,24
+moneydata,embedding_knn,ml,Travel & Lodging,Miscellaneous,7
+moneydata,embedding_knn,ml,Travel & Lodging,Shopping & Supplies,1
+moneydata,embedding_knn,ml,Travel & Lodging,Transportation,30
+moneydata,embedding_knn,ml,Travel & Lodging,Travel & Lodging,135
+moneydata_novel_description_vs_v3,embedding_knn,ml,Entertainment,Entertainment,130
+moneydata_novel_description_vs_v3,embedding_knn,ml,Entertainment,Food & Dining,5
+moneydata_novel_description_vs_v3,embedding_knn,ml,Entertainment,Health & Wellness,2
+moneydata_novel_description_vs_v3,embedding_knn,ml,Entertainment,Housing & Bills,6
+moneydata_novel_description_vs_v3,embedding_knn,ml,Entertainment,Shopping & Supplies,13
+moneydata_novel_description_vs_v3,embedding_knn,ml,Entertainment,Transfer,1
+moneydata_novel_description_vs_v3,embedding_knn,ml,Entertainment,Transportation,7
+moneydata_novel_description_vs_v3,embedding_knn,ml,Entertainment,Travel & Lodging,1
+moneydata_novel_description_vs_v3,embedding_knn,ml,Food & Dining,Education,146
+moneydata_novel_description_vs_v3,embedding_knn,ml,Food & Dining,Entertainment,49
+moneydata_novel_description_vs_v3,embedding_knn,ml,Food & Dining,Food & Dining,498
+moneydata_novel_description_vs_v3,embedding_knn,ml,Food & Dining,Health & Wellness,20
+moneydata_novel_description_vs_v3,embedding_knn,ml,Food & Dining,Housing & Bills,20
+moneydata_novel_description_vs_v3,embedding_knn,ml,Food & Dining,Miscellaneous,4
+moneydata_novel_description_vs_v3,embedding_knn,ml,Food & Dining,Shopping & Supplies,60
+moneydata_novel_description_vs_v3,embedding_knn,ml,Food & Dining,Transportation,104
+moneydata_novel_description_vs_v3,embedding_knn,ml,Food & Dining,Travel & Lodging,12
+moneydata_novel_description_vs_v3,embedding_knn,ml,Health & Wellness,Education,1
+moneydata_novel_description_vs_v3,embedding_knn,ml,Health & Wellness,Health & Wellness,17
+moneydata_novel_description_vs_v3,embedding_knn,ml,Health & Wellness,Shopping & Supplies,9
+moneydata_novel_description_vs_v3,embedding_knn,ml,Housing & Bills,Education,70
+moneydata_novel_description_vs_v3,embedding_knn,ml,Housing & Bills,Entertainment,80
+moneydata_novel_description_vs_v3,embedding_knn,ml,Housing & Bills,Food & Dining,46
+moneydata_novel_description_vs_v3,embedding_knn,ml,Housing & Bills,Health & Wellness,29
+moneydata_novel_description_vs_v3,embedding_knn,ml,Housing & Bills,Housing & Bills,178
+moneydata_novel_description_vs_v3,embedding_knn,ml,Housing & Bills,Miscellaneous,83
+moneydata_novel_description_vs_v3,embedding_knn,ml,Housing & Bills,Transportation,45
+moneydata_novel_description_vs_v3,embedding_knn,ml,Housing & Bills,Travel & Lodging,1
+moneydata_novel_description_vs_v3,embedding_knn,ml,Income,Education,58
+moneydata_novel_description_vs_v3,embedding_knn,ml,Income,Entertainment,95
+moneydata_novel_description_vs_v3,embedding_knn,ml,Income,Food & Dining,21
+moneydata_novel_description_vs_v3,embedding_knn,ml,Income,Gifts & Donations,1
+moneydata_novel_description_vs_v3,embedding_knn,ml,Income,Health & Wellness,29
+moneydata_novel_description_vs_v3,embedding_knn,ml,Income,Housing & Bills,22
+moneydata_novel_description_vs_v3,embedding_knn,ml,Income,Income,91
+moneydata_novel_description_vs_v3,embedding_knn,ml,Income,Savings & Investments,1
+moneydata_novel_description_vs_v3,embedding_knn,ml,Income,Shopping & Supplies,20
+moneydata_novel_description_vs_v3,embedding_knn,ml,Income,Transfer,6
+moneydata_novel_description_vs_v3,embedding_knn,ml,Income,Transportation,15
+moneydata_novel_description_vs_v3,embedding_knn,ml,Income,Travel & Lodging,8
+moneydata_novel_description_vs_v3,embedding_knn,ml,Savings & Investments,Education,2
+moneydata_novel_description_vs_v3,embedding_knn,ml,Savings & Investments,Food & Dining,1
+moneydata_novel_description_vs_v3,embedding_knn,ml,Savings & Investments,Shopping & Supplies,27
+moneydata_novel_description_vs_v3,embedding_knn,ml,Savings & Investments,Transportation,121
+moneydata_novel_description_vs_v3,embedding_knn,ml,Shopping & Supplies,Education,3
+moneydata_novel_description_vs_v3,embedding_knn,ml,Shopping & Supplies,Entertainment,813
+moneydata_novel_description_vs_v3,embedding_knn,ml,Shopping & Supplies,Food & Dining,38
+moneydata_novel_description_vs_v3,embedding_knn,ml,Shopping & Supplies,Health & Wellness,52
+moneydata_novel_description_vs_v3,embedding_knn,ml,Shopping & Supplies,Housing & Bills,13
+moneydata_novel_description_vs_v3,embedding_knn,ml,Shopping & Supplies,Shopping & Supplies,490
+moneydata_novel_description_vs_v3,embedding_knn,ml,Shopping & Supplies,Transportation,94
+moneydata_novel_description_vs_v3,embedding_knn,ml,Shopping & Supplies,Travel & Lodging,41
+moneydata_novel_description_vs_v3,embedding_knn,ml,Travel & Lodging,Education,5
+moneydata_novel_description_vs_v3,embedding_knn,ml,Travel & Lodging,Entertainment,71
+moneydata_novel_description_vs_v3,embedding_knn,ml,Travel & Lodging,Food & Dining,35
+moneydata_novel_description_vs_v3,embedding_knn,ml,Travel & Lodging,Health & Wellness,2
+moneydata_novel_description_vs_v3,embedding_knn,ml,Travel & Lodging,Housing & Bills,24
+moneydata_novel_description_vs_v3,embedding_knn,ml,Travel & Lodging,Miscellaneous,7
+moneydata_novel_description_vs_v3,embedding_knn,ml,Travel & Lodging,Shopping & Supplies,1
+moneydata_novel_description_vs_v3,embedding_knn,ml,Travel & Lodging,Transportation,30
+moneydata_novel_description_vs_v3,embedding_knn,ml,Travel & Lodging,Travel & Lodging,124
+moneydata_novel_family_vs_v3,embedding_knn,ml,Entertainment,Entertainment,130
+moneydata_novel_family_vs_v3,embedding_knn,ml,Entertainment,Food & Dining,5
+moneydata_novel_family_vs_v3,embedding_knn,ml,Entertainment,Health & Wellness,2
+moneydata_novel_family_vs_v3,embedding_knn,ml,Entertainment,Housing & Bills,6
+moneydata_novel_family_vs_v3,embedding_knn,ml,Entertainment,Shopping & Supplies,8
+moneydata_novel_family_vs_v3,embedding_knn,ml,Entertainment,Transfer,1
+moneydata_novel_family_vs_v3,embedding_knn,ml,Entertainment,Transportation,7
+moneydata_novel_family_vs_v3,embedding_knn,ml,Entertainment,Travel & Lodging,1
+moneydata_novel_family_vs_v3,embedding_knn,ml,Food & Dining,Education,146
+moneydata_novel_family_vs_v3,embedding_knn,ml,Food & Dining,Entertainment,49
+moneydata_novel_family_vs_v3,embedding_knn,ml,Food & Dining,Food & Dining,435
+moneydata_novel_family_vs_v3,embedding_knn,ml,Food & Dining,Health & Wellness,20
+moneydata_novel_family_vs_v3,embedding_knn,ml,Food & Dining,Housing & Bills,20
+moneydata_novel_family_vs_v3,embedding_knn,ml,Food & Dining,Miscellaneous,4
+moneydata_novel_family_vs_v3,embedding_knn,ml,Food & Dining,Shopping & Supplies,60
+moneydata_novel_family_vs_v3,embedding_knn,ml,Food & Dining,Transportation,104
+moneydata_novel_family_vs_v3,embedding_knn,ml,Food & Dining,Travel & Lodging,12
+moneydata_novel_family_vs_v3,embedding_knn,ml,Health & Wellness,Education,1
+moneydata_novel_family_vs_v3,embedding_knn,ml,Health & Wellness,Health & Wellness,17
+moneydata_novel_family_vs_v3,embedding_knn,ml,Health & Wellness,Shopping & Supplies,9
+moneydata_novel_family_vs_v3,embedding_knn,ml,Housing & Bills,Education,70
+moneydata_novel_family_vs_v3,embedding_knn,ml,Housing & Bills,Entertainment,80
+moneydata_novel_family_vs_v3,embedding_knn,ml,Housing & Bills,Food & Dining,46
+moneydata_novel_family_vs_v3,embedding_knn,ml,Housing & Bills,Health & Wellness,29
+moneydata_novel_family_vs_v3,embedding_knn,ml,Housing & Bills,Housing & Bills,178
+moneydata_novel_family_vs_v3,embedding_knn,ml,Housing & Bills,Miscellaneous,83
+moneydata_novel_family_vs_v3,embedding_knn,ml,Housing & Bills,Transportation,45
+moneydata_novel_family_vs_v3,embedding_knn,ml,Housing & Bills,Travel & Lodging,1
+moneydata_novel_family_vs_v3,embedding_knn,ml,Income,Education,57
+moneydata_novel_family_vs_v3,embedding_knn,ml,Income,Entertainment,95
+moneydata_novel_family_vs_v3,embedding_knn,ml,Income,Food & Dining,20
+moneydata_novel_family_vs_v3,embedding_knn,ml,Income,Health & Wellness,29
+moneydata_novel_family_vs_v3,embedding_knn,ml,Income,Housing & Bills,22
+moneydata_novel_family_vs_v3,embedding_knn,ml,Income,Income,90
+moneydata_novel_family_vs_v3,embedding_knn,ml,Income,Savings & Investments,1
+moneydata_novel_family_vs_v3,embedding_knn,ml,Income,Shopping & Supplies,13
+moneydata_novel_family_vs_v3,embedding_knn,ml,Income,Transfer,6
+moneydata_novel_family_vs_v3,embedding_knn,ml,Income,Transportation,15
+moneydata_novel_family_vs_v3,embedding_knn,ml,Income,Travel & Lodging,8
+moneydata_novel_family_vs_v3,embedding_knn,ml,Savings & Investments,Education,2
+moneydata_novel_family_vs_v3,embedding_knn,ml,Savings & Investments,Food & Dining,1
+moneydata_novel_family_vs_v3,embedding_knn,ml,Savings & Investments,Shopping & Supplies,27
+moneydata_novel_family_vs_v3,embedding_knn,ml,Savings & Investments,Transportation,121
+moneydata_novel_family_vs_v3,embedding_knn,ml,Shopping & Supplies,Education,3
+moneydata_novel_family_vs_v3,embedding_knn,ml,Shopping & Supplies,Entertainment,391
+moneydata_novel_family_vs_v3,embedding_knn,ml,Shopping & Supplies,Food & Dining,38
+moneydata_novel_family_vs_v3,embedding_knn,ml,Shopping & Supplies,Health & Wellness,52
+moneydata_novel_family_vs_v3,embedding_knn,ml,Shopping & Supplies,Housing & Bills,13
+moneydata_novel_family_vs_v3,embedding_knn,ml,Shopping & Supplies,Shopping & Supplies,61
+moneydata_novel_family_vs_v3,embedding_knn,ml,Shopping & Supplies,Transportation,94
+moneydata_novel_family_vs_v3,embedding_knn,ml,Shopping & Supplies,Travel & Lodging,41
+moneydata_novel_family_vs_v3,embedding_knn,ml,Travel & Lodging,Education,5
+moneydata_novel_family_vs_v3,embedding_knn,ml,Travel & Lodging,Entertainment,71
+moneydata_novel_family_vs_v3,embedding_knn,ml,Travel & Lodging,Food & Dining,35
+moneydata_novel_family_vs_v3,embedding_knn,ml,Travel & Lodging,Health & Wellness,2
+moneydata_novel_family_vs_v3,embedding_knn,ml,Travel & Lodging,Housing & Bills,24
+moneydata_novel_family_vs_v3,embedding_knn,ml,Travel & Lodging,Miscellaneous,7
+moneydata_novel_family_vs_v3,embedding_knn,ml,Travel & Lodging,Shopping & Supplies,1
+moneydata_novel_family_vs_v3,embedding_knn,ml,Travel & Lodging,Transportation,30
+moneydata_novel_family_vs_v3,embedding_knn,ml,Travel & Lodging,Travel & Lodging,62
+moneydata,neural_network,ml,Entertainment,Education,2
+moneydata,neural_network,ml,Entertainment,Entertainment,99
+moneydata,neural_network,ml,Entertainment,Food & Dining,20
+moneydata,neural_network,ml,Entertainment,Health & Wellness,30
+moneydata,neural_network,ml,Entertainment,Housing & Bills,5
+moneydata,neural_network,ml,Entertainment,Shopping & Supplies,10
+moneydata,neural_network,ml,Food & Dining,Education,11
+moneydata,neural_network,ml,Food & Dining,Entertainment,35
+moneydata,neural_network,ml,Food & Dining,Food & Dining,712
+moneydata,neural_network,ml,Food & Dining,Health & Wellness,19
+moneydata,neural_network,ml,Food & Dining,Housing & Bills,43
+moneydata,neural_network,ml,Food & Dining,Income,1
+moneydata,neural_network,ml,Food & Dining,Miscellaneous,1
+moneydata,neural_network,ml,Food & Dining,Savings & Investments,11
+moneydata,neural_network,ml,Food & Dining,Shopping & Supplies,90
+moneydata,neural_network,ml,Food & Dining,Transportation,12
+moneydata,neural_network,ml,Food & Dining,Travel & Lodging,5
+moneydata,neural_network,ml,Health & Wellness,Entertainment,2
+moneydata,neural_network,ml,Health & Wellness,Food & Dining,5
+moneydata,neural_network,ml,Health & Wellness,Health & Wellness,17
+moneydata,neural_network,ml,Health & Wellness,Shopping & Supplies,3
+moneydata,neural_network,ml,Housing & Bills,Entertainment,31
+moneydata,neural_network,ml,Housing & Bills,Food & Dining,15
+moneydata,neural_network,ml,Housing & Bills,Health & Wellness,49
+moneydata,neural_network,ml,Housing & Bills,Housing & Bills,178
+moneydata,neural_network,ml,Housing & Bills,Miscellaneous,129
+moneydata,neural_network,ml,Housing & Bills,Shopping & Supplies,25
+moneydata,neural_network,ml,Housing & Bills,Transportation,1
+moneydata,neural_network,ml,Housing & Bills,Travel & Lodging,104
+moneydata,neural_network,ml,Income,Education,6
+moneydata,neural_network,ml,Income,Entertainment,7
+moneydata,neural_network,ml,Income,Food & Dining,32
+moneydata,neural_network,ml,Income,Health & Wellness,25
+moneydata,neural_network,ml,Income,Housing & Bills,27
+moneydata,neural_network,ml,Income,Income,51
+moneydata,neural_network,ml,Income,Miscellaneous,2
+moneydata,neural_network,ml,Income,Shopping & Supplies,166
+moneydata,neural_network,ml,Income,Transfer,3
+moneydata,neural_network,ml,Income,Transportation,6
+moneydata,neural_network,ml,Income,Travel & Lodging,42
+moneydata,neural_network,ml,Savings & Investments,Food & Dining,1
+moneydata,neural_network,ml,Savings & Investments,Health & Wellness,27
+moneydata,neural_network,ml,Savings & Investments,Housing & Bills,1
+moneydata,neural_network,ml,Savings & Investments,Shopping & Supplies,122
+moneydata,neural_network,ml,Shopping & Supplies,Entertainment,631
+moneydata,neural_network,ml,Shopping & Supplies,Food & Dining,61
+moneydata,neural_network,ml,Shopping & Supplies,Health & Wellness,14
+moneydata,neural_network,ml,Shopping & Supplies,Housing & Bills,285
+moneydata,neural_network,ml,Shopping & Supplies,Miscellaneous,1
+moneydata,neural_network,ml,Shopping & Supplies,Savings & Investments,1
+moneydata,neural_network,ml,Shopping & Supplies,Shopping & Supplies,418
+moneydata,neural_network,ml,Shopping & Supplies,Transportation,98
+moneydata,neural_network,ml,Shopping & Supplies,Travel & Lodging,44
+moneydata,neural_network,ml,Travel & Lodging,Education,3
+moneydata,neural_network,ml,Travel & Lodging,Entertainment,13
+moneydata,neural_network,ml,Travel & Lodging,Food & Dining,64
+moneydata,neural_network,ml,Travel & Lodging,Gifts & Donations,1
+moneydata,neural_network,ml,Travel & Lodging,Health & Wellness,11
+moneydata,neural_network,ml,Travel & Lodging,Housing & Bills,24
+moneydata,neural_network,ml,Travel & Lodging,Miscellaneous,8
+moneydata,neural_network,ml,Travel & Lodging,Shopping & Supplies,40
+moneydata,neural_network,ml,Travel & Lodging,Transfer,2
+moneydata,neural_network,ml,Travel & Lodging,Transportation,68
+moneydata,neural_network,ml,Travel & Lodging,Travel & Lodging,76
+moneydata_novel_description_vs_v3,neural_network,ml,Entertainment,Education,2
+moneydata_novel_description_vs_v3,neural_network,ml,Entertainment,Entertainment,98
+moneydata_novel_description_vs_v3,neural_network,ml,Entertainment,Food & Dining,20
+moneydata_novel_description_vs_v3,neural_network,ml,Entertainment,Health & Wellness,30
+moneydata_novel_description_vs_v3,neural_network,ml,Entertainment,Housing & Bills,5
+moneydata_novel_description_vs_v3,neural_network,ml,Entertainment,Shopping & Supplies,10
+moneydata_novel_description_vs_v3,neural_network,ml,Food & Dining,Education,11
+moneydata_novel_description_vs_v3,neural_network,ml,Food & Dining,Entertainment,35
+moneydata_novel_description_vs_v3,neural_network,ml,Food & Dining,Food & Dining,685
+moneydata_novel_description_vs_v3,neural_network,ml,Food & Dining,Health & Wellness,19
+moneydata_novel_description_vs_v3,neural_network,ml,Food & Dining,Housing & Bills,43
+moneydata_novel_description_vs_v3,neural_network,ml,Food & Dining,Income,1
+moneydata_novel_description_vs_v3,neural_network,ml,Food & Dining,Miscellaneous,1
+moneydata_novel_description_vs_v3,neural_network,ml,Food & Dining,Savings & Investments,11
+moneydata_novel_description_vs_v3,neural_network,ml,Food & Dining,Shopping & Supplies,90
+moneydata_novel_description_vs_v3,neural_network,ml,Food & Dining,Transportation,12
+moneydata_novel_description_vs_v3,neural_network,ml,Food & Dining,Travel & Lodging,5
+moneydata_novel_description_vs_v3,neural_network,ml,Health & Wellness,Entertainment,2
+moneydata_novel_description_vs_v3,neural_network,ml,Health & Wellness,Food & Dining,5
+moneydata_novel_description_vs_v3,neural_network,ml,Health & Wellness,Health & Wellness,17
+moneydata_novel_description_vs_v3,neural_network,ml,Health & Wellness,Shopping & Supplies,3
+moneydata_novel_description_vs_v3,neural_network,ml,Housing & Bills,Entertainment,31
+moneydata_novel_description_vs_v3,neural_network,ml,Housing & Bills,Food & Dining,15
+moneydata_novel_description_vs_v3,neural_network,ml,Housing & Bills,Health & Wellness,49
+moneydata_novel_description_vs_v3,neural_network,ml,Housing & Bills,Housing & Bills,178
+moneydata_novel_description_vs_v3,neural_network,ml,Housing & Bills,Miscellaneous,129
+moneydata_novel_description_vs_v3,neural_network,ml,Housing & Bills,Shopping & Supplies,25
+moneydata_novel_description_vs_v3,neural_network,ml,Housing & Bills,Transportation,1
+moneydata_novel_description_vs_v3,neural_network,ml,Housing & Bills,Travel & Lodging,104
+moneydata_novel_description_vs_v3,neural_network,ml,Income,Education,6
+moneydata_novel_description_vs_v3,neural_network,ml,Income,Entertainment,7
+moneydata_novel_description_vs_v3,neural_network,ml,Income,Food & Dining,32
+moneydata_novel_description_vs_v3,neural_network,ml,Income,Health & Wellness,25
+moneydata_novel_description_vs_v3,neural_network,ml,Income,Housing & Bills,27
+moneydata_novel_description_vs_v3,neural_network,ml,Income,Income,51
+moneydata_novel_description_vs_v3,neural_network,ml,Income,Miscellaneous,2
+moneydata_novel_description_vs_v3,neural_network,ml,Income,Shopping & Supplies,166
+moneydata_novel_description_vs_v3,neural_network,ml,Income,Transfer,3
+moneydata_novel_description_vs_v3,neural_network,ml,Income,Transportation,6
+moneydata_novel_description_vs_v3,neural_network,ml,Income,Travel & Lodging,42
+moneydata_novel_description_vs_v3,neural_network,ml,Savings & Investments,Food & Dining,1
+moneydata_novel_description_vs_v3,neural_network,ml,Savings & Investments,Health & Wellness,27
+moneydata_novel_description_vs_v3,neural_network,ml,Savings & Investments,Housing & Bills,1
+moneydata_novel_description_vs_v3,neural_network,ml,Savings & Investments,Shopping & Supplies,122
+moneydata_novel_description_vs_v3,neural_network,ml,Shopping & Supplies,Entertainment,629
+moneydata_novel_description_vs_v3,neural_network,ml,Shopping & Supplies,Food & Dining,58
+moneydata_novel_description_vs_v3,neural_network,ml,Shopping & Supplies,Health & Wellness,14
+moneydata_novel_description_vs_v3,neural_network,ml,Shopping & Supplies,Housing & Bills,285
+moneydata_novel_description_vs_v3,neural_network,ml,Shopping & Supplies,Miscellaneous,1
+moneydata_novel_description_vs_v3,neural_network,ml,Shopping & Supplies,Savings & Investments,1
+moneydata_novel_description_vs_v3,neural_network,ml,Shopping & Supplies,Shopping & Supplies,414
+moneydata_novel_description_vs_v3,neural_network,ml,Shopping & Supplies,Transportation,98
+moneydata_novel_description_vs_v3,neural_network,ml,Shopping & Supplies,Travel & Lodging,44
+moneydata_novel_description_vs_v3,neural_network,ml,Travel & Lodging,Education,3
+moneydata_novel_description_vs_v3,neural_network,ml,Travel & Lodging,Entertainment,13
+moneydata_novel_description_vs_v3,neural_network,ml,Travel & Lodging,Food & Dining,64
+moneydata_novel_description_vs_v3,neural_network,ml,Travel & Lodging,Gifts & Donations,1
+moneydata_novel_description_vs_v3,neural_network,ml,Travel & Lodging,Health & Wellness,11
+moneydata_novel_description_vs_v3,neural_network,ml,Travel & Lodging,Housing & Bills,24
+moneydata_novel_description_vs_v3,neural_network,ml,Travel & Lodging,Miscellaneous,8
+moneydata_novel_description_vs_v3,neural_network,ml,Travel & Lodging,Shopping & Supplies,40
+moneydata_novel_description_vs_v3,neural_network,ml,Travel & Lodging,Transfer,2
+moneydata_novel_description_vs_v3,neural_network,ml,Travel & Lodging,Transportation,68
+moneydata_novel_description_vs_v3,neural_network,ml,Travel & Lodging,Travel & Lodging,65
+moneydata_novel_family_vs_v3,neural_network,ml,Entertainment,Education,2
+moneydata_novel_family_vs_v3,neural_network,ml,Entertainment,Entertainment,97
+moneydata_novel_family_vs_v3,neural_network,ml,Entertainment,Food & Dining,16
+moneydata_novel_family_vs_v3,neural_network,ml,Entertainment,Health & Wellness,30
+moneydata_novel_family_vs_v3,neural_network,ml,Entertainment,Housing & Bills,5
+moneydata_novel_family_vs_v3,neural_network,ml,Entertainment,Shopping & Supplies,10
+moneydata_novel_family_vs_v3,neural_network,ml,Food & Dining,Education,11
+moneydata_novel_family_vs_v3,neural_network,ml,Food & Dining,Entertainment,35
+moneydata_novel_family_vs_v3,neural_network,ml,Food & Dining,Food & Dining,622
+moneydata_novel_family_vs_v3,neural_network,ml,Food & Dining,Health & Wellness,19
+moneydata_novel_family_vs_v3,neural_network,ml,Food & Dining,Housing & Bills,43
+moneydata_novel_family_vs_v3,neural_network,ml,Food & Dining,Income,1
+moneydata_novel_family_vs_v3,neural_network,ml,Food & Dining,Miscellaneous,1
+moneydata_novel_family_vs_v3,neural_network,ml,Food & Dining,Savings & Investments,11
+moneydata_novel_family_vs_v3,neural_network,ml,Food & Dining,Shopping & Supplies,90
+moneydata_novel_family_vs_v3,neural_network,ml,Food & Dining,Transportation,12
+moneydata_novel_family_vs_v3,neural_network,ml,Food & Dining,Travel & Lodging,5
+moneydata_novel_family_vs_v3,neural_network,ml,Health & Wellness,Entertainment,2
+moneydata_novel_family_vs_v3,neural_network,ml,Health & Wellness,Food & Dining,5
+moneydata_novel_family_vs_v3,neural_network,ml,Health & Wellness,Health & Wellness,17
+moneydata_novel_family_vs_v3,neural_network,ml,Health & Wellness,Shopping & Supplies,3
+moneydata_novel_family_vs_v3,neural_network,ml,Housing & Bills,Entertainment,31
+moneydata_novel_family_vs_v3,neural_network,ml,Housing & Bills,Food & Dining,15
+moneydata_novel_family_vs_v3,neural_network,ml,Housing & Bills,Health & Wellness,49
+moneydata_novel_family_vs_v3,neural_network,ml,Housing & Bills,Housing & Bills,178
+moneydata_novel_family_vs_v3,neural_network,ml,Housing & Bills,Miscellaneous,129
+moneydata_novel_family_vs_v3,neural_network,ml,Housing & Bills,Shopping & Supplies,25
+moneydata_novel_family_vs_v3,neural_network,ml,Housing & Bills,Transportation,1
+moneydata_novel_family_vs_v3,neural_network,ml,Housing & Bills,Travel & Lodging,104
+moneydata_novel_family_vs_v3,neural_network,ml,Income,Education,5
+moneydata_novel_family_vs_v3,neural_network,ml,Income,Entertainment,5
+moneydata_novel_family_vs_v3,neural_network,ml,Income,Food & Dining,31
+moneydata_novel_family_vs_v3,neural_network,ml,Income,Health & Wellness,25
+moneydata_novel_family_vs_v3,neural_network,ml,Income,Housing & Bills,27
+moneydata_novel_family_vs_v3,neural_network,ml,Income,Income,51
+moneydata_novel_family_vs_v3,neural_network,ml,Income,Miscellaneous,2
+moneydata_novel_family_vs_v3,neural_network,ml,Income,Shopping & Supplies,160
+moneydata_novel_family_vs_v3,neural_network,ml,Income,Transfer,3
+moneydata_novel_family_vs_v3,neural_network,ml,Income,Transportation,6
+moneydata_novel_family_vs_v3,neural_network,ml,Income,Travel & Lodging,41
+moneydata_novel_family_vs_v3,neural_network,ml,Savings & Investments,Food & Dining,1
+moneydata_novel_family_vs_v3,neural_network,ml,Savings & Investments,Health & Wellness,27
+moneydata_novel_family_vs_v3,neural_network,ml,Savings & Investments,Housing & Bills,1
+moneydata_novel_family_vs_v3,neural_network,ml,Savings & Investments,Shopping & Supplies,122
+moneydata_novel_family_vs_v3,neural_network,ml,Shopping & Supplies,Entertainment,59
+moneydata_novel_family_vs_v3,neural_network,ml,Shopping & Supplies,Food & Dining,58
+moneydata_novel_family_vs_v3,neural_network,ml,Shopping & Supplies,Health & Wellness,13
+moneydata_novel_family_vs_v3,neural_network,ml,Shopping & Supplies,Housing & Bills,285
+moneydata_novel_family_vs_v3,neural_network,ml,Shopping & Supplies,Miscellaneous,1
+moneydata_novel_family_vs_v3,neural_network,ml,Shopping & Supplies,Savings & Investments,1
+moneydata_novel_family_vs_v3,neural_network,ml,Shopping & Supplies,Shopping & Supplies,134
+moneydata_novel_family_vs_v3,neural_network,ml,Shopping & Supplies,Transportation,98
+moneydata_novel_family_vs_v3,neural_network,ml,Shopping & Supplies,Travel & Lodging,44
+moneydata_novel_family_vs_v3,neural_network,ml,Travel & Lodging,Education,3
+moneydata_novel_family_vs_v3,neural_network,ml,Travel & Lodging,Entertainment,13
+moneydata_novel_family_vs_v3,neural_network,ml,Travel & Lodging,Food & Dining,63
+moneydata_novel_family_vs_v3,neural_network,ml,Travel & Lodging,Gifts & Donations,1
+moneydata_novel_family_vs_v3,neural_network,ml,Travel & Lodging,Health & Wellness,11
+moneydata_novel_family_vs_v3,neural_network,ml,Travel & Lodging,Housing & Bills,23
+moneydata_novel_family_vs_v3,neural_network,ml,Travel & Lodging,Miscellaneous,8
+moneydata_novel_family_vs_v3,neural_network,ml,Travel & Lodging,Shopping & Supplies,40
+moneydata_novel_family_vs_v3,neural_network,ml,Travel & Lodging,Transfer,2
+moneydata_novel_family_vs_v3,neural_network,ml,Travel & Lodging,Transportation,16
+moneydata_novel_family_vs_v3,neural_network,ml,Travel & Lodging,Travel & Lodging,57
+moneydata,random_forest,ml,Entertainment,Entertainment,102
+moneydata,random_forest,ml,Entertainment,Food & Dining,59
+moneydata,random_forest,ml,Entertainment,Health & Wellness,1
+moneydata,random_forest,ml,Entertainment,Housing & Bills,2
+moneydata,random_forest,ml,Entertainment,Shopping & Supplies,2
+moneydata,random_forest,ml,Food & Dining,Entertainment,28
+moneydata,random_forest,ml,Food & Dining,Food & Dining,832
+moneydata,random_forest,ml,Food & Dining,Health & Wellness,75
+moneydata,random_forest,ml,Food & Dining,Housing & Bills,5
+moneydata,random_forest,ml,Health & Wellness,Entertainment,1
+moneydata,random_forest,ml,Health & Wellness,Food & Dining,10
+moneydata,random_forest,ml,Health & Wellness,Health & Wellness,16
+moneydata,random_forest,ml,Housing & Bills,Entertainment,120
+moneydata,random_forest,ml,Housing & Bills,Food & Dining,109
+moneydata,random_forest,ml,Housing & Bills,Health & Wellness,74
+moneydata,random_forest,ml,Housing & Bills,Housing & Bills,146
+moneydata,random_forest,ml,Housing & Bills,Miscellaneous,83
+moneydata,random_forest,ml,Income,Entertainment,119
+moneydata,random_forest,ml,Income,Food & Dining,49
+moneydata,random_forest,ml,Income,Gifts & Donations,49
+moneydata,random_forest,ml,Income,Health & Wellness,42
+moneydata,random_forest,ml,Income,Housing & Bills,15
+moneydata,random_forest,ml,Income,Income,74
+moneydata,random_forest,ml,Income,Shopping & Supplies,18
+moneydata,random_forest,ml,Income,Transfer,1
+moneydata,random_forest,ml,Savings & Investments,Entertainment,28
+moneydata,random_forest,ml,Savings & Investments,Food & Dining,121
+moneydata,random_forest,ml,Savings & Investments,Housing & Bills,2
+moneydata,random_forest,ml,Shopping & Supplies,Entertainment,801
+moneydata,random_forest,ml,Shopping & Supplies,Food & Dining,186
+moneydata,random_forest,ml,Shopping & Supplies,Health & Wellness,20
+moneydata,random_forest,ml,Shopping & Supplies,Housing & Bills,92
+moneydata,random_forest,ml,Shopping & Supplies,Shopping & Supplies,454
+moneydata,random_forest,ml,Travel & Lodging,Entertainment,69
+moneydata,random_forest,ml,Travel & Lodging,Food & Dining,128
+moneydata,random_forest,ml,Travel & Lodging,Health & Wellness,10
+moneydata,random_forest,ml,Travel & Lodging,Housing & Bills,19
+moneydata,random_forest,ml,Travel & Lodging,Miscellaneous,7
+moneydata,random_forest,ml,Travel & Lodging,Transportation,55
+moneydata,random_forest,ml,Travel & Lodging,Travel & Lodging,22
+moneydata_novel_description_vs_v3,random_forest,ml,Entertainment,Entertainment,101
+moneydata_novel_description_vs_v3,random_forest,ml,Entertainment,Food & Dining,59
+moneydata_novel_description_vs_v3,random_forest,ml,Entertainment,Health & Wellness,1
+moneydata_novel_description_vs_v3,random_forest,ml,Entertainment,Housing & Bills,2
+moneydata_novel_description_vs_v3,random_forest,ml,Entertainment,Shopping & Supplies,2
+moneydata_novel_description_vs_v3,random_forest,ml,Food & Dining,Entertainment,28
+moneydata_novel_description_vs_v3,random_forest,ml,Food & Dining,Food & Dining,805
+moneydata_novel_description_vs_v3,random_forest,ml,Food & Dining,Health & Wellness,75
+moneydata_novel_description_vs_v3,random_forest,ml,Food & Dining,Housing & Bills,5
+moneydata_novel_description_vs_v3,random_forest,ml,Health & Wellness,Entertainment,1
+moneydata_novel_description_vs_v3,random_forest,ml,Health & Wellness,Food & Dining,10
+moneydata_novel_description_vs_v3,random_forest,ml,Health & Wellness,Health & Wellness,16
+moneydata_novel_description_vs_v3,random_forest,ml,Housing & Bills,Entertainment,120
+moneydata_novel_description_vs_v3,random_forest,ml,Housing & Bills,Food & Dining,109
+moneydata_novel_description_vs_v3,random_forest,ml,Housing & Bills,Health & Wellness,74
+moneydata_novel_description_vs_v3,random_forest,ml,Housing & Bills,Housing & Bills,146
+moneydata_novel_description_vs_v3,random_forest,ml,Housing & Bills,Miscellaneous,83
+moneydata_novel_description_vs_v3,random_forest,ml,Income,Entertainment,119
+moneydata_novel_description_vs_v3,random_forest,ml,Income,Food & Dining,49
+moneydata_novel_description_vs_v3,random_forest,ml,Income,Gifts & Donations,49
+moneydata_novel_description_vs_v3,random_forest,ml,Income,Health & Wellness,42
+moneydata_novel_description_vs_v3,random_forest,ml,Income,Housing & Bills,15
+moneydata_novel_description_vs_v3,random_forest,ml,Income,Income,74
+moneydata_novel_description_vs_v3,random_forest,ml,Income,Shopping & Supplies,18
+moneydata_novel_description_vs_v3,random_forest,ml,Income,Transfer,1
+moneydata_novel_description_vs_v3,random_forest,ml,Savings & Investments,Entertainment,28
+moneydata_novel_description_vs_v3,random_forest,ml,Savings & Investments,Food & Dining,121
+moneydata_novel_description_vs_v3,random_forest,ml,Savings & Investments,Housing & Bills,2
+moneydata_novel_description_vs_v3,random_forest,ml,Shopping & Supplies,Entertainment,799
+moneydata_novel_description_vs_v3,random_forest,ml,Shopping & Supplies,Food & Dining,181
+moneydata_novel_description_vs_v3,random_forest,ml,Shopping & Supplies,Health & Wellness,18
+moneydata_novel_description_vs_v3,random_forest,ml,Shopping & Supplies,Housing & Bills,92
+moneydata_novel_description_vs_v3,random_forest,ml,Shopping & Supplies,Shopping & Supplies,454
+moneydata_novel_description_vs_v3,random_forest,ml,Travel & Lodging,Entertainment,69
+moneydata_novel_description_vs_v3,random_forest,ml,Travel & Lodging,Food & Dining,125
+moneydata_novel_description_vs_v3,random_forest,ml,Travel & Lodging,Health & Wellness,10
+moneydata_novel_description_vs_v3,random_forest,ml,Travel & Lodging,Housing & Bills,19
+moneydata_novel_description_vs_v3,random_forest,ml,Travel & Lodging,Miscellaneous,7
+moneydata_novel_description_vs_v3,random_forest,ml,Travel & Lodging,Transportation,55
+moneydata_novel_description_vs_v3,random_forest,ml,Travel & Lodging,Travel & Lodging,14
+moneydata_novel_family_vs_v3,random_forest,ml,Entertainment,Entertainment,101
+moneydata_novel_family_vs_v3,random_forest,ml,Entertainment,Food & Dining,55
+moneydata_novel_family_vs_v3,random_forest,ml,Entertainment,Health & Wellness,1
+moneydata_novel_family_vs_v3,random_forest,ml,Entertainment,Housing & Bills,2
+moneydata_novel_family_vs_v3,random_forest,ml,Entertainment,Shopping & Supplies,1
+moneydata_novel_family_vs_v3,random_forest,ml,Food & Dining,Entertainment,28
+moneydata_novel_family_vs_v3,random_forest,ml,Food & Dining,Food & Dining,742
+moneydata_novel_family_vs_v3,random_forest,ml,Food & Dining,Health & Wellness,75
+moneydata_novel_family_vs_v3,random_forest,ml,Food & Dining,Housing & Bills,5
+moneydata_novel_family_vs_v3,random_forest,ml,Health & Wellness,Entertainment,1
+moneydata_novel_family_vs_v3,random_forest,ml,Health & Wellness,Food & Dining,10
+moneydata_novel_family_vs_v3,random_forest,ml,Health & Wellness,Health & Wellness,16
+moneydata_novel_family_vs_v3,random_forest,ml,Housing & Bills,Entertainment,120
+moneydata_novel_family_vs_v3,random_forest,ml,Housing & Bills,Food & Dining,109
+moneydata_novel_family_vs_v3,random_forest,ml,Housing & Bills,Health & Wellness,74
+moneydata_novel_family_vs_v3,random_forest,ml,Housing & Bills,Housing & Bills,146
+moneydata_novel_family_vs_v3,random_forest,ml,Housing & Bills,Miscellaneous,83
+moneydata_novel_family_vs_v3,random_forest,ml,Income,Entertainment,115
+moneydata_novel_family_vs_v3,random_forest,ml,Income,Food & Dining,48
+moneydata_novel_family_vs_v3,random_forest,ml,Income,Gifts & Donations,48
+moneydata_novel_family_vs_v3,random_forest,ml,Income,Health & Wellness,42
+moneydata_novel_family_vs_v3,random_forest,ml,Income,Housing & Bills,15
+moneydata_novel_family_vs_v3,random_forest,ml,Income,Income,74
+moneydata_novel_family_vs_v3,random_forest,ml,Income,Shopping & Supplies,13
+moneydata_novel_family_vs_v3,random_forest,ml,Income,Transfer,1
+moneydata_novel_family_vs_v3,random_forest,ml,Savings & Investments,Entertainment,28
+moneydata_novel_family_vs_v3,random_forest,ml,Savings & Investments,Food & Dining,121
+moneydata_novel_family_vs_v3,random_forest,ml,Savings & Investments,Housing & Bills,2
+moneydata_novel_family_vs_v3,random_forest,ml,Shopping & Supplies,Entertainment,376
+moneydata_novel_family_vs_v3,random_forest,ml,Shopping & Supplies,Food & Dining,180
+moneydata_novel_family_vs_v3,random_forest,ml,Shopping & Supplies,Health & Wellness,18
+moneydata_novel_family_vs_v3,random_forest,ml,Shopping & Supplies,Housing & Bills,91
+moneydata_novel_family_vs_v3,random_forest,ml,Shopping & Supplies,Shopping & Supplies,28
+moneydata_novel_family_vs_v3,random_forest,ml,Travel & Lodging,Entertainment,69
+moneydata_novel_family_vs_v3,random_forest,ml,Travel & Lodging,Food & Dining,121
+moneydata_novel_family_vs_v3,random_forest,ml,Travel & Lodging,Health & Wellness,10
+moneydata_novel_family_vs_v3,random_forest,ml,Travel & Lodging,Housing & Bills,17
+moneydata_novel_family_vs_v3,random_forest,ml,Travel & Lodging,Miscellaneous,7
+moneydata_novel_family_vs_v3,random_forest,ml,Travel & Lodging,Transportation,1
+moneydata_novel_family_vs_v3,random_forest,ml,Travel & Lodging,Travel & Lodging,12
+moneydata,sgd_logistic,ml,Entertainment,Entertainment,78
+moneydata,sgd_logistic,ml,Entertainment,Food & Dining,80
+moneydata,sgd_logistic,ml,Entertainment,Shopping & Supplies,1
+moneydata,sgd_logistic,ml,Entertainment,Transportation,7
+moneydata,sgd_logistic,ml,Food & Dining,Entertainment,4
+moneydata,sgd_logistic,ml,Food & Dining,Food & Dining,843
+moneydata,sgd_logistic,ml,Food & Dining,Health & Wellness,1
+moneydata,sgd_logistic,ml,Food & Dining,Housing & Bills,1
+moneydata,sgd_logistic,ml,Food & Dining,Miscellaneous,1
+moneydata,sgd_logistic,ml,Food & Dining,Shopping & Supplies,54
+moneydata,sgd_logistic,ml,Food & Dining,Transportation,17
+moneydata,sgd_logistic,ml,Food & Dining,Travel & Lodging,19
+moneydata,sgd_logistic,ml,Health & Wellness,Entertainment,16
+moneydata,sgd_logistic,ml,Health & Wellness,Food & Dining,9
+moneydata,sgd_logistic,ml,Health & Wellness,Housing & Bills,2
+moneydata,sgd_logistic,ml,Housing & Bills,Education,70
+moneydata,sgd_logistic,ml,Housing & Bills,Entertainment,28
+moneydata,sgd_logistic,ml,Housing & Bills,Food & Dining,77
+moneydata,sgd_logistic,ml,Housing & Bills,Gifts & Donations,1
+moneydata,sgd_logistic,ml,Housing & Bills,Health & Wellness,24
+moneydata,sgd_logistic,ml,Housing & Bills,Housing & Bills,195
+moneydata,sgd_logistic,ml,Housing & Bills,Miscellaneous,129
+moneydata,sgd_logistic,ml,Housing & Bills,Shopping & Supplies,7
+moneydata,sgd_logistic,ml,Housing & Bills,Transportation,1
+moneydata,sgd_logistic,ml,Income,Food & Dining,1
+moneydata,sgd_logistic,ml,Income,Housing & Bills,1
+moneydata,sgd_logistic,ml,Income,Income,356
+moneydata,sgd_logistic,ml,Income,Savings & Investments,1
+moneydata,sgd_logistic,ml,Income,Shopping & Supplies,8
+moneydata,sgd_logistic,ml,Savings & Investments,Education,1
+moneydata,sgd_logistic,ml,Savings & Investments,Entertainment,1
+moneydata,sgd_logistic,ml,Savings & Investments,Food & Dining,148
+moneydata,sgd_logistic,ml,Savings & Investments,Shopping & Supplies,1
+moneydata,sgd_logistic,ml,Shopping & Supplies,Entertainment,16
+moneydata,sgd_logistic,ml,Shopping & Supplies,Food & Dining,292
+moneydata,sgd_logistic,ml,Shopping & Supplies,Gifts & Donations,1
+moneydata,sgd_logistic,ml,Shopping & Supplies,Health & Wellness,6
+moneydata,sgd_logistic,ml,Shopping & Supplies,Housing & Bills,1
+moneydata,sgd_logistic,ml,Shopping & Supplies,Shopping & Supplies,1233
+moneydata,sgd_logistic,ml,Shopping & Supplies,Transportation,3
+moneydata,sgd_logistic,ml,Shopping & Supplies,Travel & Lodging,1
+moneydata,sgd_logistic,ml,Travel & Lodging,Education,1
+moneydata,sgd_logistic,ml,Travel & Lodging,Entertainment,34
+moneydata,sgd_logistic,ml,Travel & Lodging,Food & Dining,160
+moneydata,sgd_logistic,ml,Travel & Lodging,Health & Wellness,1
+moneydata,sgd_logistic,ml,Travel & Lodging,Miscellaneous,9
+moneydata,sgd_logistic,ml,Travel & Lodging,Shopping & Supplies,3
+moneydata,sgd_logistic,ml,Travel & Lodging,Transportation,54
+moneydata,sgd_logistic,ml,Travel & Lodging,Travel & Lodging,48
+moneydata_novel_description_vs_v3,sgd_logistic,ml,Entertainment,Entertainment,77
+moneydata_novel_description_vs_v3,sgd_logistic,ml,Entertainment,Food & Dining,80
+moneydata_novel_description_vs_v3,sgd_logistic,ml,Entertainment,Shopping & Supplies,1
+moneydata_novel_description_vs_v3,sgd_logistic,ml,Entertainment,Transportation,7
+moneydata_novel_description_vs_v3,sgd_logistic,ml,Food & Dining,Entertainment,4
+moneydata_novel_description_vs_v3,sgd_logistic,ml,Food & Dining,Food & Dining,817
+moneydata_novel_description_vs_v3,sgd_logistic,ml,Food & Dining,Health & Wellness,1
+moneydata_novel_description_vs_v3,sgd_logistic,ml,Food & Dining,Housing & Bills,1
+moneydata_novel_description_vs_v3,sgd_logistic,ml,Food & Dining,Miscellaneous,1
+moneydata_novel_description_vs_v3,sgd_logistic,ml,Food & Dining,Shopping & Supplies,54
+moneydata_novel_description_vs_v3,sgd_logistic,ml,Food & Dining,Transportation,16
+moneydata_novel_description_vs_v3,sgd_logistic,ml,Food & Dining,Travel & Lodging,19
+moneydata_novel_description_vs_v3,sgd_logistic,ml,Health & Wellness,Entertainment,16
+moneydata_novel_description_vs_v3,sgd_logistic,ml,Health & Wellness,Food & Dining,9
+moneydata_novel_description_vs_v3,sgd_logistic,ml,Health & Wellness,Housing & Bills,2
+moneydata_novel_description_vs_v3,sgd_logistic,ml,Housing & Bills,Education,70
+moneydata_novel_description_vs_v3,sgd_logistic,ml,Housing & Bills,Entertainment,28
+moneydata_novel_description_vs_v3,sgd_logistic,ml,Housing & Bills,Food & Dining,77
+moneydata_novel_description_vs_v3,sgd_logistic,ml,Housing & Bills,Gifts & Donations,1
+moneydata_novel_description_vs_v3,sgd_logistic,ml,Housing & Bills,Health & Wellness,24
+moneydata_novel_description_vs_v3,sgd_logistic,ml,Housing & Bills,Housing & Bills,195
+moneydata_novel_description_vs_v3,sgd_logistic,ml,Housing & Bills,Miscellaneous,129
+moneydata_novel_description_vs_v3,sgd_logistic,ml,Housing & Bills,Shopping & Supplies,7
+moneydata_novel_description_vs_v3,sgd_logistic,ml,Housing & Bills,Transportation,1
+moneydata_novel_description_vs_v3,sgd_logistic,ml,Income,Food & Dining,1
+moneydata_novel_description_vs_v3,sgd_logistic,ml,Income,Housing & Bills,1
+moneydata_novel_description_vs_v3,sgd_logistic,ml,Income,Income,356
+moneydata_novel_description_vs_v3,sgd_logistic,ml,Income,Savings & Investments,1
+moneydata_novel_description_vs_v3,sgd_logistic,ml,Income,Shopping & Supplies,8
+moneydata_novel_description_vs_v3,sgd_logistic,ml,Savings & Investments,Education,1
+moneydata_novel_description_vs_v3,sgd_logistic,ml,Savings & Investments,Entertainment,1
+moneydata_novel_description_vs_v3,sgd_logistic,ml,Savings & Investments,Food & Dining,148
+moneydata_novel_description_vs_v3,sgd_logistic,ml,Savings & Investments,Shopping & Supplies,1
+moneydata_novel_description_vs_v3,sgd_logistic,ml,Shopping & Supplies,Entertainment,12
+moneydata_novel_description_vs_v3,sgd_logistic,ml,Shopping & Supplies,Food & Dining,287
+moneydata_novel_description_vs_v3,sgd_logistic,ml,Shopping & Supplies,Gifts & Donations,1
+moneydata_novel_description_vs_v3,sgd_logistic,ml,Shopping & Supplies,Health & Wellness,6
+moneydata_novel_description_vs_v3,sgd_logistic,ml,Shopping & Supplies,Housing & Bills,1
+moneydata_novel_description_vs_v3,sgd_logistic,ml,Shopping & Supplies,Shopping & Supplies,1233
+moneydata_novel_description_vs_v3,sgd_logistic,ml,Shopping & Supplies,Transportation,3
+moneydata_novel_description_vs_v3,sgd_logistic,ml,Shopping & Supplies,Travel & Lodging,1
+moneydata_novel_description_vs_v3,sgd_logistic,ml,Travel & Lodging,Education,1
+moneydata_novel_description_vs_v3,sgd_logistic,ml,Travel & Lodging,Entertainment,34
+moneydata_novel_description_vs_v3,sgd_logistic,ml,Travel & Lodging,Food & Dining,160
+moneydata_novel_description_vs_v3,sgd_logistic,ml,Travel & Lodging,Health & Wellness,1
+moneydata_novel_description_vs_v3,sgd_logistic,ml,Travel & Lodging,Miscellaneous,9
+moneydata_novel_description_vs_v3,sgd_logistic,ml,Travel & Lodging,Shopping & Supplies,3
+moneydata_novel_description_vs_v3,sgd_logistic,ml,Travel & Lodging,Transportation,54
+moneydata_novel_description_vs_v3,sgd_logistic,ml,Travel & Lodging,Travel & Lodging,37
+moneydata_novel_family_vs_v3,sgd_logistic,ml,Entertainment,Entertainment,77
+moneydata_novel_family_vs_v3,sgd_logistic,ml,Entertainment,Food & Dining,76
+moneydata_novel_family_vs_v3,sgd_logistic,ml,Entertainment,Transportation,7
+moneydata_novel_family_vs_v3,sgd_logistic,ml,Food & Dining,Entertainment,4
+moneydata_novel_family_vs_v3,sgd_logistic,ml,Food & Dining,Food & Dining,754
+moneydata_novel_family_vs_v3,sgd_logistic,ml,Food & Dining,Health & Wellness,1
+moneydata_novel_family_vs_v3,sgd_logistic,ml,Food & Dining,Housing & Bills,1
+moneydata_novel_family_vs_v3,sgd_logistic,ml,Food & Dining,Miscellaneous,1
+moneydata_novel_family_vs_v3,sgd_logistic,ml,Food & Dining,Shopping & Supplies,54
+moneydata_novel_family_vs_v3,sgd_logistic,ml,Food & Dining,Transportation,16
+moneydata_novel_family_vs_v3,sgd_logistic,ml,Food & Dining,Travel & Lodging,19
+moneydata_novel_family_vs_v3,sgd_logistic,ml,Health & Wellness,Entertainment,16
+moneydata_novel_family_vs_v3,sgd_logistic,ml,Health & Wellness,Food & Dining,9
+moneydata_novel_family_vs_v3,sgd_logistic,ml,Health & Wellness,Housing & Bills,2
+moneydata_novel_family_vs_v3,sgd_logistic,ml,Housing & Bills,Education,70
+moneydata_novel_family_vs_v3,sgd_logistic,ml,Housing & Bills,Entertainment,28
+moneydata_novel_family_vs_v3,sgd_logistic,ml,Housing & Bills,Food & Dining,77
+moneydata_novel_family_vs_v3,sgd_logistic,ml,Housing & Bills,Gifts & Donations,1
+moneydata_novel_family_vs_v3,sgd_logistic,ml,Housing & Bills,Health & Wellness,24
+moneydata_novel_family_vs_v3,sgd_logistic,ml,Housing & Bills,Housing & Bills,195
+moneydata_novel_family_vs_v3,sgd_logistic,ml,Housing & Bills,Miscellaneous,129
+moneydata_novel_family_vs_v3,sgd_logistic,ml,Housing & Bills,Shopping & Supplies,7
+moneydata_novel_family_vs_v3,sgd_logistic,ml,Housing & Bills,Transportation,1
+moneydata_novel_family_vs_v3,sgd_logistic,ml,Income,Housing & Bills,1
+moneydata_novel_family_vs_v3,sgd_logistic,ml,Income,Income,353
+moneydata_novel_family_vs_v3,sgd_logistic,ml,Income,Savings & Investments,1
+moneydata_novel_family_vs_v3,sgd_logistic,ml,Income,Shopping & Supplies,1
+moneydata_novel_family_vs_v3,sgd_logistic,ml,Savings & Investments,Education,1
+moneydata_novel_family_vs_v3,sgd_logistic,ml,Savings & Investments,Entertainment,1
+moneydata_novel_family_vs_v3,sgd_logistic,ml,Savings & Investments,Food & Dining,148
+moneydata_novel_family_vs_v3,sgd_logistic,ml,Savings & Investments,Shopping & Supplies,1
+moneydata_novel_family_vs_v3,sgd_logistic,ml,Shopping & Supplies,Entertainment,7
+moneydata_novel_family_vs_v3,sgd_logistic,ml,Shopping & Supplies,Food & Dining,287
+moneydata_novel_family_vs_v3,sgd_logistic,ml,Shopping & Supplies,Gifts & Donations,1
+moneydata_novel_family_vs_v3,sgd_logistic,ml,Shopping & Supplies,Health & Wellness,6
+moneydata_novel_family_vs_v3,sgd_logistic,ml,Shopping & Supplies,Housing & Bills,1
+moneydata_novel_family_vs_v3,sgd_logistic,ml,Shopping & Supplies,Shopping & Supplies,387
+moneydata_novel_family_vs_v3,sgd_logistic,ml,Shopping & Supplies,Transportation,3
+moneydata_novel_family_vs_v3,sgd_logistic,ml,Shopping & Supplies,Travel & Lodging,1
+moneydata_novel_family_vs_v3,sgd_logistic,ml,Travel & Lodging,Education,1
+moneydata_novel_family_vs_v3,sgd_logistic,ml,Travel & Lodging,Entertainment,34
+moneydata_novel_family_vs_v3,sgd_logistic,ml,Travel & Lodging,Food & Dining,159
+moneydata_novel_family_vs_v3,sgd_logistic,ml,Travel & Lodging,Health & Wellness,1
+moneydata_novel_family_vs_v3,sgd_logistic,ml,Travel & Lodging,Miscellaneous,9
+moneydata_novel_family_vs_v3,sgd_logistic,ml,Travel & Lodging,Shopping & Supplies,3
+moneydata_novel_family_vs_v3,sgd_logistic,ml,Travel & Lodging,Transportation,2
+moneydata_novel_family_vs_v3,sgd_logistic,ml,Travel & Lodging,Travel & Lodging,28
+moneydata,tfidf_knn,ml,Entertainment,Education,1
+moneydata,tfidf_knn,ml,Entertainment,Entertainment,71
+moneydata,tfidf_knn,ml,Entertainment,Food & Dining,65
+moneydata,tfidf_knn,ml,Entertainment,Housing & Bills,7
+moneydata,tfidf_knn,ml,Entertainment,Shopping & Supplies,13
+moneydata,tfidf_knn,ml,Entertainment,Transfer,1
+moneydata,tfidf_knn,ml,Entertainment,Transportation,8
+moneydata,tfidf_knn,ml,Food & Dining,Education,4
+moneydata,tfidf_knn,ml,Food & Dining,Entertainment,3
+moneydata,tfidf_knn,ml,Food & Dining,Food & Dining,293
+moneydata,tfidf_knn,ml,Food & Dining,Health & Wellness,253
+moneydata,tfidf_knn,ml,Food & Dining,Housing & Bills,2
+moneydata,tfidf_knn,ml,Food & Dining,Miscellaneous,54
+moneydata,tfidf_knn,ml,Food & Dining,Shopping & Supplies,256
+moneydata,tfidf_knn,ml,Food & Dining,Transfer,1
+moneydata,tfidf_knn,ml,Food & Dining,Transportation,59
+moneydata,tfidf_knn,ml,Food & Dining,Travel & Lodging,15
+moneydata,tfidf_knn,ml,Health & Wellness,Entertainment,3
+moneydata,tfidf_knn,ml,Health & Wellness,Food & Dining,2
+moneydata,tfidf_knn,ml,Health & Wellness,Health & Wellness,19
+moneydata,tfidf_knn,ml,Health & Wellness,Housing & Bills,2
+moneydata,tfidf_knn,ml,Health & Wellness,Travel & Lodging,1
+moneydata,tfidf_knn,ml,Housing & Bills,Education,91
+moneydata,tfidf_knn,ml,Housing & Bills,Entertainment,26
+moneydata,tfidf_knn,ml,Housing & Bills,Food & Dining,31
+moneydata,tfidf_knn,ml,Housing & Bills,Gifts & Donations,50
+moneydata,tfidf_knn,ml,Housing & Bills,Health & Wellness,55
+moneydata,tfidf_knn,ml,Housing & Bills,Housing & Bills,144
+moneydata,tfidf_knn,ml,Housing & Bills,Miscellaneous,80
+moneydata,tfidf_knn,ml,Housing & Bills,Shopping & Supplies,2
+moneydata,tfidf_knn,ml,Housing & Bills,Transportation,53
+moneydata,tfidf_knn,ml,Income,Education,45
+moneydata,tfidf_knn,ml,Income,Entertainment,10
+moneydata,tfidf_knn,ml,Income,Food & Dining,132
+moneydata,tfidf_knn,ml,Income,Gifts & Donations,35
+moneydata,tfidf_knn,ml,Income,Health & Wellness,21
+moneydata,tfidf_knn,ml,Income,Housing & Bills,17
+moneydata,tfidf_knn,ml,Income,Income,64
+moneydata,tfidf_knn,ml,Income,Miscellaneous,2
+moneydata,tfidf_knn,ml,Income,Shopping & Supplies,8
+moneydata,tfidf_knn,ml,Income,Transportation,29
+moneydata,tfidf_knn,ml,Income,Travel & Lodging,4
+moneydata,tfidf_knn,ml,Savings & Investments,Education,122
+moneydata,tfidf_knn,ml,Savings & Investments,Food & Dining,27
+moneydata,tfidf_knn,ml,Savings & Investments,Health & Wellness,1
+moneydata,tfidf_knn,ml,Savings & Investments,Shopping & Supplies,1
+moneydata,tfidf_knn,ml,Shopping & Supplies,Education,22
+moneydata,tfidf_knn,ml,Shopping & Supplies,Entertainment,11
+moneydata,tfidf_knn,ml,Shopping & Supplies,Food & Dining,424
+moneydata,tfidf_knn,ml,Shopping & Supplies,Gifts & Donations,1
+moneydata,tfidf_knn,ml,Shopping & Supplies,Health & Wellness,23
+moneydata,tfidf_knn,ml,Shopping & Supplies,Housing & Bills,6
+moneydata,tfidf_knn,ml,Shopping & Supplies,Miscellaneous,22
+moneydata,tfidf_knn,ml,Shopping & Supplies,Shopping & Supplies,944
+moneydata,tfidf_knn,ml,Shopping & Supplies,Transfer,2
+moneydata,tfidf_knn,ml,Shopping & Supplies,Transportation,95
+moneydata,tfidf_knn,ml,Shopping & Supplies,Travel & Lodging,3
+moneydata,tfidf_knn,ml,Travel & Lodging,Education,3
+moneydata,tfidf_knn,ml,Travel & Lodging,Entertainment,27
+moneydata,tfidf_knn,ml,Travel & Lodging,Food & Dining,94
+moneydata,tfidf_knn,ml,Travel & Lodging,Gifts & Donations,2
+moneydata,tfidf_knn,ml,Travel & Lodging,Health & Wellness,5
+moneydata,tfidf_knn,ml,Travel & Lodging,Housing & Bills,2
+moneydata,tfidf_knn,ml,Travel & Lodging,Miscellaneous,11
+moneydata,tfidf_knn,ml,Travel & Lodging,Shopping & Supplies,31
+moneydata,tfidf_knn,ml,Travel & Lodging,Transfer,4
+moneydata,tfidf_knn,ml,Travel & Lodging,Transportation,77
+moneydata,tfidf_knn,ml,Travel & Lodging,Travel & Lodging,54
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Entertainment,Education,1
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Entertainment,Entertainment,70
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Entertainment,Food & Dining,65
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Entertainment,Housing & Bills,7
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Entertainment,Shopping & Supplies,13
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Entertainment,Transfer,1
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Entertainment,Transportation,8
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Food & Dining,Education,4
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Food & Dining,Entertainment,3
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Food & Dining,Food & Dining,266
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Food & Dining,Health & Wellness,253
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Food & Dining,Housing & Bills,2
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Food & Dining,Miscellaneous,54
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Food & Dining,Shopping & Supplies,256
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Food & Dining,Transfer,1
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Food & Dining,Transportation,59
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Food & Dining,Travel & Lodging,15
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Health & Wellness,Entertainment,3
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Health & Wellness,Food & Dining,2
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Health & Wellness,Health & Wellness,19
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Health & Wellness,Housing & Bills,2
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Health & Wellness,Travel & Lodging,1
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Housing & Bills,Education,91
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Housing & Bills,Entertainment,26
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Housing & Bills,Food & Dining,31
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Housing & Bills,Gifts & Donations,50
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Housing & Bills,Health & Wellness,55
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Housing & Bills,Housing & Bills,144
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Housing & Bills,Miscellaneous,80
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Housing & Bills,Shopping & Supplies,2
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Housing & Bills,Transportation,53
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Income,Education,45
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Income,Entertainment,10
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Income,Food & Dining,132
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Income,Gifts & Donations,35
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Income,Health & Wellness,21
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Income,Housing & Bills,17
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Income,Income,64
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Income,Miscellaneous,2
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Income,Shopping & Supplies,8
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Income,Transportation,29
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Income,Travel & Lodging,4
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Savings & Investments,Education,122
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Savings & Investments,Food & Dining,27
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Savings & Investments,Health & Wellness,1
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Savings & Investments,Shopping & Supplies,1
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Shopping & Supplies,Education,22
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Shopping & Supplies,Entertainment,9
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Shopping & Supplies,Food & Dining,422
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Shopping & Supplies,Gifts & Donations,1
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Shopping & Supplies,Health & Wellness,22
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Shopping & Supplies,Housing & Bills,6
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Shopping & Supplies,Miscellaneous,22
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Shopping & Supplies,Shopping & Supplies,940
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Shopping & Supplies,Transfer,2
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Shopping & Supplies,Transportation,95
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Shopping & Supplies,Travel & Lodging,3
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Travel & Lodging,Education,3
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Travel & Lodging,Entertainment,27
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Travel & Lodging,Food & Dining,94
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Travel & Lodging,Gifts & Donations,2
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Travel & Lodging,Health & Wellness,5
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Travel & Lodging,Housing & Bills,2
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Travel & Lodging,Miscellaneous,11
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Travel & Lodging,Shopping & Supplies,31
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Travel & Lodging,Transfer,4
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Travel & Lodging,Transportation,77
+moneydata_novel_description_vs_v3,tfidf_knn,ml,Travel & Lodging,Travel & Lodging,43
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Entertainment,Education,1
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Entertainment,Entertainment,70
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Entertainment,Food & Dining,61
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Entertainment,Housing & Bills,7
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Entertainment,Shopping & Supplies,12
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Entertainment,Transfer,1
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Entertainment,Transportation,8
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Food & Dining,Education,4
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Food & Dining,Entertainment,3
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Food & Dining,Food & Dining,203
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Food & Dining,Health & Wellness,253
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Food & Dining,Housing & Bills,2
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Food & Dining,Miscellaneous,54
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Food & Dining,Shopping & Supplies,256
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Food & Dining,Transfer,1
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Food & Dining,Transportation,59
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Food & Dining,Travel & Lodging,15
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Health & Wellness,Entertainment,3
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Health & Wellness,Food & Dining,2
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Health & Wellness,Health & Wellness,19
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Health & Wellness,Housing & Bills,2
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Health & Wellness,Travel & Lodging,1
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Housing & Bills,Education,91
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Housing & Bills,Entertainment,26
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Housing & Bills,Food & Dining,31
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Housing & Bills,Gifts & Donations,50
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Housing & Bills,Health & Wellness,55
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Housing & Bills,Housing & Bills,144
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Housing & Bills,Miscellaneous,80
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Housing & Bills,Shopping & Supplies,2
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Housing & Bills,Transportation,53
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Income,Education,43
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Income,Entertainment,10
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Income,Food & Dining,131
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Income,Gifts & Donations,35
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Income,Health & Wellness,21
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Income,Housing & Bills,17
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Income,Income,59
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Income,Miscellaneous,2
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Income,Shopping & Supplies,5
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Income,Transportation,29
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Income,Travel & Lodging,4
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Savings & Investments,Education,122
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Savings & Investments,Food & Dining,27
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Savings & Investments,Health & Wellness,1
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Savings & Investments,Shopping & Supplies,1
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Shopping & Supplies,Education,22
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Shopping & Supplies,Entertainment,4
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Shopping & Supplies,Food & Dining,422
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Shopping & Supplies,Gifts & Donations,1
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Shopping & Supplies,Health & Wellness,22
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Shopping & Supplies,Housing & Bills,6
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Shopping & Supplies,Miscellaneous,22
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Shopping & Supplies,Shopping & Supplies,94
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Shopping & Supplies,Transfer,2
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Shopping & Supplies,Transportation,95
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Shopping & Supplies,Travel & Lodging,3
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Travel & Lodging,Education,3
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Travel & Lodging,Entertainment,27
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Travel & Lodging,Food & Dining,93
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Travel & Lodging,Gifts & Donations,2
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Travel & Lodging,Health & Wellness,5
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Travel & Lodging,Housing & Bills,2
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Travel & Lodging,Miscellaneous,11
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Travel & Lodging,Shopping & Supplies,31
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Travel & Lodging,Transfer,4
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Travel & Lodging,Transportation,25
+moneydata_novel_family_vs_v3,tfidf_knn,ml,Travel & Lodging,Travel & Lodging,34

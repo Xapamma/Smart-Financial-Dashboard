@@ -1,0 +1,90 @@
+{
+  "evaluation": "description_grouped",
+  "fold": 4,
+  "method": "neural_network",
+  "personal_train_rows": 804,
+  "personal_test_rows": 194,
+  "source_train_rows": {
+    "current": 63965,
+    "mitul": 29999
+  },
+  "combined_train_rows": 94768,
+  "inner_personal_train_rows": 612,
+  "inner_personal_validation_rows": 192,
+  "inner_split_kind": "merchant_family",
+  "inner_source_rows": {
+    "current": 63456,
+    "mitul": 29554
+  },
+  "selected_candidate": 2,
+  "selected_parameters": {
+    "hidden_layer_sizes": [
+      64
+    ],
+    "alpha": 0.01
+  },
+  "candidates": [
+    {
+      "candidate": 0,
+      "parameters": {
+        "hidden_layer_sizes": [
+          64
+        ],
+        "alpha": 0.001
+      },
+      "accuracy": 0.234375,
+      "macro_f1": 0.24402255639097742,
+      "test_rows": 192,
+      "observed_classes": 10,
+      "warnings": [],
+      "seconds": 16.910382509231567
+    },
+    {
+      "candidate": 1,
+      "parameters": {
+        "hidden_layer_sizes": [
+          128
+        ],
+        "alpha": 0.001
+      },
+      "accuracy": 0.203125,
+      "macro_f1": 0.28777661934243776,
+      "test_rows": 192,
+      "observed_classes": 10,
+      "warnings": [],
+      "seconds": 18.096660375595093
+    },
+    {
+      "candidate": 2,
+      "parameters": {
+        "hidden_layer_sizes": [
+          64
+        ],
+        "alpha": 0.01
+      },
+      "accuracy": 0.1875,
+      "macro_f1": 0.3273809523809524,
+      "test_rows": 192,
+      "observed_classes": 10,
+      "warnings": [],
+      "seconds": 14.069107055664062
+    }
+  ],
+  "warnings": [],
+  "ml": {
+    "accuracy": 0.634020618556701,
+    "macro_f1": 0.4920418220152968,
+    "test_rows": 194,
+    "observed_classes": 13
+  },
+  "hybrid": {
+    "accuracy": 0.6494845360824743,
+    "macro_f1": 0.4964307809938073,
+    "test_rows": 194,
+    "observed_classes": 13
+  },
+  "history_hits": 54,
+  "history_overrides": 3,
+  "seconds": 69.60529685020447,
+  "private_prediction_file": "predictions_description_grouped_4_neural_network.pkl"
+}

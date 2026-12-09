@@ -1,0 +1,17 @@
+# Local Python environment and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Private benchmark inputs and generated models
+/inputs/
+/restored_previous/
+/full_comparison/private/
+/full_comparison/model/
+*.joblib
+*.pkl
+*.npy
+*.onnx
+.env
+.env.*

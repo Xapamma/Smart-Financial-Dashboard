@@ -1,0 +1,90 @@
+{
+  "evaluation": "description_grouped",
+  "fold": 5,
+  "method": "neural_network",
+  "personal_train_rows": 811,
+  "personal_test_rows": 187,
+  "source_train_rows": {
+    "current": 63927,
+    "mitul": 30000
+  },
+  "combined_train_rows": 94738,
+  "inner_personal_train_rows": 609,
+  "inner_personal_validation_rows": 202,
+  "inner_split_kind": "merchant_family",
+  "inner_source_rows": {
+    "current": 62909,
+    "mitul": 29624
+  },
+  "selected_candidate": 1,
+  "selected_parameters": {
+    "hidden_layer_sizes": [
+      128
+    ],
+    "alpha": 0.001
+  },
+  "candidates": [
+    {
+      "candidate": 0,
+      "parameters": {
+        "hidden_layer_sizes": [
+          64
+        ],
+        "alpha": 0.001
+      },
+      "accuracy": 0.20297029702970298,
+      "macro_f1": 0.2852355350742447,
+      "test_rows": 202,
+      "observed_classes": 10,
+      "warnings": [],
+      "seconds": 19.312781810760498
+    },
+    {
+      "candidate": 1,
+      "parameters": {
+        "hidden_layer_sizes": [
+          128
+        ],
+        "alpha": 0.001
+      },
+      "accuracy": 0.21782178217821782,
+      "macro_f1": 0.35272052665100795,
+      "test_rows": 202,
+      "observed_classes": 10,
+      "warnings": [],
+      "seconds": 26.49801468849182
+    },
+    {
+      "candidate": 2,
+      "parameters": {
+        "hidden_layer_sizes": [
+          64
+        ],
+        "alpha": 0.01
+      },
+      "accuracy": 0.22277227722772278,
+      "macro_f1": 0.3075143838791482,
+      "test_rows": 202,
+      "observed_classes": 10,
+      "warnings": [],
+      "seconds": 18.675824642181396
+    }
+  ],
+  "warnings": [],
+  "ml": {
+    "accuracy": 0.6577540106951871,
+    "macro_f1": 0.4203148550887586,
+    "test_rows": 187,
+    "observed_classes": 13
+  },
+  "hybrid": {
+    "accuracy": 0.6737967914438503,
+    "macro_f1": 0.450002305203166,
+    "test_rows": 187,
+    "observed_classes": 13
+  },
+  "history_hits": 53,
+  "history_overrides": 3,
+  "seconds": 95.60976886749268,
+  "private_prediction_file": "predictions_description_grouped_5_neural_network.pkl"
+}

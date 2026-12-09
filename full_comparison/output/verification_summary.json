@@ -1,0 +1,35 @@
+{
+  "status": "passed",
+  "verification_run_date": "2026-12-09",
+  "original_report_date": "2026-12-08",
+  "source_status": "reconstructed source and fresh run; original unsaved per-fold artifacts were not recovered",
+  "selected_fits": 60,
+  "inner_configuration_scores": 180,
+  "headline_cells": 20,
+  "headline_cells_reproduced": 20,
+  "all_headline_cells_reproduced": true,
+  "input_hash_matches_original": {
+    "personal": true,
+    "current_synthetic": true,
+    "mitul": true,
+    "moneydata_zip": true,
+    "frozen_v3": true
+  },
+  "estimator_warning_messages": 0,
+  "rare_class_split_warnings": [
+    "The least populated class in y has only 3 members, which is less than n_splits=5.",
+    "The least populated class in y has only 3 members, which is less than n_splits=5."
+  ],
+  "max_observed_tokens": 41,
+  "texts_truncated_at_128": 0,
+  "checks": [
+    "Complete method/job coverage and common row counts.",
+    "Each selected parameter maximizes its own train-only validation macro F1.",
+    "Accuracy and macro F1 reconcile with support and confusion counts.",
+    "External personal memory disabled.",
+    "Source/group/date isolation checks passed.",
+    "Frozen embeddings finite with unit norms.",
+    "Code/data/embedding fingerprints verified.",
+    "Five weighted-neighbor/source-isolation unit tests passed."
+  ]
+}

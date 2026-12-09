@@ -1,0 +1,174 @@
+{
+  "personal": {
+    "rows": 998,
+    "normalized_description_groups": 348,
+    "merchant_family_groups": 227,
+    "category_counts": {
+      "Food & Dining": 347,
+      "Savings & Investments": 131,
+      "Transportation": 97,
+      "Income": 83,
+      "Shopping & Supplies": 76,
+      "Entertainment": 63,
+      "Housing & Bills": 49,
+      "Miscellaneous": 39,
+      "Health & Wellness": 39,
+      "Travel & Lodging": 28,
+      "Transfer": 18,
+      "Education": 14,
+      "Gifts & Donations": 14
+    }
+  },
+  "current_synthetic": {
+    "raw_rows": 68000,
+    "mapped_rows": 64000
+  },
+  "mitul": {
+    "raw_rows": 4501043,
+    "exact_duplicate_rows": 2940825,
+    "exact_duplicate_fraction": 0.6533652311253192,
+    "missing_values": {
+      "transaction_description": 0,
+      "category": 0,
+      "country": 0,
+      "currency": 0
+    },
+    "country_counts": {
+      "AUSTRALIA": 901765,
+      "INDIA": 901544,
+      "UK": 899915,
+      "USA": 899163,
+      "CANADA": 898656
+    },
+    "category_counts": {
+      "Utilities & Services": 451842,
+      "Government & Legal": 451108,
+      "Financial Services": 450959,
+      "Income": 450545,
+      "Charity & Donations": 450133,
+      "Shopping & Retail": 449941,
+      "Healthcare & Medical": 449857,
+      "Entertainment & Recreation": 449495,
+      "Transportation": 449235,
+      "Food & Dining": 447928
+    },
+    "usa_exact_unique_rows": 311159,
+    "conflicting_normalized_description_groups_removed": 703,
+    "conflicting_rows_removed": 4288,
+    "additional_normalized_duplicates_removed": 102999,
+    "eligible_normalized_unique_usa_mapped_rows": 79906,
+    "training_sample_rows": 30000,
+    "training_sample_category_counts": {
+      "Charity & Donations": 5000,
+      "Entertainment & Recreation": 5000,
+      "Food & Dining": 5000,
+      "Healthcare & Medical": 5000,
+      "Shopping & Retail": 5000,
+      "Utilities & Services": 5000
+    },
+    "direction": "not provided; empty prefix; no amount supplied"
+  },
+  "moneydata": {
+    "raw_rows": 6567,
+    "mapped_included_rows": 4046,
+    "excluded_rows": 2521,
+    "included_fraction": 0.6161108573168874,
+    "invalid_direction_rows": 0,
+    "mapped_direction_conflict_rows": 29,
+    "raw_exact_duplicates": 0,
+    "mapped_normalized_description_groups": 698,
+    "mapped_merchant_family_groups": 498,
+    "category_counts": {
+      "Shopping & Supplies": 1553,
+      "Food & Dining": 940,
+      "Housing & Bills": 532,
+      "Income": 367,
+      "Travel & Lodging": 310,
+      "Entertainment": 166,
+      "Savings & Investments": 151,
+      "Health & Wellness": 27
+    },
+    "rows_matching_personal_normalized_description": 8,
+    "rows_matching_personal_merchant_family": 996,
+    "novel_description_rows_vs_v3": 3998,
+    "novel_family_rows_vs_v3": 3006,
+    "anonymization_and_country": "One external UK account history, not a representative sample of users."
+  },
+  "input_files": {
+    "personal": {
+      "name": "savanna_transactions.csv",
+      "bytes": 104555,
+      "sha256": "7d435a49e6fbfb40108b4d0b8fe25f355153ce213856e3fb670d19b4bb79dea3"
+    },
+    "current_synthetic": {
+      "name": "transactions-synthetic.csv",
+      "bytes": 3461960,
+      "sha256": "0424aed6e76f74a5b3b1ff61ccec43bc321622e6806da353b910b3b2c8108f6e"
+    },
+    "mitul": {
+      "name": "0000.parquet",
+      "bytes": 71029894,
+      "sha256": "d673785fb513e7f022db4be2774a664c22e89c6fc6155f436382aee44ef5bc19"
+    },
+    "moneydata_zip": {
+      "name": "Bank Transactions Dataset.zip",
+      "bytes": 459445,
+      "sha256": "b8642a264081aa8f3fddc62b8e5f803be35e05c5e7c8982b62f275b2534bbafd"
+    },
+    "frozen_v3": {
+      "name": "PRIVATE_bank_v3.joblib",
+      "bytes": 8429594,
+      "sha256": "036def5e27c579f488f66b4c3625c1d89973260a5538780d0559bd70af1d70e6"
+    }
+  },
+  "versions": {
+    "python": "3.12.16",
+    "sklearn": "1.8.0",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5",
+    "joblib": "1.5.3"
+  },
+  "design": {
+    "seed": 42,
+    "variants_external_weight_relative_to_personal": {
+      "personal_only": {},
+      "personal_current_synthetic": {
+        "current": 1.0
+      },
+      "personal_mitul": {
+        "mitul": 1.0
+      },
+      "personal_both_synthetic": {
+        "current": 0.5,
+        "mitul": 0.5
+      }
+    },
+    "mitul_cap_per_original_category": 5000,
+    "model_parameters": {
+      "alpha": 3e-05,
+      "average": true,
+      "class_weight": null,
+      "early_stopping": false,
+      "epsilon": 0.1,
+      "eta0": 0.01,
+      "fit_intercept": true,
+      "l1_ratio": 0.15,
+      "learning_rate": "optimal",
+      "loss": "log_loss",
+      "max_iter": 30,
+      "n_iter_no_change": 5,
+      "n_jobs": null,
+      "penalty": "l2",
+      "power_t": 0.5,
+      "random_state": 42,
+      "shuffle": true,
+      "tol": 0.001,
+      "validation_fraction": 0.1,
+      "verbose": 0,
+      "warm_start": false
+    },
+    "tuning": "None. V3 features and classifier fixed; no dataset weights selected using current results.",
+    "external_memory_policy": "Personal merchant memory disabled for every MoneyData evaluation.",
+    "moneydata_training_policy": "Never used for training, vocabulary fitting, weight selection, or memory."
+  }
+}

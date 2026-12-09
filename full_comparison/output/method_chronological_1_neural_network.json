@@ -1,0 +1,90 @@
+{
+  "evaluation": "chronological",
+  "fold": 1,
+  "method": "neural_network",
+  "personal_train_rows": 796,
+  "personal_test_rows": 202,
+  "source_train_rows": {
+    "current": 63769,
+    "mitul": 29996
+  },
+  "combined_train_rows": 94561,
+  "inner_personal_train_rows": 635,
+  "inner_personal_validation_rows": 161,
+  "inner_split_kind": "date",
+  "inner_source_rows": {
+    "current": 61990,
+    "mitul": 28815
+  },
+  "selected_candidate": 2,
+  "selected_parameters": {
+    "hidden_layer_sizes": [
+      64
+    ],
+    "alpha": 0.01
+  },
+  "candidates": [
+    {
+      "candidate": 0,
+      "parameters": {
+        "hidden_layer_sizes": [
+          64
+        ],
+        "alpha": 0.001
+      },
+      "accuracy": 0.7950310559006211,
+      "macro_f1": 0.7299544644668483,
+      "test_rows": 161,
+      "observed_classes": 12,
+      "warnings": [],
+      "seconds": 17.77044439315796
+    },
+    {
+      "candidate": 1,
+      "parameters": {
+        "hidden_layer_sizes": [
+          128
+        ],
+        "alpha": 0.001
+      },
+      "accuracy": 0.7950310559006211,
+      "macro_f1": 0.7260399967994737,
+      "test_rows": 161,
+      "observed_classes": 12,
+      "warnings": [],
+      "seconds": 20.354560613632202
+    },
+    {
+      "candidate": 2,
+      "parameters": {
+        "hidden_layer_sizes": [
+          64
+        ],
+        "alpha": 0.01
+      },
+      "accuracy": 0.8198757763975155,
+      "macro_f1": 0.750132215145225,
+      "test_rows": 161,
+      "observed_classes": 12,
+      "warnings": [],
+      "seconds": 14.222493648529053
+    }
+  ],
+  "warnings": [],
+  "ml": {
+    "accuracy": 0.7425742574257426,
+    "macro_f1": 0.746476385263703,
+    "test_rows": 202,
+    "observed_classes": 12
+  },
+  "hybrid": {
+    "accuracy": 0.7524752475247525,
+    "macro_f1": 0.750512940434636,
+    "test_rows": 202,
+    "observed_classes": 12
+  },
+  "history_hits": 57,
+  "history_overrides": 2,
+  "seconds": 68.80973291397095,
+  "private_prediction_file": "predictions_chronological_1_neural_network.pkl"
+}

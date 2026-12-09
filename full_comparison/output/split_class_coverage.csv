@@ -1,0 +1,157 @@
+evaluation,fold,category,personal_train,test,inner_personal_train,inner_validation
+description_grouped,1,Education,12,2,9,3
+description_grouped,1,Entertainment,51,12,41,10
+description_grouped,1,Food & Dining,278,69,222,56
+description_grouped,1,Gifts & Donations,14,0,12,2
+description_grouped,1,Health & Wellness,32,7,26,6
+description_grouped,1,Housing & Bills,43,6,36,7
+description_grouped,1,Income,74,9,68,6
+description_grouped,1,Miscellaneous,32,7,25,7
+description_grouped,1,Savings & Investments,55,76,48,7
+description_grouped,1,Shopping & Supplies,61,15,48,13
+description_grouped,1,Transfer,18,0,17,1
+description_grouped,1,Transportation,78,19,62,16
+description_grouped,1,Travel & Lodging,23,5,18,5
+description_grouped,2,Education,11,3,8,3
+description_grouped,2,Entertainment,50,13,41,9
+description_grouped,2,Food & Dining,278,69,223,55
+description_grouped,2,Gifts & Donations,3,11,3,0
+description_grouped,2,Health & Wellness,31,8,22,9
+description_grouped,2,Housing & Bills,42,7,42,0
+description_grouped,2,Income,73,10,68,5
+description_grouped,2,Miscellaneous,31,8,25,6
+description_grouped,2,Savings & Investments,119,12,36,83
+description_grouped,2,Shopping & Supplies,61,15,49,12
+description_grouped,2,Transfer,6,12,6,0
+description_grouped,2,Transportation,77,20,65,12
+description_grouped,2,Travel & Lodging,22,6,18,4
+description_grouped,3,Education,11,3,8,3
+description_grouped,3,Entertainment,51,12,42,9
+description_grouped,3,Food & Dining,278,69,223,55
+description_grouped,3,Gifts & Donations,14,0,14,0
+description_grouped,3,Health & Wellness,31,8,25,6
+description_grouped,3,Housing & Bills,37,12,37,0
+description_grouped,3,Income,74,9,69,5
+description_grouped,3,Miscellaneous,31,8,25,6
+description_grouped,3,Savings & Investments,97,34,14,83
+description_grouped,3,Shopping & Supplies,61,15,49,12
+description_grouped,3,Transfer,16,2,15,1
+description_grouped,3,Transportation,78,19,54,24
+description_grouped,3,Travel & Lodging,23,5,19,4
+description_grouped,4,Education,11,3,7,4
+description_grouped,4,Entertainment,50,13,41,9
+description_grouped,4,Food & Dining,277,70,222,55
+description_grouped,4,Gifts & Donations,13,1,13,0
+description_grouped,4,Health & Wellness,31,8,26,5
+description_grouped,4,Housing & Bills,37,12,37,0
+description_grouped,4,Income,54,29,48,6
+description_grouped,4,Miscellaneous,31,8,25,6
+description_grouped,4,Savings & Investments,124,7,48,76
+description_grouped,4,Shopping & Supplies,61,15,49,12
+description_grouped,4,Transfer,15,3,15,0
+description_grouped,4,Transportation,78,19,63,15
+description_grouped,4,Travel & Lodging,22,6,18,4
+description_grouped,5,Education,11,3,9,2
+description_grouped,5,Entertainment,50,13,41,9
+description_grouped,5,Food & Dining,277,70,222,55
+description_grouped,5,Gifts & Donations,12,2,12,0
+description_grouped,5,Health & Wellness,31,8,26,5
+description_grouped,5,Housing & Bills,37,12,37,0
+description_grouped,5,Income,57,26,51,6
+description_grouped,5,Miscellaneous,31,8,25,6
+description_grouped,5,Savings & Investments,129,2,46,83
+description_grouped,5,Shopping & Supplies,60,16,49,11
+description_grouped,5,Transfer,17,1,17,0
+description_grouped,5,Transportation,77,20,56,21
+description_grouped,5,Travel & Lodging,22,6,18,4
+merchant_grouped,1,Education,11,3,7,4
+merchant_grouped,1,Entertainment,50,13,42,8
+merchant_grouped,1,Food & Dining,278,69,223,55
+merchant_grouped,1,Gifts & Donations,14,0,14,0
+merchant_grouped,1,Health & Wellness,30,9,24,6
+merchant_grouped,1,Housing & Bills,36,13,36,0
+merchant_grouped,1,Income,57,26,51,6
+merchant_grouped,1,Miscellaneous,31,8,25,6
+merchant_grouped,1,Savings & Investments,119,12,36,83
+merchant_grouped,1,Shopping & Supplies,61,15,50,11
+merchant_grouped,1,Transfer,18,0,18,0
+merchant_grouped,1,Transportation,80,17,64,16
+merchant_grouped,1,Travel & Lodging,22,6,18,4
+merchant_grouped,2,Education,12,2,8,4
+merchant_grouped,2,Entertainment,51,12,42,9
+merchant_grouped,2,Food & Dining,278,69,223,55
+merchant_grouped,2,Gifts & Donations,3,11,3,0
+merchant_grouped,2,Health & Wellness,32,7,27,5
+merchant_grouped,2,Housing & Bills,25,24,25,0
+merchant_grouped,2,Income,74,9,68,6
+merchant_grouped,2,Miscellaneous,31,8,25,6
+merchant_grouped,2,Savings & Investments,130,1,47,83
+merchant_grouped,2,Shopping & Supplies,61,15,50,11
+merchant_grouped,2,Transfer,4,14,4,0
+merchant_grouped,2,Transportation,80,17,64,16
+merchant_grouped,2,Travel & Lodging,23,5,19,4
+merchant_grouped,3,Education,11,3,8,3
+merchant_grouped,3,Entertainment,50,13,42,8
+merchant_grouped,3,Food & Dining,277,70,222,55
+merchant_grouped,3,Gifts & Donations,12,2,12,0
+merchant_grouped,3,Health & Wellness,31,8,22,9
+merchant_grouped,3,Housing & Bills,37,12,37,0
+merchant_grouped,3,Income,54,29,48,6
+merchant_grouped,3,Miscellaneous,31,8,25,6
+merchant_grouped,3,Savings & Investments,130,1,47,83
+merchant_grouped,3,Shopping & Supplies,61,15,50,11
+merchant_grouped,3,Transfer,15,3,14,1
+merchant_grouped,3,Transportation,79,18,66,13
+merchant_grouped,3,Travel & Lodging,22,6,18,4
+merchant_grouped,4,Education,10,4,9,1
+merchant_grouped,4,Entertainment,50,13,41,9
+merchant_grouped,4,Food & Dining,277,70,222,55
+merchant_grouped,4,Gifts & Donations,13,1,13,0
+merchant_grouped,4,Health & Wellness,31,8,26,5
+merchant_grouped,4,Housing & Bills,49,0,49,0
+merchant_grouped,4,Income,73,10,67,6
+merchant_grouped,4,Miscellaneous,31,8,25,6
+merchant_grouped,4,Savings & Investments,97,34,14,83
+merchant_grouped,4,Shopping & Supplies,60,16,48,12
+merchant_grouped,4,Transfer,18,0,17,1
+merchant_grouped,4,Transportation,79,18,52,27
+merchant_grouped,4,Travel & Lodging,22,6,18,4
+merchant_grouped,5,Education,12,2,8,4
+merchant_grouped,5,Entertainment,51,12,41,10
+merchant_grouped,5,Food & Dining,278,69,223,55
+merchant_grouped,5,Gifts & Donations,14,0,3,11
+merchant_grouped,5,Health & Wellness,32,7,26,6
+merchant_grouped,5,Housing & Bills,49,0,36,13
+merchant_grouped,5,Income,74,9,69,5
+merchant_grouped,5,Miscellaneous,32,7,26,6
+merchant_grouped,5,Savings & Investments,48,83,36,12
+merchant_grouped,5,Shopping & Supplies,61,15,49,12
+merchant_grouped,5,Transfer,17,1,17,0
+merchant_grouped,5,Transportation,70,27,57,13
+merchant_grouped,5,Travel & Lodging,23,5,17,6
+chronological,1,Education,14,0,10,4
+chronological,1,Entertainment,50,13,40,10
+chronological,1,Food & Dining,273,74,218,55
+chronological,1,Gifts & Donations,11,3,4,7
+chronological,1,Health & Wellness,31,8,25,6
+chronological,1,Housing & Bills,40,9,32,8
+chronological,1,Income,64,19,45,19
+chronological,1,Miscellaneous,28,11,19,9
+chronological,1,Savings & Investments,119,12,110,9
+chronological,1,Shopping & Supplies,58,18,50,8
+chronological,1,Transfer,15,3,12,3
+chronological,1,Transportation,82,15,59,23
+chronological,1,Travel & Lodging,11,17,11,0
+moneydata,1,Education,14,0,11,3
+moneydata,1,Entertainment,63,166,51,12
+moneydata,1,Food & Dining,347,940,278,69
+moneydata,1,Gifts & Donations,14,0,3,11
+moneydata,1,Health & Wellness,39,27,30,9
+moneydata,1,Housing & Bills,49,532,36,13
+moneydata,1,Income,83,367,57,26
+moneydata,1,Miscellaneous,39,0,31,8
+moneydata,1,Savings & Investments,131,151,119,12
+moneydata,1,Shopping & Supplies,76,1553,61,15
+moneydata,1,Transfer,18,0,18,0
+moneydata,1,Transportation,97,0,80,17
+moneydata,1,Travel & Lodging,28,310,23,5

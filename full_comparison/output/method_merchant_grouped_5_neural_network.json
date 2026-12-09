@@ -1,0 +1,90 @@
+{
+  "evaluation": "merchant_grouped",
+  "fold": 5,
+  "method": "neural_network",
+  "personal_train_rows": 761,
+  "personal_test_rows": 237,
+  "source_train_rows": {
+    "current": 63901,
+    "mitul": 29669
+  },
+  "combined_train_rows": 94331,
+  "inner_personal_train_rows": 608,
+  "inner_personal_validation_rows": 153,
+  "inner_split_kind": "merchant_family",
+  "inner_source_rows": {
+    "current": 62527,
+    "mitul": 29102
+  },
+  "selected_candidate": 1,
+  "selected_parameters": {
+    "hidden_layer_sizes": [
+      128
+    ],
+    "alpha": 0.001
+  },
+  "candidates": [
+    {
+      "candidate": 0,
+      "parameters": {
+        "hidden_layer_sizes": [
+          64
+        ],
+        "alpha": 0.001
+      },
+      "accuracy": 0.6143790849673203,
+      "macro_f1": 0.42288762511094524,
+      "test_rows": 153,
+      "observed_classes": 12,
+      "warnings": [],
+      "seconds": 16.634790658950806
+    },
+    {
+      "candidate": 1,
+      "parameters": {
+        "hidden_layer_sizes": [
+          128
+        ],
+        "alpha": 0.001
+      },
+      "accuracy": 0.6666666666666666,
+      "macro_f1": 0.46326981044722976,
+      "test_rows": 153,
+      "observed_classes": 12,
+      "warnings": [],
+      "seconds": 17.455163717269897
+    },
+    {
+      "candidate": 2,
+      "parameters": {
+        "hidden_layer_sizes": [
+          64
+        ],
+        "alpha": 0.01
+      },
+      "accuracy": 0.43137254901960786,
+      "macro_f1": 0.3444818934202149,
+      "test_rows": 153,
+      "observed_classes": 12,
+      "warnings": [],
+      "seconds": 18.137413501739502
+    }
+  ],
+  "warnings": [],
+  "ml": {
+    "accuracy": 0.3459915611814346,
+    "macro_f1": 0.35623297914207,
+    "test_rows": 237,
+    "observed_classes": 11
+  },
+  "hybrid": {
+    "accuracy": 0.3459915611814346,
+    "macro_f1": 0.35623297914207,
+    "test_rows": 237,
+    "observed_classes": 11
+  },
+  "history_hits": 0,
+  "history_overrides": 0,
+  "seconds": 75.39383435249329,
+  "private_prediction_file": "predictions_merchant_grouped_5_neural_network.pkl"
+}

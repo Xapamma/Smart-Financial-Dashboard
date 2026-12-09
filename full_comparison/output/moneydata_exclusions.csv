@@ -1,0 +1,18 @@
+original_category,exclusion_reason,rows
+<MISSING>,No original category label.,24
+Account transfer,Internal transfer; different inclusion policy.,1
+Amazon,Direction conflicts with mapped income/spending convention.,12
+Cash,ATM withdrawal does not identify the eventual spending category.,453
+Dine Out,Direction conflicts with mapped income/spending convention.,1
+Home Improvement,Direction conflicts with mapped income/spending convention.,1
+Insurance,"Mixes health, vehicle and other insurance assigned differently in target taxonomy.",143
+Interest,Target distinguishes investment distributions; no agreed mapping for bank interest.,61
+Others,Residual bucket; no sufficiently specific common definition.,351
+Purchase of uk.eg.org,Unspecified merchant-specific label.,1
+Rent,"Workbook defines this as a deposit, rather than recurring rent.",1
+Safety Deposit Return,Deposit-return meaning/direction unclear.,2
+Savings,Internal savings movements/round-ups; different inclusion policy from personal data.,1249
+Services,Payments to individuals; purpose is unspecified.,171
+Services/Home Improvement,Mixed services and home improvement category.,34
+Supplementary Income,Direction conflicts with mapped income/spending convention.,15
+Travel Reimbursement,Reimbursement versus income/spending treatment not agreed.,1

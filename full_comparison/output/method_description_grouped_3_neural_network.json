@@ -1,0 +1,90 @@
+{
+  "evaluation": "description_grouped",
+  "fold": 3,
+  "method": "neural_network",
+  "personal_train_rows": 802,
+  "personal_test_rows": 196,
+  "source_train_rows": {
+    "current": 63837,
+    "mitul": 29997
+  },
+  "combined_train_rows": 94636,
+  "inner_personal_train_rows": 594,
+  "inner_personal_validation_rows": 208,
+  "inner_split_kind": "merchant_family",
+  "inner_source_rows": {
+    "current": 63524,
+    "mitul": 29684
+  },
+  "selected_candidate": 0,
+  "selected_parameters": {
+    "hidden_layer_sizes": [
+      64
+    ],
+    "alpha": 0.001
+  },
+  "candidates": [
+    {
+      "candidate": 0,
+      "parameters": {
+        "hidden_layer_sizes": [
+          64
+        ],
+        "alpha": 0.001
+      },
+      "accuracy": 0.3125,
+      "macro_f1": 0.4133983378661933,
+      "test_rows": 208,
+      "observed_classes": 11,
+      "warnings": [],
+      "seconds": 20.71806812286377
+    },
+    {
+      "candidate": 1,
+      "parameters": {
+        "hidden_layer_sizes": [
+          128
+        ],
+        "alpha": 0.001
+      },
+      "accuracy": 0.30288461538461536,
+      "macro_f1": 0.3351009659455192,
+      "test_rows": 208,
+      "observed_classes": 11,
+      "warnings": [],
+      "seconds": 21.591270923614502
+    },
+    {
+      "candidate": 2,
+      "parameters": {
+        "hidden_layer_sizes": [
+          64
+        ],
+        "alpha": 0.01
+      },
+      "accuracy": 0.3173076923076923,
+      "macro_f1": 0.35838201249865054,
+      "test_rows": 208,
+      "observed_classes": 11,
+      "warnings": [],
+      "seconds": 16.689027786254883
+    }
+  ],
+  "warnings": [],
+  "ml": {
+    "accuracy": 0.41836734693877553,
+    "macro_f1": 0.31029613596280264,
+    "test_rows": 196,
+    "observed_classes": 12
+  },
+  "hybrid": {
+    "accuracy": 0.4846938775510204,
+    "macro_f1": 0.3281996223406616,
+    "test_rows": 196,
+    "observed_classes": 12
+  },
+  "history_hits": 31,
+  "history_overrides": 13,
+  "seconds": 83.63030886650085,
+  "private_prediction_file": "predictions_description_grouped_3_neural_network.pkl"
+}

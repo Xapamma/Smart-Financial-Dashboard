@@ -1,0 +1,257 @@
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/model_selection/_split.py:1037: UserWarning: The least populated class in y has only 3 members, which is less than n_splits=5.
+  warnings.warn(
+START description_grouped 1 personal 771 227 combined 94711
+START description_grouped 2 personal 804 194 combined 94756
+TUNE description_grouped 1 sgd_logistic 0 0.4169 seconds 8.0
+TUNE description_grouped 2 sgd_logistic 0 0.2496 seconds 8.1
+TUNE description_grouped 1 sgd_logistic 1 0.4191 seconds 6.6
+TUNE description_grouped 2 sgd_logistic 1 0.2979 seconds 6.5
+TUNE description_grouped 1 sgd_logistic 2 0.3611 seconds 5.4
+TUNE description_grouped 2 sgd_logistic 2 0.2668 seconds 5.6
+DONE description_grouped 1 sgd_logistic {'accuracy': 0.6431718061674009, 'macro_f1': 0.5412454141785988, 'test_rows': 227, 'observed_classes': 11}
+DONE description_grouped 2 sgd_logistic {'accuracy': 0.7525773195876289, 'macro_f1': 0.6242114024460711, 'test_rows': 194, 'observed_classes': 13}
+TUNE description_grouped 1 tfidf_knn 0 0.2713 seconds 0.0
+TUNE description_grouped 1 tfidf_knn 1 0.2806 seconds 0.0
+TUNE description_grouped 1 tfidf_knn 2 0.2236 seconds 0.0
+TUNE description_grouped 2 tfidf_knn 0 0.2474 seconds 0.0
+TUNE description_grouped 2 tfidf_knn 1 0.3165 seconds 0.0
+TUNE description_grouped 2 tfidf_knn 2 0.2683 seconds 0.0
+DONE description_grouped 1 tfidf_knn {'accuracy': 0.6651982378854625, 'macro_f1': 0.5221699423571082, 'test_rows': 227, 'observed_classes': 11}
+DONE description_grouped 2 tfidf_knn {'accuracy': 0.5670103092783505, 'macro_f1': 0.3576963798908547, 'test_rows': 194, 'observed_classes': 13}
+TUNE description_grouped 1 embedding_knn 0 0.3423 seconds 0.0
+TUNE description_grouped 1 embedding_knn 1 0.3558 seconds 0.0
+TUNE description_grouped 1 embedding_knn 2 0.3143 seconds 0.0
+TUNE description_grouped 2 embedding_knn 0 0.1976 seconds 0.0
+TUNE description_grouped 2 embedding_knn 1 0.2223 seconds 0.0
+TUNE description_grouped 2 embedding_knn 2 0.25 seconds 0.0
+DONE description_grouped 1 embedding_knn {'accuracy': 0.7577092511013216, 'macro_f1': 0.5793153412919945, 'test_rows': 227, 'observed_classes': 11}
+DONE description_grouped 2 embedding_knn {'accuracy': 0.6082474226804123, 'macro_f1': 0.4445361367709007, 'test_rows': 194, 'observed_classes': 13}
+TUNE description_grouped 1 random_forest 0 0.1486 seconds 17.6
+TUNE description_grouped 2 random_forest 0 0.108 seconds 17.8
+TUNE description_grouped 1 random_forest 1 0.2147 seconds 23.0
+TUNE description_grouped 2 random_forest 1 0.0719 seconds 23.2
+TUNE description_grouped 1 random_forest 2 0.2811 seconds 19.6
+TUNE description_grouped 2 random_forest 2 0.1401 seconds 19.9
+DONE description_grouped 1 random_forest {'accuracy': 0.3700440528634361, 'macro_f1': 0.22677890609642146, 'test_rows': 227, 'observed_classes': 11}
+DONE description_grouped 2 random_forest {'accuracy': 0.5360824742268041, 'macro_f1': 0.270221360253099, 'test_rows': 194, 'observed_classes': 13}
+TUNE description_grouped 2 neural_network 0 0.3658 seconds 13.0
+TUNE description_grouped 1 neural_network 0 0.4163 seconds 15.0
+TUNE description_grouped 2 neural_network 1 0.3486 seconds 15.8
+TUNE description_grouped 1 neural_network 1 0.4766 seconds 21.0
+TUNE description_grouped 1 neural_network 2 0.3787 seconds 13.0
+TUNE description_grouped 2 neural_network 2 0.3045 seconds 19.6
+DONE description_grouped 2 neural_network {'accuracy': 0.6597938144329897, 'macro_f1': 0.4778185576417785, 'test_rows': 194, 'observed_classes': 13}
+START description_grouped 3 personal 802 196 combined 94636
+DONE description_grouped 1 neural_network {'accuracy': 0.6696035242290749, 'macro_f1': 0.505259901143263, 'test_rows': 227, 'observed_classes': 11}
+START description_grouped 4 personal 804 194 combined 94768
+TUNE description_grouped 3 sgd_logistic 0 0.3407 seconds 7.4
+TUNE description_grouped 3 sgd_logistic 1 0.4355 seconds 6.2
+TUNE description_grouped 4 sgd_logistic 0 0.2091 seconds 7.5
+TUNE description_grouped 3 sgd_logistic 2 0.3302 seconds 5.6
+TUNE description_grouped 4 sgd_logistic 1 0.201 seconds 6.4
+DONE description_grouped 3 sgd_logistic {'accuracy': 0.4897959183673469, 'macro_f1': 0.4108465608465608, 'test_rows': 196, 'observed_classes': 12}
+TUNE description_grouped 3 tfidf_knn 0 0.2907 seconds 0.0
+TUNE description_grouped 3 tfidf_knn 1 0.3551 seconds 0.0
+TUNE description_grouped 3 tfidf_knn 2 0.3103 seconds 0.0
+DONE description_grouped 3 tfidf_knn {'accuracy': 0.47959183673469385, 'macro_f1': 0.410827893649718, 'test_rows': 196, 'observed_classes': 12}
+TUNE description_grouped 3 embedding_knn 0 0.3607 seconds 0.0
+TUNE description_grouped 3 embedding_knn 1 0.3316 seconds 0.0
+TUNE description_grouped 3 embedding_knn 2 0.3661 seconds 0.0
+DONE description_grouped 3 embedding_knn {'accuracy': 0.6173469387755102, 'macro_f1': 0.44825588196248956, 'test_rows': 196, 'observed_classes': 12}
+TUNE description_grouped 4 sgd_logistic 2 0.2121 seconds 6.3
+DONE description_grouped 4 sgd_logistic {'accuracy': 0.711340206185567, 'macro_f1': 0.466210775808299, 'test_rows': 194, 'observed_classes': 13}
+TUNE description_grouped 4 tfidf_knn 0 0.1809 seconds 0.0
+TUNE description_grouped 4 tfidf_knn 1 0.2011 seconds 0.0
+TUNE description_grouped 4 tfidf_knn 2 0.1644 seconds 0.0
+DONE description_grouped 4 tfidf_knn {'accuracy': 0.5721649484536082, 'macro_f1': 0.4110173240608023, 'test_rows': 194, 'observed_classes': 13}
+TUNE description_grouped 4 embedding_knn 0 0.1732 seconds 0.0
+TUNE description_grouped 4 embedding_knn 1 0.2143 seconds 0.0
+TUNE description_grouped 4 embedding_knn 2 0.2831 seconds 0.0
+DONE description_grouped 4 embedding_knn {'accuracy': 0.5515463917525774, 'macro_f1': 0.4141710941710942, 'test_rows': 194, 'observed_classes': 13}
+TUNE description_grouped 3 random_forest 0 0.1976 seconds 18.4
+TUNE description_grouped 4 random_forest 0 0.1076 seconds 18.8
+TUNE description_grouped 3 random_forest 1 0.1653 seconds 24.8
+TUNE description_grouped 4 random_forest 1 0.2159 seconds 25.1
+TUNE description_grouped 3 random_forest 2 0.1433 seconds 20.8
+TUNE description_grouped 4 random_forest 2 0.1577 seconds 21.5
+DONE description_grouped 3 random_forest {'accuracy': 0.46938775510204084, 'macro_f1': 0.2040945165945166, 'test_rows': 196, 'observed_classes': 12}
+DONE description_grouped 4 random_forest {'accuracy': 0.5051546391752577, 'macro_f1': 0.2327967099960735, 'test_rows': 194, 'observed_classes': 13}
+TUNE description_grouped 3 neural_network 0 0.4134 seconds 20.7
+TUNE description_grouped 4 neural_network 0 0.244 seconds 16.9
+TUNE description_grouped 3 neural_network 1 0.3351 seconds 21.6
+TUNE description_grouped 4 neural_network 1 0.2878 seconds 18.1
+TUNE description_grouped 3 neural_network 2 0.3584 seconds 16.7
+TUNE description_grouped 4 neural_network 2 0.3274 seconds 14.1
+DONE description_grouped 3 neural_network {'accuracy': 0.41836734693877553, 'macro_f1': 0.31029613596280264, 'test_rows': 196, 'observed_classes': 12}
+START description_grouped 5 personal 811 187 combined 94738
+DONE description_grouped 4 neural_network {'accuracy': 0.634020618556701, 'macro_f1': 0.4920418220152968, 'test_rows': 194, 'observed_classes': 13}
+START merchant_grouped 1 personal 807 191 combined 93143
+TUNE description_grouped 5 sgd_logistic 0 0.2862 seconds 8.9
+TUNE merchant_grouped 1 sgd_logistic 0 0.2622 seconds 9.2
+TUNE description_grouped 5 sgd_logistic 1 0.2801 seconds 8.4
+TUNE merchant_grouped 1 sgd_logistic 1 0.2865 seconds 7.4
+TUNE description_grouped 5 sgd_logistic 2 0.2728 seconds 7.1
+TUNE merchant_grouped 1 sgd_logistic 2 0.2997 seconds 6.5
+DONE merchant_grouped 1 sgd_logistic {'accuracy': 0.6178010471204188, 'macro_f1': 0.4340579745457794, 'test_rows': 191, 'observed_classes': 11}
+DONE description_grouped 5 sgd_logistic {'accuracy': 0.6737967914438503, 'macro_f1': 0.40440904386911164, 'test_rows': 187, 'observed_classes': 13}
+TUNE merchant_grouped 1 tfidf_knn 0 0.3328 seconds 0.0
+TUNE merchant_grouped 1 tfidf_knn 1 0.3623 seconds 0.0
+TUNE merchant_grouped 1 tfidf_knn 2 0.3243 seconds 0.0
+TUNE description_grouped 5 tfidf_knn 0 0.2636 seconds 0.1
+TUNE description_grouped 5 tfidf_knn 1 0.3088 seconds 0.1
+TUNE description_grouped 5 tfidf_knn 2 0.2275 seconds 0.1
+DONE merchant_grouped 1 tfidf_knn {'accuracy': 0.5340314136125655, 'macro_f1': 0.2952155017002594, 'test_rows': 191, 'observed_classes': 11}
+DONE description_grouped 5 tfidf_knn {'accuracy': 0.6417112299465241, 'macro_f1': 0.5072250048015061, 'test_rows': 187, 'observed_classes': 13}
+TUNE merchant_grouped 1 embedding_knn 0 0.306 seconds 0.0
+TUNE merchant_grouped 1 embedding_knn 1 0.298 seconds 0.0
+TUNE merchant_grouped 1 embedding_knn 2 0.3663 seconds 0.0
+TUNE description_grouped 5 embedding_knn 0 0.3022 seconds 0.0
+TUNE description_grouped 5 embedding_knn 1 0.3198 seconds 0.0
+TUNE description_grouped 5 embedding_knn 2 0.325 seconds 0.0
+DONE merchant_grouped 1 embedding_knn {'accuracy': 0.450261780104712, 'macro_f1': 0.3479636724253949, 'test_rows': 191, 'observed_classes': 11}
+DONE description_grouped 5 embedding_knn {'accuracy': 0.6363636363636364, 'macro_f1': 0.43146841232708855, 'test_rows': 187, 'observed_classes': 13}
+TUNE merchant_grouped 1 random_forest 0 0.2172 seconds 19.5
+TUNE description_grouped 5 random_forest 0 0.1467 seconds 19.6
+TUNE merchant_grouped 1 random_forest 1 0.2223 seconds 26.0
+TUNE description_grouped 5 random_forest 1 0.1594 seconds 25.9
+TUNE merchant_grouped 1 random_forest 2 0.2033 seconds 22.7
+TUNE description_grouped 5 random_forest 2 0.1452 seconds 22.8
+DONE merchant_grouped 1 random_forest {'accuracy': 0.4397905759162304, 'macro_f1': 0.2001385798135172, 'test_rows': 191, 'observed_classes': 11}
+DONE description_grouped 5 random_forest {'accuracy': 0.6951871657754011, 'macro_f1': 0.4143534057644487, 'test_rows': 187, 'observed_classes': 13}
+TUNE merchant_grouped 1 neural_network 0 0.448 seconds 15.3
+TUNE description_grouped 5 neural_network 0 0.2852 seconds 19.3
+TUNE merchant_grouped 1 neural_network 1 0.4844 seconds 26.9
+TUNE description_grouped 5 neural_network 1 0.3527 seconds 26.5
+TUNE merchant_grouped 1 neural_network 2 0.5199 seconds 14.5
+TUNE description_grouped 5 neural_network 2 0.3075 seconds 18.7
+DONE merchant_grouped 1 neural_network {'accuracy': 0.6335078534031413, 'macro_f1': 0.5234447815998619, 'test_rows': 191, 'observed_classes': 11}
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/sklearn/model_selection/_split.py:1037: UserWarning: The least populated class in y has only 3 members, which is less than n_splits=5.
+  warnings.warn(
+START merchant_grouped 2 personal 804 194 combined 93924
+TUNE merchant_grouped 2 sgd_logistic 0 0.327 seconds 8.6
+DONE description_grouped 5 neural_network {'accuracy': 0.6577540106951871, 'macro_f1': 0.4203148550887586, 'test_rows': 187, 'observed_classes': 13}
+START merchant_grouped 3 personal 810 188 combined 93424
+TUNE merchant_grouped 2 sgd_logistic 1 0.3274 seconds 6.9
+TUNE merchant_grouped 2 sgd_logistic 2 0.3659 seconds 6.4
+DONE merchant_grouped 2 sgd_logistic {'accuracy': 0.7783505154639175, 'macro_f1': 0.5735019399224478, 'test_rows': 194, 'observed_classes': 13}
+TUNE merchant_grouped 2 tfidf_knn 0 0.3107 seconds 0.0
+TUNE merchant_grouped 2 tfidf_knn 1 0.3364 seconds 0.0
+TUNE merchant_grouped 2 tfidf_knn 2 0.2863 seconds 0.0
+DONE merchant_grouped 2 tfidf_knn {'accuracy': 0.634020618556701, 'macro_f1': 0.4041422777751092, 'test_rows': 194, 'observed_classes': 13}
+TUNE merchant_grouped 2 embedding_knn 0 0.2871 seconds 0.0
+TUNE merchant_grouped 2 embedding_knn 1 0.3187 seconds 0.0
+TUNE merchant_grouped 2 embedding_knn 2 0.2908 seconds 0.0
+DONE merchant_grouped 2 embedding_knn {'accuracy': 0.6649484536082474, 'macro_f1': 0.4329579385184259, 'test_rows': 194, 'observed_classes': 13}
+TUNE merchant_grouped 3 sgd_logistic 0 0.2918 seconds 8.1
+TUNE merchant_grouped 3 sgd_logistic 1 0.2849 seconds 6.7
+TUNE merchant_grouped 3 sgd_logistic 2 0.3523 seconds 5.7
+TUNE merchant_grouped 2 random_forest 0 0.1364 seconds 18.2
+DONE merchant_grouped 3 sgd_logistic {'accuracy': 0.7340425531914894, 'macro_f1': 0.5109540078522709, 'test_rows': 188, 'observed_classes': 13}
+TUNE merchant_grouped 3 tfidf_knn 0 0.3616 seconds 0.0
+TUNE merchant_grouped 3 tfidf_knn 1 0.3675 seconds 0.1
+TUNE merchant_grouped 3 tfidf_knn 2 0.3712 seconds 0.0
+DONE merchant_grouped 3 tfidf_knn {'accuracy': 0.6595744680851063, 'macro_f1': 0.43077965689312453, 'test_rows': 188, 'observed_classes': 13}
+TUNE merchant_grouped 3 embedding_knn 0 0.3208 seconds 0.0
+TUNE merchant_grouped 3 embedding_knn 1 0.2903 seconds 0.0
+TUNE merchant_grouped 3 embedding_knn 2 0.2775 seconds 0.0
+DONE merchant_grouped 3 embedding_knn {'accuracy': 0.5319148936170213, 'macro_f1': 0.32820200737426536, 'test_rows': 188, 'observed_classes': 13}
+TUNE merchant_grouped 3 random_forest 0 0.0973 seconds 17.9
+TUNE merchant_grouped 2 random_forest 1 0.2027 seconds 24.2
+TUNE merchant_grouped 2 random_forest 2 0.1437 seconds 21.4
+TUNE merchant_grouped 3 random_forest 1 0.1673 seconds 24.8
+TUNE merchant_grouped 3 random_forest 2 0.0947 seconds 21.3
+DONE merchant_grouped 2 random_forest {'accuracy': 0.5927835051546392, 'macro_f1': 0.2980088559329217, 'test_rows': 194, 'observed_classes': 13}
+TUNE merchant_grouped 2 neural_network 0 0.3889 seconds 15.8
+DONE merchant_grouped 3 random_forest {'accuracy': 0.5159574468085106, 'macro_f1': 0.21129850541615244, 'test_rows': 188, 'observed_classes': 13}
+TUNE merchant_grouped 2 neural_network 1 0.4173 seconds 18.0
+TUNE merchant_grouped 3 neural_network 0 0.3546 seconds 15.3
+TUNE merchant_grouped 2 neural_network 2 0.4874 seconds 20.0
+TUNE merchant_grouped 3 neural_network 1 0.3302 seconds 24.4
+DONE merchant_grouped 2 neural_network {'accuracy': 0.6597938144329897, 'macro_f1': 0.49524909650481586, 'test_rows': 194, 'observed_classes': 13}
+START merchant_grouped 4 personal 810 188 combined 93134
+TUNE merchant_grouped 3 neural_network 2 0.3721 seconds 21.6
+TUNE merchant_grouped 4 sgd_logistic 0 0.2652 seconds 7.4
+TUNE merchant_grouped 4 sgd_logistic 1 0.3918 seconds 6.7
+TUNE merchant_grouped 4 sgd_logistic 2 0.2544 seconds 5.7
+DONE merchant_grouped 3 neural_network {'accuracy': 0.7659574468085106, 'macro_f1': 0.4740702199670123, 'test_rows': 188, 'observed_classes': 13}
+START merchant_grouped 5 personal 761 237 combined 94331
+DONE merchant_grouped 4 sgd_logistic {'accuracy': 0.4308510638297872, 'macro_f1': 0.2235141741323832, 'test_rows': 188, 'observed_classes': 11}
+TUNE merchant_grouped 4 tfidf_knn 0 0.2706 seconds 0.0
+TUNE merchant_grouped 4 tfidf_knn 1 0.3188 seconds 0.0
+TUNE merchant_grouped 4 tfidf_knn 2 0.2936 seconds 0.0
+DONE merchant_grouped 4 tfidf_knn {'accuracy': 0.2872340425531915, 'macro_f1': 0.12393864954652209, 'test_rows': 188, 'observed_classes': 11}
+TUNE merchant_grouped 4 embedding_knn 0 0.427 seconds 0.0
+TUNE merchant_grouped 4 embedding_knn 1 0.4765 seconds 0.0
+TUNE merchant_grouped 4 embedding_knn 2 0.3982 seconds 0.0
+DONE merchant_grouped 4 embedding_knn {'accuracy': 0.3351063829787234, 'macro_f1': 0.2181111402455276, 'test_rows': 188, 'observed_classes': 11}
+TUNE merchant_grouped 5 sgd_logistic 0 0.4379 seconds 7.9
+TUNE merchant_grouped 5 sgd_logistic 1 0.4043 seconds 6.3
+TUNE merchant_grouped 4 random_forest 0 0.13 seconds 17.6
+TUNE merchant_grouped 5 sgd_logistic 2 0.5058 seconds 5.9
+DONE merchant_grouped 5 sgd_logistic {'accuracy': 0.3881856540084388, 'macro_f1': 0.3126981770968035, 'test_rows': 237, 'observed_classes': 11}
+TUNE merchant_grouped 5 tfidf_knn 0 0.2821 seconds 0.0
+TUNE merchant_grouped 5 tfidf_knn 1 0.2133 seconds 0.0
+TUNE merchant_grouped 5 tfidf_knn 2 0.2218 seconds 0.0
+DONE merchant_grouped 5 tfidf_knn {'accuracy': 0.3206751054852321, 'macro_f1': 0.2962424343471477, 'test_rows': 237, 'observed_classes': 11}
+TUNE merchant_grouped 5 embedding_knn 0 0.378 seconds 0.0
+TUNE merchant_grouped 5 embedding_knn 1 0.3399 seconds 0.0
+TUNE merchant_grouped 5 embedding_knn 2 0.3209 seconds 0.0
+DONE merchant_grouped 5 embedding_knn {'accuracy': 0.35443037974683544, 'macro_f1': 0.3821786731043245, 'test_rows': 237, 'observed_classes': 11}
+TUNE merchant_grouped 4 random_forest 1 0.2088 seconds 23.0
+TUNE merchant_grouped 5 random_forest 0 0.1984 seconds 17.8
+TUNE merchant_grouped 4 random_forest 2 0.2147 seconds 19.8
+TUNE merchant_grouped 5 random_forest 1 0.2166 seconds 24.2
+DONE merchant_grouped 4 random_forest {'accuracy': 0.3882978723404255, 'macro_f1': 0.11298701298701298, 'test_rows': 188, 'observed_classes': 11}
+TUNE merchant_grouped 5 random_forest 2 0.2213 seconds 21.2
+TUNE merchant_grouped 4 neural_network 0 0.3576 seconds 17.5
+DONE merchant_grouped 5 random_forest {'accuracy': 0.3670886075949367, 'macro_f1': 0.23877754908883314, 'test_rows': 237, 'observed_classes': 11}
+TUNE merchant_grouped 4 neural_network 1 0.4062 seconds 22.2
+TUNE merchant_grouped 5 neural_network 0 0.4229 seconds 16.6
+TUNE merchant_grouped 4 neural_network 2 0.3893 seconds 11.9
+TUNE merchant_grouped 5 neural_network 1 0.4633 seconds 17.5
+DONE merchant_grouped 4 neural_network {'accuracy': 0.3776595744680851, 'macro_f1': 0.23064921612846948, 'test_rows': 188, 'observed_classes': 11}
+START chronological 1 personal 796 202 combined 94561
+TUNE chronological 1 sgd_logistic 0 0.7506 seconds 6.3
+TUNE merchant_grouped 5 neural_network 2 0.3445 seconds 18.1
+TUNE chronological 1 sgd_logistic 1 0.7711 seconds 5.5
+TUNE chronological 1 sgd_logistic 2 0.7823 seconds 5.0
+DONE chronological 1 sgd_logistic {'accuracy': 0.7574257425742574, 'macro_f1': 0.7502006555970123, 'test_rows': 202, 'observed_classes': 12}
+TUNE chronological 1 tfidf_knn 0 0.7197 seconds 0.0
+TUNE chronological 1 tfidf_knn 1 0.7054 seconds 0.0
+TUNE chronological 1 tfidf_knn 2 0.7205 seconds 0.0
+DONE chronological 1 tfidf_knn {'accuracy': 0.7227722772277227, 'macro_f1': 0.7170951319245451, 'test_rows': 202, 'observed_classes': 12}
+TUNE chronological 1 embedding_knn 0 0.715 seconds 0.0
+TUNE chronological 1 embedding_knn 1 0.7042 seconds 0.0
+TUNE chronological 1 embedding_knn 2 0.7249 seconds 0.0
+DONE chronological 1 embedding_knn {'accuracy': 0.7475247524752475, 'macro_f1': 0.7374956263867554, 'test_rows': 202, 'observed_classes': 12}
+DONE merchant_grouped 5 neural_network {'accuracy': 0.3459915611814346, 'macro_f1': 0.35623297914207, 'test_rows': 237, 'observed_classes': 11}
+START moneydata 1 personal 998 4046 combined 94916
+TUNE chronological 1 random_forest 0 0.6891 seconds 17.2
+TUNE moneydata 1 sgd_logistic 0 0.4417 seconds 7.4
+TUNE moneydata 1 sgd_logistic 1 0.442 seconds 6.1
+TUNE moneydata 1 sgd_logistic 2 0.5197 seconds 5.7
+DONE moneydata 1 sgd_logistic {'accuracy': 0.680425111220959, 'macro_f1': 0.4687206853947481, 'test_rows': 4046, 'observed_classes': 8}
+TUNE moneydata 1 tfidf_knn 0 0.4507 seconds 0.1
+TUNE moneydata 1 tfidf_knn 1 0.3267 seconds 0.0
+TUNE moneydata 1 tfidf_knn 2 0.3188 seconds 0.0
+TUNE chronological 1 random_forest 1 0.6684 seconds 24.0
+DONE moneydata 1 tfidf_knn {'accuracy': 0.39273356401384085, 'macro_f1': 0.3108442728258605, 'test_rows': 4046, 'observed_classes': 8}
+TUNE moneydata 1 embedding_knn 0 0.3968 seconds 0.0
+TUNE moneydata 1 embedding_knn 1 0.368 seconds 0.0
+TUNE moneydata 1 embedding_knn 2 0.3248 seconds 0.0
+DONE moneydata 1 embedding_knn {'accuracy': 0.3880375679683638, 'macro_f1': 0.35714719383287613, 'test_rows': 4046, 'observed_classes': 8}
+TUNE chronological 1 random_forest 2 0.6837 seconds 20.4
+TUNE moneydata 1 random_forest 0 0.1402 seconds 18.1
+DONE chronological 1 random_forest {'accuracy': 0.7029702970297029, 'macro_f1': 0.6523735574986905, 'test_rows': 202, 'observed_classes': 12}
+TUNE chronological 1 neural_network 0 0.73 seconds 17.8
+TUNE moneydata 1 random_forest 1 0.2589 seconds 24.5
+TUNE chronological 1 neural_network 1 0.726 seconds 20.4
+TUNE moneydata 1 random_forest 2 0.2168 seconds 21.0
+TUNE chronological 1 neural_network 2 0.7501 seconds 14.2
+DONE moneydata 1 random_forest {'accuracy': 0.4068215521502719, 'macro_f1': 0.27773871315661414, 'test_rows': 4046, 'observed_classes': 8}
+DONE chronological 1 neural_network {'accuracy': 0.7425742574257426, 'macro_f1': 0.746476385263703, 'test_rows': 202, 'observed_classes': 12}
+TUNE moneydata 1 neural_network 0 0.5298 seconds 15.2
+TUNE moneydata 1 neural_network 1 0.368 seconds 20.5
+TUNE moneydata 1 neural_network 2 0.5237 seconds 16.4
+DONE moneydata 1 neural_network {'accuracy': 0.3833415719228868, 'macro_f1': 0.2876034214873529, 'test_rows': 4046, 'observed_classes': 8}
+COMPLETE: 60 selected refits and 180 inner configuration scores

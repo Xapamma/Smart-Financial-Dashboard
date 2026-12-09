@@ -1,0 +1,90 @@
+{
+  "evaluation": "moneydata",
+  "fold": 1,
+  "method": "neural_network",
+  "personal_train_rows": 998,
+  "personal_test_rows": 4046,
+  "source_train_rows": {
+    "current": 63922,
+    "mitul": 29996
+  },
+  "combined_train_rows": 94916,
+  "inner_personal_train_rows": 798,
+  "inner_personal_validation_rows": 200,
+  "inner_split_kind": "merchant_family",
+  "inner_source_rows": {
+    "current": 63151,
+    "mitul": 29461
+  },
+  "selected_candidate": 0,
+  "selected_parameters": {
+    "hidden_layer_sizes": [
+      64
+    ],
+    "alpha": 0.001
+  },
+  "candidates": [
+    {
+      "candidate": 0,
+      "parameters": {
+        "hidden_layer_sizes": [
+          64
+        ],
+        "alpha": 0.001
+      },
+      "accuracy": 0.61,
+      "macro_f1": 0.529776672320532,
+      "test_rows": 200,
+      "observed_classes": 12,
+      "warnings": [],
+      "seconds": 15.21728253364563
+    },
+    {
+      "candidate": 1,
+      "parameters": {
+        "hidden_layer_sizes": [
+          128
+        ],
+        "alpha": 0.001
+      },
+      "accuracy": 0.595,
+      "macro_f1": 0.3679808317040629,
+      "test_rows": 200,
+      "observed_classes": 12,
+      "warnings": [],
+      "seconds": 20.540772438049316
+    },
+    {
+      "candidate": 2,
+      "parameters": {
+        "hidden_layer_sizes": [
+          64
+        ],
+        "alpha": 0.01
+      },
+      "accuracy": 0.695,
+      "macro_f1": 0.5236865255796966,
+      "test_rows": 200,
+      "observed_classes": 12,
+      "warnings": [],
+      "seconds": 16.449848890304565
+    }
+  ],
+  "warnings": [],
+  "ml": {
+    "accuracy": 0.3833415719228868,
+    "macro_f1": 0.2876034214873529,
+    "test_rows": 4046,
+    "observed_classes": 8
+  },
+  "hybrid": {
+    "accuracy": 0.3833415719228868,
+    "macro_f1": 0.2876034214873529,
+    "test_rows": 4046,
+    "observed_classes": 8
+  },
+  "history_hits": 0,
+  "history_overrides": 0,
+  "seconds": 71.96408081054688,
+  "private_prediction_file": "predictions_moneydata_1_neural_network.pkl"
+}

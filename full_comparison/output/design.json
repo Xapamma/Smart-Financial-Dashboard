@@ -1,0 +1,88 @@
+{
+  "verification_run_date": "2026-12-09",
+  "source_status": "reconstructed from the saved December 8 protocol after scratch maintenance",
+  "methods": [
+    "sgd_logistic",
+    "tfidf_knn",
+    "embedding_knn",
+    "random_forest",
+    "neural_network"
+  ],
+  "grid": {
+    "sgd_logistic": [
+      {
+        "alpha": 1e-05
+      },
+      {
+        "alpha": 3e-05
+      },
+      {
+        "alpha": 0.0001
+      }
+    ],
+    "tfidf_knn": [
+      {
+        "n_neighbors": 3
+      },
+      {
+        "n_neighbors": 7
+      },
+      {
+        "n_neighbors": 15
+      }
+    ],
+    "embedding_knn": [
+      {
+        "n_neighbors": 3
+      },
+      {
+        "n_neighbors": 7
+      },
+      {
+        "n_neighbors": 15
+      }
+    ],
+    "random_forest": [
+      {
+        "min_samples_leaf": 3,
+        "max_depth": 12
+      },
+      {
+        "min_samples_leaf": 3,
+        "max_depth": 24
+      },
+      {
+        "min_samples_leaf": 8,
+        "max_depth": 16
+      }
+    ],
+    "neural_network": [
+      {
+        "hidden_layer_sizes": [
+          64
+        ],
+        "alpha": 0.001
+      },
+      {
+        "hidden_layer_sizes": [
+          128
+        ],
+        "alpha": 0.001
+      },
+      {
+        "hidden_layer_sizes": [
+          64
+        ],
+        "alpha": 0.01
+      }
+    ]
+  },
+  "script_sha256": "1c8a16518dc21076d5af40b963958bb0fbae045519f0a1686f17cfa487e43972",
+  "prepared_data_sha256": "1ce174ca4d5e275e2e5b27af3e66d6170f7245a10ded269fe632dfa41798eacf",
+  "embedding_sha256": "783898b0343a85df21f2045e08bc9eb6d05cc6b7493178d95f644e9181340b68",
+  "source_total_weights": {
+    "personal": 1,
+    "current": 0.5,
+    "mitul": 0.5
+  }
+}
