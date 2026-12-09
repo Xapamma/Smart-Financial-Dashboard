@@ -1,11 +1,79 @@
 {
+  ".dockerignore": {
+    "bytes": 186,
+    "sha256": "aa5057962fab20e8b5774b381f47e8d4a203465b37f494115a4961b0b86d89c4"
+  },
+  ".env.example": {
+    "bytes": 474,
+    "sha256": "2cd88b40526eeac20050116f50a6ec16443b2c541ef560ef8e5a989ac88cf2da"
+  },
+  ".github/workflows/app-tests.yml": {
+    "bytes": 542,
+    "sha256": "c039c2570fa6535cd64c5d2b09125b75ff521cc773ca8ba04c56cd23c0b33207"
+  },
   ".gitignore": {
-    "bytes": 251,
-    "sha256": "8bd1e6fed16f79458ea5856717947b1cb094fdbb2e4d34b1a5c6eb8e9438e1aa"
+    "bytes": 340,
+    "sha256": "005d1adbfb22ed4dc2aa29f9e2e9fa8c8e2699118d03040a89dc551e2f895a64"
+  },
+  ".streamlit/config.toml": {
+    "bytes": 289,
+    "sha256": "5cefaf5a008e148d412e2e9cef795839bbf72d73d4111f86b3c0aad76a11e495"
+  },
+  "Dockerfile": {
+    "bytes": 702,
+    "sha256": "9dd4beb848984e17f201788227836fa3a90a0cda6c45ab66613937de0928e75f"
   },
   "README.md": {
-    "bytes": 3047,
-    "sha256": "91897e079e6e2d65cfeb17e405fc3d4d1e4394b36480cfb0b724fae129ebaeb0"
+    "bytes": 5226,
+    "sha256": "986306d1ed6bd5bd6e1ed296ad585eeb7f4afd481f2342298219a8d46a15e15e"
+  },
+  "app.py": {
+    "bytes": 44400,
+    "sha256": "21d871554ef0bc2082858aafd3b9a3712dbbf64ed7023d07dc89583fbe051ffc"
+  },
+  "docs/APP_CREDITS.md": {
+    "bytes": 4143,
+    "sha256": "cd4f7953f1649df8900915939274123a7fd4e3993e16364a13f53bf10e6e03ce"
+  },
+  "docs/APP_GUIDE.md": {
+    "bytes": 9550,
+    "sha256": "0d033222536762dfbe7a85256393af907b3dd64b33006535eb816a9b571755b1"
+  },
+  "docs/APP_VALIDATION.md": {
+    "bytes": 2386,
+    "sha256": "50aef7c8049eab1d6e4ffaed55adccc4147378c926c8ff6193ebe66408432de2"
+  },
+  "finance/__init__.py": {
+    "bytes": 42,
+    "sha256": "4c239a73bd64c89c806db3334ee9f41bc616dd9f86940a8bae6d1ea4e3dacb6b"
+  },
+  "finance/analytics.py": {
+    "bytes": 3886,
+    "sha256": "6d8eccd4beb5296599c1798bab5c4b9e5b1e6ddd7b6d2281e1fd9345d034b2b9"
+  },
+  "finance/categorizing.py": {
+    "bytes": 5627,
+    "sha256": "76394e68453f86de99e2bb73a9c0b8c6e5c7296d98ede87722c9b34c86c58bdf"
+  },
+  "finance/demo.py": {
+    "bytes": 1961,
+    "sha256": "239c8df6dfb301fc931fce93754572316d9da93046c165a4e310ce2123958ecd"
+  },
+  "finance/domain.py": {
+    "bytes": 6890,
+    "sha256": "4b0b7f63cacd846a5be5d02e910170c02bbf213fd5eccb2dbfa8dfd6f2df039d"
+  },
+  "finance/importing.py": {
+    "bytes": 9568,
+    "sha256": "cfe77c8afda637b0dfb2b62dbb93e045f3da73c6128ccd44bdb148ee9c0097e3"
+  },
+  "finance/receipts.py": {
+    "bytes": 7257,
+    "sha256": "abd89f1428f6a8736b576722390952e933b5bba73df37c16fb8b17ef41d33fa1"
+  },
+  "finance/store.py": {
+    "bytes": 11782,
+    "sha256": "fea2523e3cb668945acdbb61ca737d6ed94023fdae00ddc30b8fdd3329bb445d"
   },
   "full_comparison/README.md": {
     "bytes": 2236,
@@ -462,5 +530,29 @@
   "full_comparison/verification_run.log": {
     "bytes": 20527,
     "sha256": "14c64005b916aed86ed10ac5cc8f4d6d629abde1be85697d9aa7f609c6ee375c"
+  },
+  "pytest.ini": {
+    "bytes": 42,
+    "sha256": "6c6ccf864e8f2d2e0223ee8e39bfde660c12435aa37d81e2b14000a6bee15003"
+  },
+  "requirements-dev.txt": {
+    "bytes": 34,
+    "sha256": "11b0006f4e3d389726c8528c5b6797083f14aeaf1ea854cb961f975ad0ae3b39"
+  },
+  "requirements.txt": {
+    "bytes": 195,
+    "sha256": "210e2497065bf0a62151845bb52f39b366cba0654235847ffdaf12be420eebe2"
+  },
+  "tests/conftest.py": {
+    "bytes": 1000,
+    "sha256": "e746f9fc3aeb1713f8b0ea94088297d2277830059421eef230f05a46dde1cb32"
+  },
+  "tests/test_app.py": {
+    "bytes": 5647,
+    "sha256": "1d2cfd7125e57f441809fd1dced8f1f9d1832db67e61681e0c4f353d159af147"
+  },
+  "tests/test_services.py": {
+    "bytes": 10354,
+    "sha256": "e5fee0a823c7848a17443402d0deaf36dfb5048465840b536a26e975a66dbcc0"
   }
 }

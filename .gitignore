@@ -15,3 +15,10 @@ __pycache__/
 *.onnx
 .env
 .env.*
+!.env.example
+.streamlit/secrets.toml
+/data/
+/local-data/
+*.sqlite3*
+*.db
+encryption.key

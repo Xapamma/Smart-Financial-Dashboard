@@ -1,6 +1,31 @@
 # Smart-Financial-Dashboard
 
-Machine-learning evaluation resources for the financial dashboard project.
+A local Streamlit workspace that combines bank-statement processing, receipt extraction and review, transaction categorization, item-level spending, and budgeting.
+
+## Run the app
+
+With Python 3.12 and your virtual environment activated:
+
+```bash
+python -m pip install -r requirements.txt
+streamlit run app.py
+```
+
+Create a workspace or choose **Explore demo**. The demo uses invented data in an isolated temporary workspace. See the [complete setup and usage guide](docs/APP_GUIDE.md) for Windows/macOS/Linux setup, OCR, optional Ollama/hosted AI, storage, Docker, and testing.
+
+| Workflow | What the app provides |
+| --- | --- |
+| Statements | Multiple CSV/XLSX/XLS/PDF uploads, editable mappings and signs, bank-format memory, validation, duplicate handling, manual transactions, exclusion review |
+| Receipts | PDF/JPG/PNG/text extraction, optional OCR/AI, editable vendor/date/totals/items/SKU/product names, category review, personal product-name memory |
+| Categorization | Personal correction memory, local SGD training from reviewed labels, optional Ollama/hosted suggestions, custom categories and subcategories |
+| Matching | Reviewed receipt-to-bank matches, item-category allocation, and no double-counting of linked purchases |
+| Dashboard | Currency/date filters, cash flow, category/merchant/month charts, possible recurring payments, and persistent monthly category budgets |
+| Exports | Nine-column transaction CSV, receipt-item CSV, XLSX workbook, and full JSON records |
+| Workspaces | Local accounts, owner-scoped encrypted financial records, salted password hashes, optional administrator-reviewed shared merchant rules |
+
+The app runs locally by default. Tesseract is needed for images/scanned PDFs; text/manual workflows work without it. Ollama and hosted inference are optional. Saved records persist in your local data directory; raw documents are temporary. Public consumer deployment still requires the hosting and security work described in the guide. This commit supplies the runnable local app and container/CI configuration.
+
+Read the [app origins and dependency credits](docs/APP_CREDITS.md) and [validation notes](docs/APP_VALIDATION.md). The benchmark below remains available inside the app under **Model comparison**.
 
 ## Full combined-data comparison
 
